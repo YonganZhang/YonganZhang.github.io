@@ -93,6 +93,7 @@
     }
 
     /* Bilingual Visibility Engine */
+    html[data-lang="en"] body { word-spacing: 0.045em; }
     html[data-lang="en"] [data-i18n="zh"] { display: none !important; }
     html[data-lang="zh"] [data-i18n="en"] { display: none !important; }
 
@@ -141,6 +142,14 @@
       color: var(--strong-violet);
       font-weight: 650;
     }
+    .md-teal {
+      color: var(--h2-teal);
+      font-weight: 640;
+    }
+    .md-amber {
+      color: var(--h3-caramel);
+      font-weight: 640;
+    }
     .portrait-meta strong {
       color: var(--ink);
     }
@@ -150,12 +159,12 @@
     }
     code {
       font-family: var(--font-sans);
-      font-size: 0.82em;
+      font-size: 0.81em;
       font-weight: 600;
       background: var(--mint-bg);
       color: var(--mint-fg);
       border: 1px solid rgba(19, 115, 51, 0.16);
-      padding: 1px 8px;
+      padding: 1px 7px;
       border-radius: 6px;
       display: inline;
       white-space: nowrap;
@@ -174,20 +183,25 @@
       line-height: 1.35;
       white-space: nowrap;
     }
+    .hero-badges-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin: 10px 0 15px;
+    }
     .hero-badges {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 7px;
-      margin: 10px 0 14px;
+      gap: 6px;
     }
     .h-badge {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      padding: 4px 11px;
+      gap: 4px;
+      padding: 3.5px 10px;
       border-radius: 999px;
-      font-size: 0.77rem;
+      font-size: 0.75rem;
       font-weight: 650;
       line-height: 1.35;
       white-space: nowrap;
@@ -197,7 +211,101 @@
     .hb-amber { background: #FEF3C7; color: #B45309; border-color: rgba(180, 83, 9, 0.22); }
     .hb-rose { background: #FFF1F2; color: #BE123C; border-color: rgba(190, 18, 60, 0.2); }
     .hb-mint { background: #E6F4EA; color: #137333; border-color: rgba(19, 115, 51, 0.2); }
+    .hb-indigo { background: #EEF2FF; color: #4338CA; border-color: rgba(67, 56, 202, 0.2); }
     .hb-violet { background: #F3E8FF; color: #6D28D9; border-color: rgba(109, 40, 217, 0.2); }
+    .hb-cyan { background: #E0F2FE; color: #0369A1; border-color: rgba(3, 105, 161, 0.2); }
+    .hb-orange { background: #FFEDD5; color: #C2410C; border-color: rgba(194, 65, 12, 0.2); }
+    .hb-slate { background: #F1F5F9; color: #334155; border-color: rgba(51, 65, 85, 0.18); }
+
+    /* Markdown Blockquote Callout Strip */
+    .md-callout {
+      margin: 8px 0 15px;
+      padding: 10px 15px;
+      background: linear-gradient(90deg, rgba(14, 116, 144, 0.065) 0%, rgba(109, 40, 217, 0.04) 100%);
+      border-left: 3.5px solid var(--h2-teal);
+      border-radius: 0 12px 12px 0;
+      font-size: 0.9rem;
+      color: var(--ink-body);
+      line-height: 1.54;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 9px;
+    }
+    .md-callout-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--h2-teal);
+      background: var(--bg-white);
+      border: 1px solid rgba(14, 116, 144, 0.24);
+      padding: 1px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Apple Frosted-Glass Media Overlay Pills */
+    .media-overlay-bar {
+      position: absolute;
+      top: 9px;
+      right: 9px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 5px;
+      z-index: 3;
+      pointer-events: none;
+    }
+    .glass-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3.5px;
+      padding: 2.5px 8.5px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 650;
+      letter-spacing: -0.005em;
+      line-height: 1.28;
+      background: rgba(255, 255, 255, 0.86);
+      color: #1D1D1F;
+      border: 1px solid rgba(0, 0, 0, 0.09);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+      backdrop-filter: saturate(180%) blur(12px);
+      -webkit-backdrop-filter: saturate(180%) blur(12px);
+      white-space: nowrap;
+    }
+    .glass-pill.gp-video {
+      background: rgba(14, 116, 144, 0.88);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .glass-pill.gp-globe {
+      background: rgba(109, 40, 217, 0.86);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .glass-pill.gp-award {
+      background: rgba(180, 83, 9, 0.88);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .thumb-frame .media-overlay-bar {
+      top: 6px;
+      right: 6px;
+      gap: 4px;
+    }
+    .thumb-frame .glass-pill {
+      font-size: 0.61rem;
+      padding: 1.5px 6.5px;
+      gap: 3px;
+    }
+    .thumb-frame .zoom-chip {
+      right: 6px;
+      bottom: 6px;
+      font-size: 0.61rem;
+      padding: 1.5px 6.5px;
+    }
     .mono-num {
       font-family: var(--font-mono);
       font-variant-numeric: tabular-nums;
@@ -484,6 +592,9 @@
     #story.band-surface {
       padding: 30px 0 34px;
     }
+    #story h2 {
+      font-size: clamp(1.38rem, 1.95vw, 1.66rem);
+    }
     .story-title-row {
       display: flex;
       flex-wrap: wrap;
@@ -631,16 +742,17 @@
     }
     .zoom-chip {
       position: absolute;
-      right: 10px;
+      right: 9px;
       bottom: 8px;
-      background: rgba(29, 29, 31, 0.72);
-      backdrop-filter: blur(6px);
+      background: rgba(29, 29, 31, 0.68);
+      backdrop-filter: saturate(180%) blur(10px);
+      -webkit-backdrop-filter: saturate(180%) blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
       color: #FFFFFF;
-      font-size: 0.69rem;
-      font-weight: 600;
+      font-size: 0.68rem;
+      font-weight: 650;
       padding: 2px 8px;
       border-radius: 999px;
-      opacity: 0.86;
       pointer-events: none;
     }
     .visual-card-body {
@@ -1220,7 +1332,11 @@
       .nav-links { display: none; }
     }
     @media (max-width: 560px) {
-      .container, .nav-inner { padding: 0 18px; }
+      .container, .nav-inner { padding: 0 16px; gap: 8px; }
+      .nav-brand-sub { display: none; }
+      .nav-cv-btn { padding: 4px 9px; font-size: 0.74rem; }
+      .lang-btn { padding: 3px 8px; font-size: 0.72rem; }
+      .skill-tags .mint-tag, .h-badge { white-space: normal; }
       .band-white, .band-surface { padding: 48px 0; }
       .journal-row { grid-template-columns: 1fr; gap: 6px; }
       .journal-badges { justify-content: flex-start; }
@@ -1275,22 +1391,30 @@
               <span data-i18n="zh">张永安 <span class="hero-name-alt">Yongan Zhang</span></span>
             </h1>
 
-            <div class="hero-badges" aria-label="Key academic and engineering highlights">
-              <span class="h-badge hb-teal"><span data-i18n="en">🎓 PolyU Ph.D.</span><span data-i18n="zh">🎓 香港理工博士生</span></span>
-              <span class="h-badge hb-amber"><span data-i18n="en">🏆 2026 Challenge Cup Grand Prize</span><span data-i18n="zh">🏆 2026 挑战杯全国特等奖</span></span>
-              <span class="h-badge hb-rose"><span data-i18n="en">🥇 CNPC AI First Prize</span><span data-i18n="zh">🥇 中国石油 AI 大赛一等奖</span></span>
-              <span class="h-badge hb-mint"><span data-i18n="en">📚 16 Published Papers</span><span data-i18n="zh">📚 16 篇国际期刊论文</span></span>
-              <span class="h-badge hb-violet"><span data-i18n="en">🤖 Agentic AI Builder</span><span data-i18n="zh">🤖 多智能体系统研发</span></span>
+            <div class="hero-badges-wrap" aria-label="Key academic and engineering highlights">
+              <div class="hero-badges">
+                <span class="h-badge hb-teal"><span data-i18n="en">🎓 PolyU Ph.D.</span><span data-i18n="zh">🎓 香港理工博士生</span></span>
+                <span class="h-badge hb-amber"><span data-i18n="en">🏆 2026 Challenge Cup Grand Prize</span><span data-i18n="zh">🏆 2026 挑战杯全国特等奖</span></span>
+                <span class="h-badge hb-rose"><span data-i18n="en">🥇 CNPC AI First Prize</span><span data-i18n="zh">🥇 中国石油 AI 大赛一等奖</span></span>
+                <span class="h-badge hb-mint"><span data-i18n="en">📚 16 Published Papers</span><span data-i18n="zh">📚 16 篇国际期刊论文</span></span>
+              </div>
+              <div class="hero-badges">
+                <span class="h-badge hb-indigo"><span data-i18n="en">📈 194+ Citations</span><span data-i18n="zh">📈 194+ 学术引用</span></span>
+                <span class="h-badge hb-violet"><span data-i18n="en">🤖 LLM Agents</span><span data-i18n="zh">🤖 大模型多智能体</span></span>
+                <span class="h-badge hb-cyan"><span data-i18n="en">🌍 Climate &amp; Energy AI</span><span data-i18n="zh">🌍 气候与能源 AI</span></span>
+                <span class="h-badge hb-orange"><span data-i18n="en">🔥 PyTorch &amp; CUDA</span><span data-i18n="zh">🔥 PyTorch 与 CUDA</span></span>
+                <span class="h-badge hb-slate"><span data-i18n="en">💻 Open-Source Builder</span><span data-i18n="zh">💻 开源工业软件研发</span></span>
+              </div>
             </div>
 
             <p class="hero-positioning">
-              <span data-i18n="en">From <strong>LLM fine-tuning to multi-agent systems</strong>, I build AI software and industrial platforms that run in real energy and physical infrastructure.</span>
-              <span data-i18n="zh">从<strong>大模型微调迈向多智能体系统</strong>，深耕能源交叉垂直领域，做真正能落地的工业级应用与软件系统。</span>
+              <span data-i18n="en">From <strong>LLM fine-tuning to multi-agent systems</strong>, I build <span class="md-amber">AI software and industrial platforms</span> that run in <span class="md-teal">real energy and physical infrastructure</span>.</span>
+              <span data-i18n="zh">从<strong>大模型微调迈向多智能体系统</strong>，深耕<span class="md-teal">能源交叉领域</span>，打造能落地的<span class="md-amber">工业级应用与软件系统</span>。</span>
             </p>
 
             <p class="hero-bio">
-              <span data-i18n="en">I am a Ph.D. candidate at The Hong Kong Polytechnic University, advised by <strong>Prof. Jinyue Yan</strong> and <strong>Prof. Dongxiao Zhang</strong>, with training across <code>Petroleum Engineering</code>, <code>Computer Science</code>, and <code>Energy Systems</code>. Starting from domain LLM fine-tuning and advancing into autonomous agent and multi-agent engineering, I focus on turning AI into working software systems and industrial applications for climate modeling, urban resilience, renewable energy, and subsurface engineering. My work spans international energy and AI journals with multiple new manuscripts currently under review at flagship venues, and has earned the 2026 <strong>Challenge Cup Grand Prize</strong> and <strong>CNPC AI First Prize</strong>.</span>
-              <span data-i18n="zh">香港理工大学三年级博士研究生，师从<strong>严晋跃院士</strong>与<strong>张东晓院士</strong>，学术背景横跨<code>石油工程</code>、<code>计算机科学</code>与<code>能源系统</code>。研究从早期垂类大模型微调起步，逐步深入到大模型智能体与多智能体协同系统，长期聚焦气象模拟、城市韧性、新能源系统与油气开发等能源交叉领域的工业级应用落地与软件系统研发。相关成果已在多本国际学术期刊发表，多项智能体工程与能源系统新工作正处于顶刊与顶会审稿阶段，并获 2026 年<strong>挑战杯“揭榜挂帅”全国特等奖</strong>与<strong>中国石油人工智能大赛一等奖</strong>。</span>
+              <span data-i18n="en">I am a Ph.D. candidate at The Hong Kong Polytechnic University, advised by <strong>Prof. Jinyue Yan</strong> and <strong>Prof. Dongxiao Zhang</strong>, with training across <code>Petroleum Engineering</code>, <code>Computer Science</code>, and <code>Energy Systems</code>. Starting from domain LLM fine-tuning and advancing into autonomous agent and multi-agent engineering, I focus on turning AI into <span class="md-amber">working software systems and industrial applications</span> for <span class="md-teal">climate modeling</span>, <span class="md-teal">urban resilience</span>, <span class="md-teal">renewable energy</span>, and <span class="md-teal">subsurface engineering</span>. My work spans international energy and AI journals with multiple new manuscripts currently under review at flagship venues, and has earned the 2026 <strong>Challenge Cup Grand Prize</strong> and <strong>CNPC AI First Prize</strong>.</span>
+              <span data-i18n="zh">香港理工大学三年级博士研究生，师从<strong>严晋跃院士</strong>与<strong>张东晓院士</strong>，学术背景横跨<code>石油工程</code>、<code>计算机科学</code>与<code>能源系统</code>。研究从早期垂类大模型微调起步，逐步深入到大模型智能体与多智能体协同系统，长期聚焦<span class="md-teal">气象模拟</span>、<span class="md-teal">城市韧性</span>、<span class="md-teal">新能源系统</span>与<span class="md-teal">油气开发</span>等能源交叉领域的<span class="md-amber">工业级应用落地与软件系统研发</span>。相关成果已在多本国际学术期刊发表，多项智能体工程与能源系统新工作正处于顶刊与顶会审稿阶段，并获 2026 年<strong>挑战杯“揭榜挂帅”全国特等奖</strong>与<strong>中国石油人工智能大赛一等奖</strong>。</span>
             </p>
 
             <div class="hero-cta-row">
@@ -1396,14 +1520,17 @@
             <span data-i18n="zh">🧭 一条主线：构建能源与物理世界的工业级 AI 智能体生态</span>
           </h2>
           <span class="story-hint">
-            <span data-i18n="en">🔍 Click image to zoom</span>
+            <span data-i18n="en">🔍 Click any visual to zoom</span>
             <span data-i18n="zh">🔍 悬停切换层级 · 点击配图放大</span>
           </span>
         </div>
-        <p class="story-lead">
-          <span data-i18n="en">Scaling from <strong>physics-grounded data models</strong>, to <strong>energy and urban decision brains</strong>, to <strong>multi-agent software platforms</strong> running in industry.</span>
-          <span data-i18n="zh">从<strong>尊重物理规律的高频数据底座</strong>，走向<strong>能源与城市决策大脑</strong>，最终落地为<strong>工业级多智能体软件系统</strong>。</span>
-        </p>
+        <blockquote class="md-callout">
+          <span class="md-callout-tag"><span data-i18n="en">RESEARCH ARC</span><span data-i18n="zh">三层演进主线</span></span>
+          <span>
+            <span data-i18n="en">Scaling upward from <strong>physics-grounded data models</strong> (<code>Layer 1</code>), to <span class="md-teal">energy and urban decision brains</span> (<code>Layer 2</code>), to <span class="md-amber">multi-agent software platforms</span> validated in real industry (<code>Layer 3</code>).</span>
+            <span data-i18n="zh">从<strong>尊重物理规律的高频数据底座</strong>（<code>Layer 1</code>），走向<span class="md-teal">能源与城市抗灾决策大脑</span>（<code>Layer 2</code>），最终落地为经过工业检验的<span class="md-amber">多智能体全栈软件生态</span>（<code>Layer 3</code>）。</span>
+          </span>
+        </blockquote>
 
         <!-- Horizontal 3-Layer Progressive Architecture Bar -->
         <div class="story-stepper" role="tablist" aria-label="Three-layer research ecosystem">
@@ -1459,7 +1586,11 @@
             <article class="visual-story-card">
               <div class="story-visual" tabindex="0" role="button" aria-label="Zoom SphereClimate-10 global 10-minute downscaling map" data-zoom-src="assets/story/story_sphereclimate.jpg" data-zoom-caption="SphereClimate-10: Global 58,320-cell 10-minute downscaling arena and 477-station benchmark">
                 <img src="assets/story/story_sphereclimate.jpg" alt="SphereClimate-10 global 10-minute downscaling error arena">
-                <span class="zoom-chip"><span data-i18n="en">Zoom</span><span data-i18n="zh">放大</span></span>
+                <div class="media-overlay-bar">
+                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
+                  <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互地图</span></span>
+                </div>
+                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1468,8 +1599,8 @@
                     <span class="mint-tag"><span data-i18n="en">10-Min Global Weather</span><span data-i18n="zh">全球十分钟气象底座</span></span>
                   </div>
                   <p class="branch-story">
-                    <span data-i18n="en">Recovers global ten-minute solar drops and wind gusts across 58,320 cells with strict zero nighttime solar leakage.</span>
-                    <span data-i18n="zh">在全球五万八千余个网格严守晴空边界，将逐小时气象精准还原为十分钟高频风光动态。</span>
+                    <span data-i18n="en">Recovers global <strong>ten-minute solar drops and wind gusts</strong> across <span class="md-teal">58,320 cells</span> with <span class="md-amber">zero nighttime solar leakage</span>.</span>
+                    <span data-i18n="zh">在全球 <span class="md-teal">58,320 个网格</span>严守晴空边界，将逐小时气象精准还原为<strong>十分钟高频风光动态</strong>且<span class="md-amber">零夜间伪影</span>。</span>
                   </p>
                 </div>
                 <div class="pill-links">
@@ -1483,7 +1614,11 @@
             <article class="visual-story-card">
               <div class="story-visual" tabindex="0" role="button" aria-label="Zoom KöppenShift 3D digital-twin climate globe" data-zoom-src="assets/story/story_koppenshift.jpg" data-zoom-caption="KöppenShift (GPS-Net): Annual 1 km global climate-zone trajectories and 3D digital-twin globe">
                 <img src="assets/story/story_koppenshift.jpg" alt="KöppenShift 3D digital-twin climate zone globe and North China Plain transition">
-                <span class="zoom-chip"><span data-i18n="en">Zoom</span><span data-i18n="zh">放大</span></span>
+                <div class="media-overlay-bar">
+                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
+                  <span class="glass-pill gp-globe"><span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 地球</span></span>
+                </div>
+                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1492,8 +1627,8 @@
                     <span class="mint-tag"><span data-i18n="en">1 km Climate Zones</span><span data-i18n="zh">一公里气候带迁移</span></span>
                   </div>
                   <p class="branch-story">
-                    <span data-i18n="en">Maps annual one-kilometer global climate shifts from 1980 to 2100, exposing multi-decade transition traps across reserves and cities.</span>
-                    <span data-i18n="zh">逐年重建全球一公里柯本气候带百年迁移轨迹，揭示保护地、主粮产区与大都市的长期过渡困境。</span>
+                    <span data-i18n="en">Maps annual <span class="md-teal">1 km global climate shifts</span> from <code>1980–2100</code>, exposing <strong>multi-decade transition traps</strong> across reserves and cities.</span>
+                    <span data-i18n="zh">以 <code>GPS-Net</code> 逐年重建 <span class="md-teal">全球 1 km 气候带轨迹</span>，揭示保护地、粮仓与大都市的<strong>跨年代过渡困境</strong>。</span>
                   </p>
                 </div>
                 <div class="pill-links">
@@ -1507,7 +1642,11 @@
             <article class="visual-story-card">
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom AnchorTS multimodal time-series architecture" data-zoom-src="assets/story/story_anchorts.jpg" data-zoom-caption="AnchorTS: Protected numeric sensor anchor with phase-aware gated text fusion">
                 <img src="assets/story/story_anchorts.jpg" alt="AnchorTS asymmetric modality decoupling architecture">
-                <span class="zoom-chip"><span data-i18n="en">Zoom</span><span data-i18n="zh">放大</span></span>
+                <div class="media-overlay-bar">
+                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
+                  <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 项目主页</span></span>
+                </div>
+                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1516,8 +1655,8 @@
                     <span class="mint-tag"><span data-i18n="en">Multimodal Time-Series</span><span data-i18n="zh">多模态时序解耦</span></span>
                   </div>
                   <p class="branch-story">
-                    <span data-i18n="en">Keeps calm-day sensor forecasts immune to routine prose noise while opening a gated text branch only for real weather shocks.</span>
-                    <span data-i18n="zh">平时稳守传感器数值主轨不掉点，仅在真实突发锋面到来时开启门控修正并自动拦截错配噪声。</span>
+                    <span data-i18n="en">Keeps <code>g = 0</code> <span class="md-teal">calm-day sensor forecasts</span> immune to prose noise while opening a <strong>gated text branch</strong> only for real shocks.</span>
+                    <span data-i18n="zh">平时稳守 <code>g = 0</code> <span class="md-teal">传感器数值主轨</span>不掉点，仅在真实突发锋面到来时开启<strong>门控文本修正</strong>。</span>
                   </p>
                 </div>
                 <div class="pill-links">
@@ -1530,7 +1669,10 @@
             <article class="visual-story-card">
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom Subsurface and Fluid Physics well-log reconstruction results" data-zoom-src="assets/story/story_subsurface.jpg" data-zoom-caption="Physics of Fluids (2025): Transformer-KAN 4,000 m well-log reconstruction and accuracy gains">
                 <img src="assets/story/story_subsurface.jpg" alt="Deep well-log reconstruction curves and R2 accuracy improvement">
-                <span class="zoom-chip"><span data-i18n="en">Zoom</span><span data-i18n="zh">放大</span></span>
+                <div class="media-overlay-bar">
+                  <span class="glass-pill"><span data-i18n="en">📚 16 Papers</span><span data-i18n="zh">📚 16 篇期刊</span></span>
+                </div>
+                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1542,8 +1684,8 @@
                     <span class="mint-tag"><span data-i18n="en">Published Journals</span><span data-i18n="zh">国际期刊群</span></span>
                   </div>
                   <p class="branch-story">
-                    <span data-i18n="en">Reconstructs deep 4,000 m well logs and electromagnetic resistivity with anti-noise Kolmogorov-Arnold physics networks.</span>
-                    <span data-i18n="zh">以抗噪注意力与物理嵌入网络精准重构四千米深井测井曲线与储层流体特征，发表多篇国际期刊。</span>
+                    <span data-i18n="en">Reconstructs <span class="md-teal">4,000 m deep well logs</span> and electromagnetic resistivity via <strong>anti-noise physics networks</strong> (<code>FMS-KAN</code>).</span>
+                    <span data-i18n="zh">以 <code>FMS-KAN</code> <strong>抗噪物理嵌入网络</strong>精准重构<span class="md-teal">四千米深井测井曲线</span>与储层流体特征。</span>
                   </p>
                 </div>
                 <div class="pill-links">
@@ -1561,7 +1703,11 @@
             <article class="visual-story-card">
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom Global FPV three-level potential map" data-zoom-src="assets/story/story_fpv.jpg" data-zoom-caption="Global FPV: Three-level potential across nearly 200,000 global lakes and reservoirs">
                 <img src="assets/story/story_fpv.jpg" alt="Global floating photovoltaics world map and L1-L3 TWh potential">
-                <span class="zoom-chip"><span data-i18n="en">Zoom</span><span data-i18n="zh">放大</span></span>
+                <div class="media-overlay-bar">
+                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
+                  <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互官网</span></span>
+                </div>
+                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1570,8 +1716,8 @@
                     <span class="mint-tag"><span data-i18n="en">Floating Solar</span><span data-i18n="zh">全球水上光伏</span></span>
                   </div>
                   <p class="branch-story">
-                    <span data-i18n="en">Evaluates nearly 200,000 lakes and reservoirs worldwide, proving near-shore road and grid links outweigh panel cost as the real bottleneck.</span>
-                    <span data-i18n="zh">评估全球近二十万座湖库三级潜力，证实近岸道路与电网接入缺失才是超越组件造价的首要瓶颈。</span>
+                    <span data-i18n="en">Evaluates <span class="md-teal">200,000 global lakes and reservoirs</span>, proving <strong>near-shore road and grid links</strong> outweigh panel cost as the bottleneck.</span>
+                    <span data-i18n="zh">评估全球<span class="md-teal">近二十万座湖库</span>三级潜力，证实<strong>近岸道路与电网接入</strong>才是超越组件造价的首要瓶颈。</span>
                   </p>
                 </div>
                 <div class="pill-links">
@@ -1585,7 +1731,10 @@
             <article class="visual-story-card">
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom GCIRI global urban resilience map" data-zoom-src="assets/story/story_gciri.jpg" data-zoom-caption="GCIRI: Global urban infrastructure resilience across all cities above 100,000 residents">
                 <img src="assets/story/story_gciri.jpg" alt="Global city resilience world map and country tier shares">
-                <span class="zoom-chip"><span data-i18n="en">Zoom</span><span data-i18n="zh">放大</span></span>
+                <div class="media-overlay-bar">
+                  <span class="glass-pill"><span data-i18n="en">🌐 Live Showcase</span><span data-i18n="zh">🌐 成果主页</span></span>
+                </div>
+                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1594,8 +1743,8 @@
                     <span class="mint-tag"><span data-i18n="en">LLM Delphi Council</span><span data-i18n="zh">全球城市韧性</span></span>
                   </div>
                   <p class="branch-story">
-                    <span data-i18n="en">Couples an eight-model LLM Delphi council with hazard baselines across global cities to pinpoint post-disaster recovery blind spots.</span>
-                    <span data-i18n="zh">将八模型大模型德尔菲议会与多灾种物理基线耦合，揭示全球城市灾后恢复盲区与南北韧性断崖。</span>
+                    <span data-i18n="en">Couples an <strong>eight-model LLM Delphi council</strong> with <span class="md-teal">global city hazard baselines</span> to expose <span class="md-amber">post-disaster recovery blind spots</span>.</span>
+                    <span data-i18n="zh">将<strong>八模型大模型德尔菲议会</strong>与<span class="md-teal">全球城市灾害基线</span>耦合，揭示<span class="md-amber">灾后恢复盲区与南北断崖</span>。</span>
                   </p>
                 </div>
                 <div class="pill-links">
@@ -1609,7 +1758,11 @@
             <article class="visual-story-card">
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom Hong Kong and Greater London twin-city energy security maps" data-zoom-src="assets/story/story_coastal.jpg" data-zoom-caption="Coastal Urban Energy Security: Hong Kong and Greater London coupled 3D morphology, grid, and road resilience">
                 <img src="assets/story/story_coastal.jpg" alt="Hong Kong and Greater London storm vulnerability and substation maps">
-                <span class="zoom-chip"><span data-i18n="en">Zoom</span><span data-i18n="zh">放大</span></span>
+                <div class="media-overlay-bar">
+                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
+                  <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 双城官网</span></span>
+                </div>
+                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1618,8 +1771,8 @@
                     <span class="mint-tag"><span data-i18n="en">Hong Kong &amp; London</span><span data-i18n="zh">香港与伦敦双城</span></span>
                   </div>
                   <p class="branch-story">
-                    <span data-i18n="en">Couples 3D building wind shadows, grid storage, and street clearance across Hong Kong and London to speed storm recovery by weeks.</span>
-                    <span data-i18n="zh">在香港与大伦敦耦合三维建筑风影、储能调度与灾后清障走廊，将风暴停电恢复提速数周。</span>
+                    <span data-i18n="en">Couples <strong>3D building wind shadows</strong>, grid storage, and street clearance across <span class="md-teal">Hong Kong and London</span> to <span class="md-amber">speed recovery by weeks</span>.</span>
+                    <span data-i18n="zh">在<span class="md-teal">香港与大伦敦</span>耦合<strong>三维建筑风影、储能与清障走廊</strong>，将风暴后供电恢复<span class="md-amber">提速数周</span>。</span>
                   </p>
                 </div>
                 <div class="pill-links">
@@ -1638,7 +1791,11 @@
             <article class="visual-story-card">
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom ZDEFC zero-dialogue multi-agent coding architecture" data-zoom-src="assets/story/story_zdefc.jpg" data-zoom-caption="ZDEFC: Zero-Dialogue Environmental Fields for Concurrent Multi-Agent Software Engineering">
                 <img src="assets/story/story_zdefc.jpg" alt="ZDEFC zero-dialogue concurrent multi-agent software engineering diagram">
-                <span class="zoom-chip"><span data-i18n="en">Zoom</span><span data-i18n="zh">放大</span></span>
+                <div class="media-overlay-bar">
+                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
+                  <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 沙盒官网</span></span>
+                </div>
+                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1647,8 +1804,8 @@
                     <span class="mint-tag"><span data-i18n="en">Zero-Dialogue Agents</span><span data-i18n="zh">零对话并发编程</span></span>
                   </div>
                   <p class="branch-story">
-                    <span data-i18n="en">Replaces drifting agent chat and file locks with live syntax-tree fields and test barriers so coding agents build software concurrently.</span>
-                    <span data-i18n="zh">摒弃智能体群聊与文件锁，直接以实时语法树环境场与测试屏障驱动多智能体无冲突并发编程。</span>
+                    <span data-i18n="en">Replaces drifting chat and file locks with <code>AST-OCC</code> <strong>live syntax-tree fields</strong> so coding agents <span class="md-amber">build software concurrently</span>.</span>
+                    <span data-i18n="zh">摒弃群聊与文件锁，直接以 <code>AST-OCC</code> <strong>实时语法树环境场</strong>驱动多智能体<span class="md-amber">无冲突并发编程</span>。</span>
                   </p>
                 </div>
                 <div class="pill-links">
@@ -1662,7 +1819,10 @@
             <article class="visual-story-card">
               <div class="story-visual" tabindex="0" role="button" aria-label="Zoom ZEUS urban energy and disaster simulation platform" data-zoom-src="assets/story/story_zeus.jpg" data-zoom-caption="ZEUS Platform: Full-stack urban energy, traffic, and extreme-weather simulation engine">
                 <img src="assets/story/story_zeus.jpg" alt="ZEUS full-stack urban energy and disaster simulation engine">
-                <span class="zoom-chip"><span data-i18n="en">Zoom</span><span data-i18n="zh">放大</span></span>
+                <div class="media-overlay-bar">
+                  <span class="glass-pill"><span data-i18n="en">⚡ Full-Stack Simulator</span><span data-i18n="zh">⚡ 全栈仿真平台</span></span>
+                </div>
+                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1671,8 +1831,8 @@
                     <span class="mint-tag"><span data-i18n="en">Full-Stack Engine</span><span data-i18n="zh">全栈工业仿真</span></span>
                   </div>
                   <p class="branch-story">
-                    <span data-i18n="en">Unifies metropolitan power grids, road traffic, and extreme weather into one live simulator run by multi-agent dispatch workflows.</span>
-                    <span data-i18n="zh">把都市电网、交通路网与极端气象集成进同一套全栈仿真引擎，由多智能体工作流驱动应急调度。</span>
+                    <span data-i18n="en">Unifies <span class="md-teal">power grids, road traffic, and extreme weather</span> into one live simulator run by <strong>multi-agent dispatch workflows</strong>.</span>
+                    <span data-i18n="zh">把<span class="md-teal">都市电网、交通路网与极端气象</span>集成进同一套全栈仿真引擎，由<strong>多智能体工作流</strong>驱动应急调度。</span>
                   </p>
                 </div>
                 <div class="pill-links">
@@ -1684,7 +1844,10 @@
             <article class="visual-story-card">
               <div class="story-visual" tabindex="0" role="button" aria-label="Zoom 2026 national and industrial AI arena championships" data-zoom-src="assets/story/story_arena.jpg" data-zoom-caption="2026 Industrial Validation: Challenge Cup National Grand Prize & 5th CNPC Kunlun LLM First Prize">
                 <img src="assets/story/story_arena.jpg" alt="2026 Challenge Cup Grand Prize and CNPC Kunlun Large Model AI First Prize">
-                <span class="zoom-chip"><span data-i18n="en">Zoom</span><span data-i18n="zh">放大</span></span>
+                <div class="media-overlay-bar">
+                  <span class="glass-pill gp-award"><span data-i18n="en">🏆 2 National Prizes</span><span data-i18n="zh">🏆 双项国家级大奖</span></span>
+                </div>
+                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1696,8 +1859,8 @@
                     <span class="mint-tag"><span data-i18n="en">Proven in Industry</span><span data-i18n="zh">工业实战落地</span></span>
                   </div>
                   <p class="branch-story">
-                    <span data-i18n="en">Proved domain LLM fine-tuning and agentic systems on industrial benchmarks, winning Challenge Cup Grand Prize and CNPC AI First Prize.</span>
-                    <span data-i18n="zh">在真实能源与工业擂台检验垂类微调与智能体工程体系，斩获挑战杯全国特等奖与中石油 AI 一等奖。</span>
+                    <span data-i18n="en">Proved domain LLM fine-tuning and agentic systems in industry, winning <strong>Challenge Cup Grand Prize</strong> and <strong>CNPC AI First Prize</strong>.</span>
+                    <span data-i18n="zh">在真实能源与工业擂台检验垂类微调与智能体体系，斩获<strong>挑战杯全国特等奖</strong>与<strong>中石油 AI 一等奖</strong>。</span>
                   </p>
                 </div>
                 <div class="pill-links">
@@ -1758,6 +1921,7 @@
             <article class="flagship-row" id="paper-gciri">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for Global urban infrastructure resilience" data-zoom-src="assets/thumbs/gciri.jpg" data-zoom-caption="Global urban infrastructure resilience deficits and capacity bottlenecks">
                 <img src="assets/thumbs/gciri.jpg" alt="Global urban infrastructure resilience framework and global city resilience map" loading="lazy">
+                <div class="media-overlay-bar"><span class="glass-pill"><span data-i18n="en">🌐 Live Showcase</span><span data-i18n="zh">🌐 成果主页</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -1778,8 +1942,8 @@
                 </h4>
                 <p class="flagship-authors"><span class="author-self">Yongan Zhang</span>, Yujie Jiang, Zhiling Guo, Yuntian Chen, Jinyue Yan</p>
                 <p class="flagship-summary">
-                  <span data-i18n="en">Couples an eight-model LLM Delphi council with multi-hazard physical baselines across all cities worldwide with ≥100,000 residents (~3.3 billion people), uncovering a North–South resilience cliff, a global post-disaster recovery blind spot, and a scale-driven bottleneck shift in megacities.</span>
-                  <span data-i18n="zh">将八模型大语言模型德尔菲议会与多灾种局地物理基线相耦合，系统评估全球所有十万人口以上城市（覆盖约 33 亿人口）的基础设施韧性，揭示南北中等收入断崖、全球灾后恢复盲区及超大城市规模驱动的吸收瓶颈规律。</span>
+                  <span data-i18n="en">Couples an <strong>eight-model LLM Delphi council</strong> with multi-hazard physical baselines across <span class="md-teal">all cities worldwide with ≥100,000 residents (~3.3 billion people)</span>, uncovering a <span class="md-amber">North–South resilience cliff</span>, a global <code>recovery</code> blind spot, and a scale-driven bottleneck shift in megacities.</span>
+                  <span data-i18n="zh">将<strong>八模型大语言模型德尔菲议会</strong>与多灾种局地物理基线相耦合，系统评估<span class="md-teal">全球所有十万人口以上城市（覆盖约 33 亿人口）</span>的基础设施韧性，揭示<span class="md-amber">南北中等收入断崖</span>、全球 <code>灾后恢复</code> 盲区及超大城市规模驱动的吸收瓶颈规律。</span>
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-gciri-global-urban-resilience/" target="_blank" rel="noopener">
@@ -1794,6 +1958,7 @@
             <article class="flagship-row" id="paper-fpv">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for Global floating photovoltaics" data-zoom-src="assets/thumbs/fpv.jpg" data-zoom-caption="Three-level potential assessment of global floating photovoltaics">
                 <img src="assets/thumbs/fpv.jpg" alt="Global floating photovoltaics three-level potential maps" loading="lazy">
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互官网</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -1814,8 +1979,8 @@
                 </h4>
                 <p class="flagship-authors"><span class="author-self">Yongan Zhang</span>, Zhiling Guo, Xiaoyuan Li, Kechuan Dong, Yuntian Chen, Zhenzhong Zeng, Jinyue Yan</p>
                 <p class="flagship-summary">
-                  <span data-i18n="en">Integrates satellite hydrology, water-cooled photovoltaic physics, and contextual LLM reasoning across nearly 200,000 lakes and reservoirs worldwide—revealing that missing onshore road and grid links outweigh module cost in locking away clean floating solar, shifting viable hosts from northern lakes to connected mid-latitude reservoirs.</span>
-                  <span data-i18n="zh">融合多源卫星水文观测、水面冷却光伏物理模型与大语言模型情境推理，在全球近二十万座湖泊与水库尺度构建三级潜力评估框架，揭示近岸道路与电网连接缺失才是超越组件造价的首要瓶颈，推动可开发主体转向中纬度已联网水库。</span>
+                  <span data-i18n="en">Integrates satellite hydrology, water-cooled photovoltaic physics, and contextual LLM reasoning across <span class="md-teal">nearly 200,000 lakes and reservoirs worldwide</span>, revealing that <strong>missing onshore road and grid links</strong> outweigh module cost in locking away clean floating solar (<span class="md-amber">L1 to L3</span>), shifting viable hosts to connected mid-latitude reservoirs.</span>
+                  <span data-i18n="zh">融合多源卫星水文观测、水面冷却光伏物理模型与大语言模型情境推理，在<span class="md-teal">全球近二十万座湖泊与水库</span>尺度构建<span class="md-amber">三级潜力评估框架</span>，揭示<strong>近岸道路与电网连接缺失</strong>才是超越组件造价的首要瓶颈，推动可开发主体转向中纬度已联网水库。</span>
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/global-fpv-evidence-bounds/" target="_blank" rel="noopener">
@@ -1839,6 +2004,7 @@
             <article class="flagship-row" id="paper-koppenshift">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for KöppenShift" data-zoom-src="assets/thumbs/koppenshift.jpg" data-zoom-caption="Shifting climate zones trap global land in decades-long transitions (KöppenShift / GPS-Net)">
                 <img src="assets/thumbs/koppenshift.jpg" alt="KöppenShift annual 1 km global climate-zone transition benchmark" loading="lazy">
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill gp-globe"><span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 地球</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -1859,8 +2025,8 @@
                 </h4>
                 <p class="flagship-authors"><span class="author-self">Yongan Zhang</span>, Zhiling Guo, Yuntian Chen, Jinyue Yan</p>
                 <p class="flagship-summary">
-                  <span data-i18n="en">Reconstructs annual 1 km global Köppen–Geiger climate trajectories from 1980 to 2100 with a conservation-constrained spherical–orographic neural network (GPS-Net), revealing how moving climate fronts trap wildlands, staple breadbaskets, and megacities inside multi-decade transitions.</span>
-                  <span data-i18n="zh">提出三层能量水汽守恒球面—地形神经网络 GPS-Net，逐年重建 1980–2100 年全球一公里柯本气候带迁移轨迹，揭示移动气候锋面如何将自然保护地、主粮产区与超大城市长期困在跨年代气候过渡带中。</span>
+                  <span data-i18n="en">Reconstructs annual <span class="md-teal">1 km global Köppen–Geiger climate trajectories</span> from <code>1980–2100</code> with a conservation-constrained spherical–orographic neural network (<code>GPS-Net</code>), revealing how moving climate fronts trap wildlands, staple breadbaskets, and megacities inside <strong>multi-decade transitions</strong>.</span>
+                  <span data-i18n="zh">提出三层能量水汽守恒球面与地形神经网络 <code>GPS-Net</code>，逐年重建 <code>1980–2100</code> 年<span class="md-teal">全球一公里柯本气候带迁移轨迹</span>，揭示移动气候锋面如何将自然保护地、主粮产区与超大城市长期困在<strong>跨年代气候过渡带</strong>中。</span>
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/koppenshift/" target="_blank" rel="noopener">
@@ -1886,6 +2052,7 @@
             <article class="flagship-row" id="paper-sphereclimate">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for SphereClimate-10" data-zoom-src="assets/thumbs/sphereclimate.jpg" data-zoom-caption="SphereClimate-10 & GlobalMet-10: Global 10-minute meteorological benchmark">
                 <img src="assets/thumbs/sphereclimate.jpg" alt="SphereClimate-10 interactive global 10-minute downscaling arena" loading="lazy">
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互地图</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -1906,8 +2073,8 @@
                 </h4>
                 <p class="flagship-authors"><span class="author-self">Yongan Zhang</span>, Zhiling Guo, Yuntian Chen, Zhenzhong Zeng, Yizheng Li, Ruizhe Deng, Jinyue Yan</p>
                 <p class="flagship-summary">
-                  <span data-i18n="en">Unites the first 477-station, 93.24M-observation global 10-minute meteorological benchmark (GlobalMet-10) with a pole-free icosahedral spherical generative engine that recovers rapid cloud-edge solar plunges and wind ramps while strictly enforcing zero nocturnal leakage.</span>
-                  <span data-i18n="zh">构建涵盖全球 477 个台站、9324 万条实测记录的 10 分钟气象基准 GlobalMet-10，并提出无极点二十面体球面生成引擎 SphereClimate-10，在严守晴空物理边界的前提下精准还原高频风光爬坡。</span>
+                  <span data-i18n="en">Unites the first <span class="md-teal">477-station, 93.24M-observation</span> global 10-minute meteorological benchmark (<code>GlobalMet-10</code>) with a <strong>pole-free icosahedral spherical generative engine</strong> that recovers rapid cloud-edge solar plunges and wind ramps while enforcing <span class="md-amber">zero nocturnal leakage</span>.</span>
+                  <span data-i18n="zh">构建涵盖<span class="md-teal">全球 477 个台站、9324 万条实测记录</span>的 10 分钟气象基准 <code>GlobalMet-10</code>，并提出<strong>无极点二十面体球面生成引擎</strong> <code>SphereClimate-10</code>，在严守<span class="md-amber">零夜间伪影边界</span>的前提下精准还原高频风光爬坡。</span>
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/SphereClimate-10/#global-map" target="_blank" rel="noopener">
@@ -1928,6 +2095,7 @@
             <article class="flagship-row" id="paper-coastal">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for Coastal urban energy security" data-zoom-src="assets/thumbs/coastal.jpg" data-zoom-caption="Coupled 3D urban-energy-transport resilience framework across Hong Kong and Greater London">
                 <img src="assets/thumbs/coastal.jpg" alt="Coupled 3D urban morphology, grid, and transport resilience architecture" loading="lazy">
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 双城官网</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -1948,8 +2116,8 @@
                 </h4>
                 <p class="flagship-authors"><span class="author-self">Yongan Zhang</span>, Yujie Jiang, Zhiling Guo, Yuntian Chen, Jinyue Yan</p>
                 <p class="flagship-summary">
-                  <span data-i18n="en">Evaluates 341,625 3D buildings and 85,427 road edges across Hong Kong and Greater London under Super Typhoon Mangkhut and Storm Eunice, demonstrating how 3D wind sheltering, storage sizing, and post-storm street clearance govern blackout cascades and multi-week recovery.</span>
-                  <span data-i18n="zh">基于香港与大伦敦 34.16 万栋三维建筑与 8.54 万条道路网络，在超强台风“山竹”与风暴“尤妮斯”实测记录上验证物理守恒的“三维城市形态—电网—交通”耦合框架，揭示三维风影遮蔽与灾后清障走廊对供电恢复的决定作用。</span>
+                  <span data-i18n="en">Evaluates <span class="md-teal">341,625 3D buildings and 85,427 road edges</span> across Hong Kong and Greater London under Super Typhoon Mangkhut and Storm Eunice, demonstrating how <strong>3D wind sheltering, storage sizing, and post-storm street clearance</strong> govern blackout cascades and <span class="md-amber">multi-week recovery</span>.</span>
+                  <span data-i18n="zh">基于香港与大伦敦 <span class="md-teal">34.16 万栋三维建筑与 8.54 万条道路网络</span>，在超强台风“山竹”与风暴“尤妮斯”实测记录上验证物理守恒的耦合框架，揭示<strong>三维风影遮蔽、储能配置与灾后清障走廊</strong>对<span class="md-amber">数周供电恢复</span>的决定作用。</span>
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener">
@@ -1973,6 +2141,7 @@
             <article class="flagship-row" id="paper-zdefc">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for ZDEFC" data-zoom-src="assets/thumbs/zdefc.jpg" data-zoom-caption="ZDEFC: Zero-Dialogue Environmental Fields for Concurrent Multi-Agent Software Engineering">
                 <img src="assets/thumbs/zdefc.jpg" alt="ZDEFC stigmergic multi-agent code integration architecture" loading="lazy">
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 沙盒官网</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -1993,8 +2162,8 @@
                 </h4>
                 <p class="flagship-authors"><span class="author-self">Yongan Zhang</span>, Zhiling Guo, Jinyue Yan</p>
                 <p class="flagship-summary">
-                  <span data-i18n="en">Eliminates drifting natural-language peer chat and serializing file locks in concurrent LLM coding teams by relocating coordination into the live repository syntax tree, bounded contract digests, and symmetric test-guarded barriers.</span>
-                  <span data-i18n="zh">提出零对话环境场协同架构 ZDEFC，摒弃易漂移的智能体自然语言群聊与串行化文件锁，直接通过共享代码库实时抽象语法树、有界接口契约摘要与对称测试屏障驱动多智能体并发编程。</span>
+                  <span data-i18n="en">Eliminates drifting natural-language peer chat and serializing file locks in concurrent LLM coding teams by relocating coordination into <code>AST-OCC</code> <strong>live repository syntax trees</strong>, <span class="md-teal">bounded contract digests</span>, and <span class="md-amber">symmetric test-guarded barriers</span>.</span>
+                  <span data-i18n="zh">提出零对话环境场协同架构 <code>ZDEFC</code>，摒弃易漂移的智能体自然语言群聊与串行化文件锁，直接通过<strong>共享代码库实时抽象语法树</strong>、<span class="md-teal">有界接口契约摘要</span>与<span class="md-amber">对称测试屏障</span>驱动多智能体并发编程。</span>
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/ZDEFC/" target="_blank" rel="noopener">
@@ -2018,6 +2187,7 @@
             <article class="flagship-row" id="paper-anchorts">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for AnchorTS" data-zoom-src="assets/thumbs/anchorts.jpg" data-zoom-caption="AnchorTS: Asymmetric modality decoupling for multimodal time-series forecasting">
                 <img src="assets/thumbs/anchorts.jpg" alt="AnchorTS and AnchorFuse multimodal time-series architecture" loading="lazy">
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 项目主页</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2033,13 +2203,13 @@
                 <h4 class="flagship-title">
                   <a href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener">
                     <span data-i18n="en">AnchorTS: Selective Text-Series Fusion for Multimodal Time-Series Forecasting</span>
-                    <span data-i18n="zh">AnchorTS：面向多模态时序预测的选择性文本—序列非对称融合框架</span>
+                    <span data-i18n="zh">AnchorTS：面向多模态时序预测的选择性文本与序列非对称融合框架</span>
                   </a>
                 </h4>
                 <p class="flagship-authors"><span class="author-self">Yongan Zhang</span>, Zhiling Guo</p>
                 <p class="flagship-summary">
-                  <span data-i18n="en">Decouples steady sensor autoregression (<code>g = 0</code> protected numeric anchor) from rare exogenous text shocks via a phase-aware Bi-FiLM gate and stop-gradient counterfactual decoy alignment, preventing routine-day accuracy dilution across weather and energy benchmarks.</span>
-                  <span data-i18n="zh">提出轻量插件式融合模块 AnchorFuse，将常态传感器自回归主轨（<code>g = 0</code> 无损兜底）与罕见突发文本冲击解耦，结合相位感知门控与反事实错配对齐屏障，消除日常噪声文本对常规预测精度的稀释。</span>
+                  <span data-i18n="en">Decouples <span class="md-teal">steady sensor autoregression</span> (<code>g = 0</code> protected numeric anchor) from rare exogenous text shocks via a <strong>phase-aware Bi-FiLM gate</strong> and stop-gradient counterfactual decoy alignment, preventing <span class="md-amber">routine-day accuracy dilution</span> across weather and energy benchmarks.</span>
+                  <span data-i18n="zh">提出轻量插件式融合模块 <code>AnchorFuse</code>，将<span class="md-teal">常态传感器自回归主轨</span>（<code>g = 0</code> 无损兜底）与罕见突发文本冲击解耦，结合<strong>相位感知门控与反事实对齐屏障</strong>，消除日常噪声文本对<span class="md-amber">常规预测精度的稀释</span>。</span>
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener">
@@ -2303,8 +2473,8 @@
                 <span data-i18n="zh">ZEUS 城市能源与灾害仿真平台构建</span>
               </h3>
               <p class="project-desc">
-                <span data-i18n="en">A full-stack city simulator that puts power grids, traffic, and extreme weather on one live engine—letting <strong>multi-agent workflows</strong> run real-time stress tests and emergency dispatch.</span>
-                <span data-i18n="zh">把城市电网、交通路网与极端灾害装进同一套全栈仿真引擎，用<strong>多智能体工作流</strong>直接跑通实时压力测试与应急调度。</span>
+                <span data-i18n="en">A <code>full-stack</code> city simulator that puts <span class="md-teal">power grids, traffic, and extreme weather</span> on one live engine, letting <strong>multi-agent workflows</strong> run <span class="md-amber">real-time stress tests and emergency dispatch</span>.</span>
+                <span data-i18n="zh">把<span class="md-teal">城市电网、交通路网与极端灾害</span>装进同一套 <code>全栈仿真</code> 引擎，用<strong>多智能体工作流</strong>直接跑通<span class="md-amber">实时压力测试与应急调度</span>。</span>
               </p>
             </div>
             <div class="tag-cluster">
@@ -2391,8 +2561,8 @@
                 <span class="project-year">2026.10</span>
               </div>
               <h3 class="award-title">
-                <span data-i18n="en">5th CNPC Technical Skills Competition — Artificial Intelligence (Kunlun Large Model) Track</span>
-                <span data-i18n="zh">中国石油第五届技术技能大赛 — 人工智能（昆仑大模型）竞赛</span>
+                <span data-i18n="en">5th CNPC Technical Skills Competition · Artificial Intelligence (Kunlun Large Model) Track</span>
+                <span data-i18n="zh">中国石油第五届技术技能大赛 · 人工智能（昆仑大模型）竞赛</span>
               </h3>
               <p class="award-org">
                 <span data-i18n="en">China National Petroleum Corporation (CNPC)</span>
