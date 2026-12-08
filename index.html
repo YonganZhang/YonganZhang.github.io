@@ -98,7 +98,7 @@
     a { color: var(--blue); text-decoration: none; }
     a:hover { text-decoration: underline; }
     :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
-    section[id] { scroll-margin-top: 64px; }
+    section[id], article[id], div[id] { scroll-margin-top: 72px; }
 
     /* Semantic Typography Hierarchy */
     h1 {
@@ -432,6 +432,235 @@
       font-size: 0.8rem;
       color: var(--ink-muted);
       line-height: 1.4;
+    }
+
+    /* One Story: 3-Layer Interactive Research Ecosystem */
+    #story.band-surface {
+      padding: 50px 0 54px;
+    }
+    .story-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .story-lead {
+      margin: 10px 0 22px;
+      font-size: 0.94rem;
+      color: var(--ink-body);
+      line-height: 1.62;
+      max-width: 82ch;
+    }
+    .story-hint {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--h2-teal);
+      background: var(--bg-white);
+      border: 1px solid rgba(14, 116, 144, 0.22);
+      padding: 6px 13px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .story-console {
+      display: grid;
+      grid-template-columns: 372px minmax(0, 1fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+    .story-layers-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .story-layer-tab {
+      appearance: none;
+      width: 100%;
+      text-align: left;
+      font-family: var(--font-sans);
+      background: var(--bg-white);
+      border: 1px solid var(--hairline-strong);
+      border-left: 4px solid transparent;
+      border-radius: 16px;
+      padding: 16px 18px;
+      cursor: pointer;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+    }
+    .story-layer-tab:hover {
+      border-color: rgba(14, 116, 144, 0.42);
+    }
+    .story-layer-tab.active {
+      border-color: rgba(14, 116, 144, 0.45);
+      border-left-color: var(--h2-teal);
+      box-shadow: 0 8px 24px rgba(14, 116, 144, 0.09);
+    }
+    .layer-step-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .layer-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--bg-band);
+      color: var(--ink-muted);
+      transition: background 0.16s ease, color 0.16s ease;
+    }
+    .story-layer-tab.active .layer-badge {
+      background: var(--h2-teal);
+      color: var(--bg-white);
+    }
+    .layer-count {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .layer-title {
+      font-size: 1.01rem;
+      font-weight: 750;
+      color: var(--ink);
+      line-height: 1.32;
+      letter-spacing: -0.012em;
+    }
+    .story-layer-tab.active .layer-title {
+      color: var(--h2-teal);
+    }
+    .layer-thesis {
+      font-size: 0.83rem;
+      color: var(--ink-body);
+      line-height: 1.48;
+    }
+    .layer-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+    .layer-chip {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--mint-bg);
+      color: var(--mint-fg);
+    }
+
+    .story-stage {
+      background: var(--bg-white);
+      border: 1px solid var(--hairline-strong);
+      border-radius: 18px;
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .story-panel[hidden] { display: none !important; }
+    .story-panel-head {
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--hairline);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .story-panel-title {
+      font-size: 1.12rem;
+      font-weight: 750;
+      color: var(--h2-teal);
+      margin: 0;
+      letter-spacing: -0.015em;
+    }
+    .story-panel-sub {
+      margin: 4px 0 0;
+      font-size: 0.88rem;
+      color: var(--ink-body);
+      line-height: 1.52;
+    }
+    .branch-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .branch-card {
+      background: #FAFAFC;
+      border: 1px solid var(--hairline-strong);
+      border-radius: 14px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 11px;
+    }
+    .branch-card.branch-wide {
+      grid-column: 1 / -1;
+    }
+    .branch-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+    .branch-name {
+      margin: 0;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--h3-caramel);
+      line-height: 1.32;
+    }
+    .branch-story {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--ink-body);
+      line-height: 1.54;
+    }
+    .story-mission-foot {
+      margin-top: 16px;
+      padding: 12px 18px;
+      background: var(--bg-white);
+      border: 1px solid var(--hairline-strong);
+      border-radius: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--ink-body);
+    }
+    .jump-highlight {
+      box-shadow: 0 0 0 2px var(--h2-teal), 0 12px 28px rgba(14, 116, 144, 0.14) !important;
+      transition: box-shadow 0.25s ease;
+    }
+
+    /* Band-aware Card Surfaces for Strict White / F5F5F7 Alternation */
+    .band-white .flagship-row,
+    .band-white .journal-table,
+    .band-white .major-award-box,
+    .band-white .honor-list-panel {
+      background: #FAFAFC;
+      border-color: var(--hairline-strong);
+    }
+    .band-white .thumb-frame {
+      background: var(--bg-white);
+    }
+    .band-surface .project-panel,
+    .band-surface .skill-domain {
+      background: var(--bg-white);
+    }
+    .site-footer.footer-white {
+      background: var(--bg-white);
     }
 
     /* Section Header & Filter Tabs */
@@ -943,6 +1172,10 @@
     }
 
     /* Responsive Breakpoints */
+    @media (max-width: 920px) {
+      .story-console { grid-template-columns: 1fr; }
+      .branch-grid { grid-template-columns: 1fr; }
+    }
     @media (max-width: 880px) {
       .hero-grid { grid-template-columns: 1fr; gap: 28px; }
       .hero-portrait-col { order: -1; align-items: flex-start; text-align: left; }
@@ -973,6 +1206,7 @@
       <nav aria-label="Primary">
         <ul class="nav-links">
           <li><a href="#about"><span data-i18n="en">About</span><span data-i18n="zh">关于</span></a></li>
+          <li><a href="#story"><span data-i18n="en">Story</span><span data-i18n="zh">科研主线</span></a></li>
           <li><a href="#publications"><span data-i18n="en">Publications</span><span data-i18n="zh">学术论文</span></a></li>
           <li><a href="#projects"><span data-i18n="en">Projects</span><span data-i18n="zh">核心项目</span></a></li>
           <li><a href="#honors"><span data-i18n="en">Honors</span><span data-i18n="zh">荣誉竞赛</span></a></li>
@@ -1112,8 +1346,392 @@
       </div>
     </section>
 
-    <!-- Band 2: Publications & Open-Science Works -->
-    <section id="publications" class="band-surface">
+    <!-- Band 2: One Story · 3-Layer Interactive Research Ecosystem -->
+    <section id="story" class="band-surface">
+      <div class="container">
+        <div class="story-title-row">
+          <h2>
+            <span data-i18n="en">One Story: Building an Industrial Agentic AI Ecosystem</span>
+            <span data-i18n="zh">一条主线：构建能源与物理世界的工业级 AI 智能体生态</span>
+          </h2>
+          <span class="story-hint">
+            <span data-i18n="en">Click or hover each layer to inspect branches</span>
+            <span data-i18n="zh">点击或悬停左侧层级，探索各分支影片与系统</span>
+          </span>
+        </div>
+        <p class="story-lead">
+          <span data-i18n="en">All of my research connects into one practical goal: making AI reliable enough to run real energy and physical infrastructure. Pure text models and coarse weather averages fail when storms hit power grids or underground sensors face heavy noise, while isolated models still leave engineers stitching workflows together by hand. My work builds upward across <strong>three connected layers</strong>, from physics-grounded data foundations, to energy and urban decision models, and finally to multi-agent software systems proven in industry.</span>
+          <span data-i18n="zh">我所有的研究都指向同一个目标：构建真正能跑在能源与物理基础设施里的工业级人工智能体系。纯文本模型与粗粒度气象均值一旦遇上极端风暴或井下强噪就会失真，而孤立的单点算法也依然替代不了复杂工程中的协同决策与软件开发。因此，全部工作沿着<strong>三层递进架构</strong>逐级向上生长：先打牢尊重物理规律的高频数据底座，再构建面向能源转型与城市抗灾的决策大脑，最终升级为经过大型工业命题检验的多智能体软件生态。</span>
+        </p>
+
+        <div class="story-console">
+          <!-- Left: 3-Layer Progressive Architecture Selector -->
+          <div class="story-layers-col" role="tablist" aria-label="Three-layer research ecosystem">
+            <button type="button" class="story-layer-tab active" role="tab" aria-selected="true" aria-controls="story-panel-1" id="story-tab-1" data-story-layer="1">
+              <div class="layer-step-row">
+                <span class="layer-badge"><span data-i18n="en">Layer 1</span><span data-i18n="zh">第一层</span></span>
+                <span class="layer-count"><span data-i18n="en">4 Research Branches</span><span data-i18n="zh">4 个核心分支</span></span>
+              </div>
+              <div class="layer-title">
+                <span data-i18n="en">Physical and Data Foundation</span>
+                <span data-i18n="zh">物理与数据底座</span>
+              </div>
+              <div class="layer-thesis">
+                <span data-i18n="en">Before AI can run in industry, it must respect physical laws and high-frequency reality.</span>
+                <span data-i18n="zh">人工智能要想进入工业现场，必须先敬畏物理守恒规律与高频实测数据。</span>
+              </div>
+              <div class="layer-chips">
+                <span class="layer-chip"><span data-i18n="en">Subsurface Physics</span><span data-i18n="zh">井下岩石与流体物理</span></span>
+                <span class="layer-chip">SphereClimate-10</span>
+                <span class="layer-chip">AnchorTS</span>
+                <span class="layer-chip">KöppenShift</span>
+              </div>
+            </button>
+
+            <button type="button" class="story-layer-tab" role="tab" aria-selected="false" aria-controls="story-panel-2" id="story-tab-2" data-story-layer="2">
+              <div class="layer-step-row">
+                <span class="layer-badge"><span data-i18n="en">Layer 2</span><span data-i18n="zh">第二层</span></span>
+                <span class="layer-count"><span data-i18n="en">3 Research Branches</span><span data-i18n="zh">3 个核心分支</span></span>
+              </div>
+              <div class="layer-title">
+                <span data-i18n="en">Energy and Urban Decision Brain</span>
+                <span data-i18n="zh">能源与城市决策大脑</span>
+              </div>
+              <div class="layer-thesis">
+                <span data-i18n="en">Turning physical foundation models into actionable decisions under climate extremes and energy transition.</span>
+                <span data-i18n="zh">把物理与数据底座转化为极端气候抗灾与全球清洁能源规划中的真实工程决策。</span>
+              </div>
+              <div class="layer-chips">
+                <span class="layer-chip">Global FPV</span>
+                <span class="layer-chip">GCIRI</span>
+                <span class="layer-chip"><span data-i18n="en">Coastal Energy Security</span><span data-i18n="zh">沿海城市能源安全</span></span>
+              </div>
+            </button>
+
+            <button type="button" class="story-layer-tab" role="tab" aria-selected="false" aria-controls="story-panel-3" id="story-tab-3" data-story-layer="3">
+              <div class="layer-step-row">
+                <span class="layer-badge"><span data-i18n="en">Layer 3</span><span data-i18n="zh">第三层</span></span>
+                <span class="layer-count"><span data-i18n="en">3 Research Branches</span><span data-i18n="zh">3 个核心分支</span></span>
+              </div>
+              <div class="layer-title">
+                <span data-i18n="en">Multi-Agent and Industrial Software Ecosystem</span>
+                <span data-i18n="zh">多智能体与工业软件生态</span>
+              </div>
+              <div class="layer-thesis">
+                <span data-i18n="en">Moving from isolated models to autonomous multi-agent engineering and full-stack industrial platforms.</span>
+                <span data-i18n="zh">跨越单点算法模型，构建自主并发的多智能体工程底座与全栈工业仿真软件。</span>
+              </div>
+              <div class="layer-chips">
+                <span class="layer-chip">ZDEFC</span>
+                <span class="layer-chip"><span data-i18n="en">ZEUS Platform</span><span data-i18n="zh">ZEUS 仿真平台</span></span>
+                <span class="layer-chip"><span data-i18n="en">Industrial Validation</span><span data-i18n="zh">工业擂台验证</span></span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Right: Interactive Branch Stories & Direct Video / Demo / Paper Jumps -->
+          <div class="story-stage">
+            <!-- Panel 1: Layer 1 -->
+            <div class="story-panel" id="story-panel-1" role="tabpanel" aria-labelledby="story-tab-1" data-story-panel="1">
+              <div class="story-panel-head">
+                <div>
+                  <h3 class="story-panel-title">
+                    <span data-i18n="en">Layer 1: Physical and Data Foundation</span>
+                    <span data-i18n="zh">第一层：物理与数据底座</span>
+                  </h3>
+                  <p class="story-panel-sub">
+                    <span data-i18n="en">Anchoring AI in fluid conservation, ten-minute meteorology, protected sensor dynamics, and one-kilometer climate trajectories.</span>
+                    <span data-i18n="zh">从井下岩石流体物理到全球十分钟高频气象与一公里气候带演变，让模型严守物理边界与真实时空动态。</span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="branch-grid">
+                <article class="branch-card">
+                  <div>
+                    <div class="branch-head">
+                      <h4 class="branch-name">
+                        <span data-i18n="en">Subsurface and Fluid Physics</span>
+                        <span data-i18n="zh">井下岩石与流体物理建模</span>
+                      </h4>
+                      <span class="mint-tag"><span data-i18n="en">Journal Foundation</span><span data-i18n="zh">国际期刊底座</span></span>
+                    </div>
+                    <p class="branch-story">
+                      <span data-i18n="en">Built anti-noise attention, Kolmogorov-Arnold networks, and domain foundation models for well-log reconstruction, transient electromagnetics, and reservoir fluid physics across international journals.</span>
+                      <span data-i18n="zh">围绕油气测井曲线重构、瞬变电磁反演与储层流体表征，将抗噪注意力与物理嵌入神经网络落地于真实地下工程数据，奠定物理建模根基。</span>
+                    </p>
+                  </div>
+                  <div class="pill-links">
+                    <a class="action-pill pill-accent" href="#pub-group-published" data-jump="#pub-group-published" data-jump-filter="published">
+                      <span data-i18n="en">Jump to Journal Papers</span><span data-i18n="zh">查看已发表期刊论文</span>
+                    </a>
+                    <a class="action-pill" href="https://scholar.google.com/citations?user=U4n759IAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+                  </div>
+                </article>
+
+                <article class="branch-card">
+                  <div>
+                    <div class="branch-head">
+                      <h4 class="branch-name">SphereClimate-10</h4>
+                      <span class="mint-tag"><span data-i18n="en">10-Min Global Weather</span><span data-i18n="zh">全球十分钟气象</span></span>
+                    </div>
+                    <p class="branch-story">
+                      <span data-i18n="en">Hourly grids erase sudden solar drops and wind gusts. Created a global ten-minute station benchmark and pole-free spherical generative engine with strict daylight conservation.</span>
+                      <span data-i18n="zh">逐小时气象网格会抹平骤变云影与阵风。构建全球十分钟实测基准与无极点球面生成引擎，在严守昼夜晴空边界下还原高频风光波动。</span>
+                    </p>
+                  </div>
+                  <div class="pill-links">
+                    <a class="action-pill pill-accent" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" target="_blank" rel="noopener">
+                      <span data-i18n="en">Watch Video</span><span data-i18n="zh">观看影片</span>
+                    </a>
+                    <a class="action-pill" href="https://yonganzhang.github.io/SphereClimate-10/#global-map" target="_blank" rel="noopener">
+                      <span data-i18n="en">Interactive Demo</span><span data-i18n="zh">交互地图</span>
+                    </a>
+                    <a class="action-pill" href="#paper-sphereclimate" data-jump="#paper-sphereclimate">
+                      <span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span>
+                    </a>
+                  </div>
+                </article>
+
+                <article class="branch-card">
+                  <div>
+                    <div class="branch-head">
+                      <h4 class="branch-name">AnchorTS</h4>
+                      <span class="mint-tag"><span data-i18n="en">Multimodal Time-Series</span><span data-i18n="zh">多模态时序解耦</span></span>
+                    </div>
+                    <p class="branch-story">
+                      <span data-i18n="en">Routine text bulletins often dilute calm-day forecasts. Decoupled a protected numeric sensor anchor from a gated event branch that opens only when genuine weather shocks arrive.</span>
+                      <span data-i18n="zh">日常例行公报混入数值模型易拉低晴天精度。通过非对称解耦稳守传感器主轨，仅在真实突发锋面到来时开启门控修正并自动拦截错配噪声。</span>
+                    </p>
+                  </div>
+                  <div class="pill-links">
+                    <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener">
+                      <span data-i18n="en">Watch Video &amp; Demo</span><span data-i18n="zh">项目主页与影片</span>
+                    </a>
+                    <a class="action-pill" href="#paper-anchorts" data-jump="#paper-anchorts">
+                      <span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span>
+                    </a>
+                  </div>
+                </article>
+
+                <article class="branch-card">
+                  <div>
+                    <div class="branch-head">
+                      <h4 class="branch-name">KöppenShift</h4>
+                      <span class="mint-tag"><span data-i18n="en">1 km Climate Zones</span><span data-i18n="zh">一公里气候带迁移</span></span>
+                    </div>
+                    <p class="branch-story">
+                      <span data-i18n="en">Reconstructed annual one-kilometer global climate zone shifts from 1980 to 2100 with an energy and moisture conserving network, exposing multi-decade transition traps across land and cities.</span>
+                      <span data-i18n="zh">以能量水汽守恒网络逐年重建全球一公里柯本气候带百年轨迹，揭示移动气候锋面如何将保护地、主粮产区与大都市困于跨年代过渡带。</span>
+                    </p>
+                  </div>
+                  <div class="pill-links">
+                    <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" target="_blank" rel="noopener">
+                      <span data-i18n="en">Watch Video</span><span data-i18n="zh">观看影片</span>
+                    </a>
+                    <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift/globe.html" target="_blank" rel="noopener">
+                      <span data-i18n="en">3D Globe</span><span data-i18n="zh">3D 地球</span>
+                    </a>
+                    <a class="action-pill" href="#paper-koppenshift" data-jump="#paper-koppenshift">
+                      <span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span>
+                    </a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Panel 2: Layer 2 -->
+            <div class="story-panel" id="story-panel-2" role="tabpanel" aria-labelledby="story-tab-2" data-story-panel="2" hidden>
+              <div class="story-panel-head">
+                <div>
+                  <h3 class="story-panel-title">
+                    <span data-i18n="en">Layer 2: Energy and Urban Decision Brain</span>
+                    <span data-i18n="zh">第二层：能源与城市决策大脑</span>
+                  </h3>
+                  <p class="story-panel-sub">
+                    <span data-i18n="en">Connecting physical baselines with LLM reasoning to guide global renewable siting, city resilience investment, and storm recovery.</span>
+                    <span data-i18n="zh">将物理基线与大模型推理深度结合，支撑全球清洁能源选址、城市基础设施韧性诊断与极端风暴应急恢复决策。</span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="branch-grid">
+                <article class="branch-card">
+                  <div>
+                    <div class="branch-head">
+                      <h4 class="branch-name">Global FPV</h4>
+                      <span class="mint-tag"><span data-i18n="en">Global Clean Energy</span><span data-i18n="zh">全球水上光伏规划</span></span>
+                    </div>
+                    <p class="branch-story">
+                      <span data-i18n="en">Evaluated nearly two hundred thousand lakes and reservoirs worldwide by coupling satellite hydrology, water-cooled PV physics, and LLM contextual reasoning, pinpointing onshore road and grid access as the primary deployment bottleneck.</span>
+                      <span data-i18n="zh">耦合卫星水文、水冷光伏物理与大模型情境推理评估全球近二十万座湖库，证实近岸道路与电网连接缺失才是超越组件成本的首要现实瓶颈。</span>
+                    </p>
+                  </div>
+                  <div class="pill-links">
+                    <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" target="_blank" rel="noopener">
+                      <span data-i18n="en">Watch Video</span><span data-i18n="zh">观看影片</span>
+                    </a>
+                    <a class="action-pill" href="https://yonganzhang.github.io/global-fpv-evidence-bounds/" target="_blank" rel="noopener">
+                      <span data-i18n="en">Interactive Demo</span><span data-i18n="zh">交互官网</span>
+                    </a>
+                    <a class="action-pill" href="#paper-fpv" data-jump="#paper-fpv">
+                      <span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span>
+                    </a>
+                  </div>
+                </article>
+
+                <article class="branch-card">
+                  <div>
+                    <div class="branch-head">
+                      <h4 class="branch-name">GCIRI Urban Resilience</h4>
+                      <span class="mint-tag"><span data-i18n="en">LLM Delphi Council</span><span data-i18n="zh">大模型德尔菲议会</span></span>
+                    </div>
+                    <p class="branch-story">
+                      <span data-i18n="en">Coupled an eight-model LLM Delphi council with multi-hazard physical baselines across all cities worldwide above one hundred thousand residents, uncovering a global post-disaster recovery blind spot and megacity absorption bottlenecks.</span>
+                      <span data-i18n="zh">将八模型德尔菲议会与多灾种局地物理基线耦合评估全球十万人口以上城市，揭示南北韧性断崖、全球灾后恢复盲区及超大城市吸收瓶颈。</span>
+                    </p>
+                  </div>
+                  <div class="pill-links">
+                    <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-gciri-global-urban-resilience/" target="_blank" rel="noopener">
+                      <span data-i18n="en">Interactive Showcase</span><span data-i18n="zh">成果主页</span>
+                    </a>
+                    <a class="action-pill" href="https://github.com/YonganZhang/global-city-resilience-paper2" target="_blank" rel="noopener">GitHub</a>
+                    <a class="action-pill" href="#paper-gciri" data-jump="#paper-gciri">
+                      <span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span>
+                    </a>
+                  </div>
+                </article>
+
+                <article class="branch-card branch-wide">
+                  <div>
+                    <div class="branch-head">
+                      <h4 class="branch-name">Coastal Urban Energy Security</h4>
+                      <span class="mint-tag"><span data-i18n="en">Hong Kong &amp; Greater London</span><span data-i18n="zh">香港与大伦敦双城推演</span></span>
+                    </div>
+                    <p class="branch-story">
+                      <span data-i18n="en">Coupled three-dimensional building morphology, power dispatch, and street networks under real typhoon and storm outage records, demonstrating how wind sheltering, storage sizing, and priority road clearance accelerate grid restoration by weeks.</span>
+                      <span data-i18n="zh">在香港与大伦敦真实台风与风暴停电记录上耦合三维建筑形态、电网调度与道路交通网络，量化揭示三维风影遮蔽、储能配置与灾后清障走廊如何将全城供电恢复提速数周。</span>
+                    </p>
+                  </div>
+                  <div class="pill-links">
+                    <a class="action-pill pill-accent" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" target="_blank" rel="noopener">
+                      <span data-i18n="en">Watch Video (Ep.1)</span><span data-i18n="zh">观看影片（上）</span>
+                    </a>
+                    <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep2.mp4" target="_blank" rel="noopener">
+                      <span data-i18n="en">Watch Video (Ep.2)</span><span data-i18n="zh">观看影片（下）</span>
+                    </a>
+                    <a class="action-pill" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener">
+                      <span data-i18n="en">Interactive Demo</span><span data-i18n="zh">双城交互官网</span>
+                    </a>
+                    <a class="action-pill" href="#paper-coastal" data-jump="#paper-coastal">
+                      <span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span>
+                    </a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Panel 3: Layer 3 -->
+            <div class="story-panel" id="story-panel-3" role="tabpanel" aria-labelledby="story-tab-3" data-story-panel="3" hidden>
+              <div class="story-panel-head">
+                <div>
+                  <h3 class="story-panel-title">
+                    <span data-i18n="en">Layer 3: Multi-Agent and Industrial Software Ecosystem</span>
+                    <span data-i18n="zh">第三层：多智能体与工业软件生态</span>
+                  </h3>
+                  <p class="story-panel-sub">
+                    <span data-i18n="en">Scaling from standalone algorithms to zero-dialogue multi-agent coding harnesses, full-stack city simulators, and national industrial deployments.</span>
+                    <span data-i18n="zh">从单点模型迈向零对话多智能体软件工程底座、全栈城市灾害仿真引擎与国家级工业命题实战落地。</span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="branch-grid">
+                <article class="branch-card">
+                  <div>
+                    <div class="branch-head">
+                      <h4 class="branch-name">ZDEFC Coding Harness</h4>
+                      <span class="mint-tag"><span data-i18n="en">Zero-Dialogue Agents</span><span data-i18n="zh">零对话多智能体开发</span></span>
+                    </div>
+                    <p class="branch-story">
+                      <span data-i18n="en">Eliminated drifting natural-language peer chat and blocking file locks by coordinating coding agents directly through the live repository syntax tree, compact interface contracts, and test barriers.</span>
+                      <span data-i18n="zh">摒弃易失真的多智能体自然语言群聊与串行文件锁，直接通过共享代码库实时语法树、紧凑接口契约与测试屏障驱动多智能体无冲突并发研发软件。</span>
+                    </p>
+                  </div>
+                  <div class="pill-links">
+                    <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" target="_blank" rel="noopener">
+                      <span data-i18n="en">Watch Video (Ep.1)</span><span data-i18n="zh">观看影片（上）</span>
+                    </a>
+                    <a class="action-pill" href="https://st.yongan.site/share-bj/zdefc-ep2-en.mp4" target="_blank" rel="noopener">
+                      <span data-i18n="en">Watch Video (Ep.2)</span><span data-i18n="zh">观看影片（下）</span>
+                    </a>
+                    <a class="action-pill" href="https://yonganzhang.github.io/ZDEFC/" target="_blank" rel="noopener">
+                      <span data-i18n="en">Interactive Demo</span><span data-i18n="zh">沙盒官网</span>
+                    </a>
+                    <a class="action-pill" href="#paper-zdefc" data-jump="#paper-zdefc">
+                      <span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span>
+                    </a>
+                  </div>
+                </article>
+
+                <article class="branch-card">
+                  <div>
+                    <div class="branch-head">
+                      <h4 class="branch-name">ZEUS Simulation Platform</h4>
+                      <span class="mint-tag"><span data-i18n="en">Full-Stack Engine</span><span data-i18n="zh">全栈城市仿真平台</span></span>
+                    </div>
+                    <p class="branch-story">
+                      <span data-i18n="en">Integrated urban power grids, traffic networks, and extreme weather into one full-stack simulation platform where multi-agent workflows run automated stress tests and emergency dispatch.</span>
+                      <span data-i18n="zh">把都市电网潮流、交通路网与极端灾害集成进同一套全栈仿真引擎，由多智能体工作流直接驱动实时态势监控、压力测试与应急调度。</span>
+                    </p>
+                  </div>
+                  <div class="pill-links">
+                    <a class="action-pill pill-accent" href="#project-zeus" data-jump="#project-zeus">
+                      <span data-i18n="en">Jump to Platform</span><span data-i18n="zh">查看平台模块</span>
+                    </a>
+                  </div>
+                </article>
+
+                <article class="branch-card branch-wide">
+                  <div>
+                    <div class="branch-head">
+                      <h4 class="branch-name">
+                        <span data-i18n="en">Industrial Validation and Arena Championships</span>
+                        <span data-i18n="zh">国家级揭榜挂帅与能源央企大模型实战验证</span>
+                      </h4>
+                      <span class="mint-tag"><span data-i18n="en">Proven in Industry</span><span data-i18n="zh">工业命题检验</span></span>
+                    </div>
+                    <p class="branch-story">
+                      <span data-i18n="en">Validated end-to-end domain LLM fine-tuning and multi-agent engineering on real industrial challenges, earning the 2026 Challenge Cup National Open Bidding Grand Prize and the 5th CNPC Kunlun Large Model AI First Prize.</span>
+                      <span data-i18n="zh">将垂类大模型微调与多智能体软件工程体系投入真实工业场景检验，获 2026 年度挑战杯“揭榜挂帅”全国特等奖与中国石油第五届人工智能（昆仑大模型）大赛一等奖。</span>
+                    </p>
+                  </div>
+                  <div class="pill-links">
+                    <a class="action-pill pill-accent" href="#honors" data-jump="#honors">
+                      <span data-i18n="en">Jump to Honors &amp; Awards</span><span data-i18n="zh">查看竞赛奖项</span>
+                    </a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-mission-foot">
+          <span>
+            <span data-i18n="en"><strong>Ecosystem Trajectory:</strong> Physics and high-frequency data feed domain decision models, which run inside multi-agent software harnesses built for real energy infrastructure.</span>
+            <span data-i18n="zh"><strong>演进闭环：</strong>物理守恒与高频数据支撑领域决策大脑，最终封装进多智能体协同底座与全栈工业软件，服务真实能源与基础设施运行。</span>
+          </span>
+          <a href="#publications" class="action-pill">
+            <span data-i18n="en">Browse All Publications</span>
+            <span data-i18n="zh">浏览全部学术成果</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 3: Publications & Open-Science Works -->
+    <section id="publications" class="band-white">
       <div class="container">
         <div class="section-head">
           <div>
@@ -1157,7 +1775,7 @@
 
           <div class="flagship-list">
             <!-- 1. Global Urban Infrastructure Resilience (GCIRI) -->
-            <article class="flagship-row">
+            <article class="flagship-row" id="paper-gciri">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for Global urban infrastructure resilience" data-zoom-src="assets/thumbs/gciri.jpg" data-zoom-caption="Global urban infrastructure resilience deficits and capacity bottlenecks">
                 <img src="assets/thumbs/gciri.jpg" alt="Global urban infrastructure resilience framework and global city resilience map" loading="lazy">
               </div>
@@ -1193,7 +1811,7 @@
             </article>
 
             <!-- 2. Global Floating Photovoltaics (Global FPV) -->
-            <article class="flagship-row">
+            <article class="flagship-row" id="paper-fpv">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for Global floating photovoltaics" data-zoom-src="assets/thumbs/fpv.jpg" data-zoom-caption="Three-level potential assessment of global floating photovoltaics">
                 <img src="assets/thumbs/fpv.jpg" alt="Global floating photovoltaics three-level potential maps" loading="lazy">
               </div>
@@ -1238,7 +1856,7 @@
             </article>
 
             <!-- 3. KöppenShift (GPS-Net) -->
-            <article class="flagship-row">
+            <article class="flagship-row" id="paper-koppenshift">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for KöppenShift" data-zoom-src="assets/thumbs/koppenshift.jpg" data-zoom-caption="Shifting climate zones trap global land in decades-long transitions (KöppenShift / GPS-Net)">
                 <img src="assets/thumbs/koppenshift.jpg" alt="KöppenShift annual 1 km global climate-zone transition benchmark" loading="lazy">
               </div>
@@ -1285,7 +1903,7 @@
             </article>
 
             <!-- 4. SphereClimate-10 & GlobalMet-10 -->
-            <article class="flagship-row">
+            <article class="flagship-row" id="paper-sphereclimate">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for SphereClimate-10" data-zoom-src="assets/thumbs/sphereclimate.jpg" data-zoom-caption="SphereClimate-10 & GlobalMet-10: Global 10-minute meteorological benchmark">
                 <img src="assets/thumbs/sphereclimate.jpg" alt="SphereClimate-10 interactive global 10-minute downscaling arena" loading="lazy">
               </div>
@@ -1327,7 +1945,7 @@
             </article>
 
             <!-- 5. Coastal Urban Energy Security -->
-            <article class="flagship-row">
+            <article class="flagship-row" id="paper-coastal">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for Coastal urban energy security" data-zoom-src="assets/thumbs/coastal.jpg" data-zoom-caption="Coupled 3D urban-energy-transport resilience framework across Hong Kong and Greater London">
                 <img src="assets/thumbs/coastal.jpg" alt="Coupled 3D urban morphology, grid, and transport resilience architecture" loading="lazy">
               </div>
@@ -1372,7 +1990,7 @@
             </article>
 
             <!-- 6. ZDEFC (ACM TOSEM) -->
-            <article class="flagship-row">
+            <article class="flagship-row" id="paper-zdefc">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for ZDEFC" data-zoom-src="assets/thumbs/zdefc.jpg" data-zoom-caption="ZDEFC: Zero-Dialogue Environmental Fields for Concurrent Multi-Agent Software Engineering">
                 <img src="assets/thumbs/zdefc.jpg" alt="ZDEFC stigmergic multi-agent code integration architecture" loading="lazy">
               </div>
@@ -1417,7 +2035,7 @@
             </article>
 
             <!-- 7. AnchorTS (IJCAI 2027) -->
-            <article class="flagship-row">
+            <article class="flagship-row" id="paper-anchorts">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for AnchorTS" data-zoom-src="assets/thumbs/anchorts.jpg" data-zoom-caption="AnchorTS: Asymmetric modality decoupling for multimodal time-series forecasting">
                 <img src="assets/thumbs/anchorts.jpg" alt="AnchorTS and AnchorFuse multimodal time-series architecture" loading="lazy">
               </div>
@@ -1674,8 +2292,8 @@
       </div>
     </section>
 
-    <!-- Band 3: Core Projects & Platforms -->
-    <section id="projects" class="band-white">
+    <!-- Band 4: Core Projects & Platforms -->
+    <section id="projects" class="band-surface">
       <div class="container">
         <div class="section-head">
           <div>
@@ -1691,7 +2309,7 @@
         </div>
 
         <div class="projects-grid">
-          <article class="project-panel">
+          <article class="project-panel" id="project-zeus">
             <div>
               <div class="project-top">
                 <span class="mint-tag">
@@ -1747,8 +2365,8 @@
       </div>
     </section>
 
-    <!-- Band 4: Honors, Competitions & Scholarships -->
-    <section id="honors" class="band-surface">
+    <!-- Band 5: Honors, Competitions & Scholarships -->
+    <section id="honors" class="band-white">
       <div class="container">
         <div class="section-head">
           <div>
@@ -1877,8 +2495,8 @@
       </div>
     </section>
 
-    <!-- Band 5: Education & Energy x AI Skills Matrix -->
-    <section id="education" class="band-white">
+    <!-- Band 6: Education & Energy x AI Skills Matrix -->
+    <section id="education" class="band-surface">
       <div class="container">
         <div class="edu-skills-grid">
           <!-- Education Column -->
@@ -1993,7 +2611,7 @@
   </main>
 
   <!-- Footer -->
-  <footer class="site-footer">
+  <footer class="site-footer footer-white">
     <div class="container footer-inner">
       <div>
         <span data-i18n="en">© 2026 Yongan Zhang (张永安) · The Hong Kong Polytechnic University · Contact: <a href="mailto:yongan.zhang@connect.polyu.hk">yongan.zhang@connect.polyu.hk</a> / <a href="mailto:a374456248@outlook.com">a374456248@outlook.com</a></span>
@@ -2059,29 +2677,93 @@
         });
       });
 
+      // One Story 3-Layer Interactive Controller (Click, Hover & Keyboard)
+      var storyTabs = document.querySelectorAll('[data-story-layer]');
+      var storyPanels = document.querySelectorAll('[data-story-panel]');
+
+      function activateStoryLayer(layerId) {
+        storyTabs.forEach(function (tab) {
+          var isMatch = tab.getAttribute('data-story-layer') === String(layerId);
+          tab.classList.toggle('active', isMatch);
+          tab.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        });
+        storyPanels.forEach(function (panel) {
+          var isMatch = panel.getAttribute('data-story-panel') === String(layerId);
+          panel.hidden = !isMatch;
+        });
+      }
+
+      storyTabs.forEach(function (tab) {
+        var lid = tab.getAttribute('data-story-layer');
+        tab.addEventListener('click', function () { activateStoryLayer(lid); });
+        tab.addEventListener('mouseenter', function () { activateStoryLayer(lid); });
+        tab.addEventListener('keydown', function (e) {
+          var idx = parseInt(lid, 10);
+          if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+            e.preventDefault();
+            var next = idx >= 3 ? 1 : idx + 1;
+            activateStoryLayer(next);
+            var nt = document.querySelector('[data-story-layer="' + next + '"]');
+            if (nt) nt.focus();
+          } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+            e.preventDefault();
+            var prev = idx <= 1 ? 3 : idx - 1;
+            activateStoryLayer(prev);
+            var pt = document.querySelector('[data-story-layer="' + prev + '"]');
+            if (pt) pt.focus();
+          }
+        });
+      });
+
       // Publication Segmented Filter
       var filterTabs = document.querySelectorAll('[data-filter]');
       var workingGroup = document.getElementById('pub-group-working');
       var publishedGroup = document.getElementById('pub-group-published');
 
+      function applyPubFilter(mode) {
+        filterTabs.forEach(function (t) {
+          var active = t.getAttribute('data-filter') === mode;
+          t.classList.toggle('active', active);
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        if (mode === 'published') {
+          workingGroup.hidden = true;
+          publishedGroup.hidden = false;
+        } else if (mode === 'working') {
+          workingGroup.hidden = false;
+          publishedGroup.hidden = true;
+        } else {
+          workingGroup.hidden = false;
+          publishedGroup.hidden = false;
+        }
+      }
+
       filterTabs.forEach(function (tab) {
         tab.addEventListener('click', function () {
-          var mode = tab.getAttribute('data-filter');
-          filterTabs.forEach(function (t) {
-            var active = t === tab;
-            t.classList.toggle('active', active);
-            t.setAttribute('aria-selected', active ? 'true' : 'false');
-          });
-          if (mode === 'published') {
-            workingGroup.hidden = true;
-            publishedGroup.hidden = false;
-          } else if (mode === 'working') {
-            workingGroup.hidden = false;
-            publishedGroup.hidden = true;
-          } else {
-            workingGroup.hidden = false;
-            publishedGroup.hidden = false;
+          applyPubFilter(tab.getAttribute('data-filter'));
+        });
+      });
+
+      // Smooth Jump from One Story to Target Paper / Platform / Award
+      document.querySelectorAll('[data-jump]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          var sel = link.getAttribute('data-jump');
+          var forceFilter = link.getAttribute('data-jump-filter');
+          var target = sel ? document.querySelector(sel) : null;
+          if (!target) return;
+          e.preventDefault();
+          if (forceFilter) {
+            applyPubFilter(forceFilter);
+          } else if (target.closest('#pub-group-working') && workingGroup.hidden) {
+            applyPubFilter('all');
+          } else if (target.closest('#pub-group-published') && publishedGroup.hidden) {
+            applyPubFilter('all');
           }
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          target.classList.add('jump-highlight');
+          setTimeout(function () {
+            target.classList.remove('jump-highlight');
+          }, 1800);
         });
       });
 
