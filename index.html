@@ -452,7 +452,13 @@
       display: grid;
       grid-template-columns: minmax(0, 1fr) 358px;
       gap: 32px;
-      align-items: start;
+      align-items: stretch;
+    }
+    .hero-intro-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
     }
     .hero-affiliation {
       display: inline-flex;
@@ -551,8 +557,15 @@
       display: flex;
       flex-direction: column;
       align-items: center;
+      justify-content: space-between;
       text-align: center;
+      height: 100%;
       padding-top: 2px;
+    }
+    .portrait-top-group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
     }
     .portrait-ring {
       width: 132px;
@@ -585,6 +598,7 @@
     /* Executive Scholar Snapshot Card (Frosted Apple Surface) */
     .exec-scholar-card {
       width: 100%;
+      flex: 1;
       text-align: left;
       background: linear-gradient(180deg, rgba(249, 250, 252, 0.94) 0%, rgba(244, 245, 248, 0.90) 100%);
       backdrop-filter: saturate(180%) blur(18px);
@@ -595,6 +609,7 @@
       box-shadow: 0 12px 30px rgba(15, 23, 42, 0.055), inset 0 1px 0 rgba(255, 255, 255, 0.92);
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
       gap: 9px;
     }
     .exec-card-kicker {
@@ -673,17 +688,20 @@
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 20px;
+      align-items: stretch;
     }
     .ledger-item {
+      height: 100%;
       display: flex;
       flex-direction: column;
-      gap: 2px;
+      gap: 3px;
     }
     .ledger-val {
-      font-size: 1.18rem;
-      font-weight: 750;
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 700;
       color: var(--ink);
-      letter-spacing: -0.02em;
+      letter-spacing: -0.01em;
     }
     .ledger-label {
       font-size: 0.8rem;
@@ -729,10 +747,12 @@
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
       margin-bottom: 14px;
+      align-items: stretch;
     }
     .story-layer-tab {
       appearance: none;
       width: 100%;
+      height: 100%;
       text-align: left;
       font-family: var(--font-sans);
       background: var(--bg-white);
@@ -744,6 +764,7 @@
       transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
       gap: 3px;
     }
     .story-layer-tab:hover {
@@ -800,13 +821,16 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
+      align-items: stretch;
     }
     .visual-grid-3 {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 14px;
+      align-items: stretch;
     }
     .visual-story-card {
+      height: 100%;
       background: var(--bg-white);
       border: 1px solid var(--hairline-strong);
       border-radius: 16px;
@@ -815,6 +839,13 @@
       flex-direction: column;
       justify-content: space-between;
       box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    [data-video-src] {
+      cursor: pointer !important;
+    }
+    .zoom-chip.play-chip {
+      background: rgba(14, 116, 144, 0.88);
+      border-color: rgba(255, 255, 255, 0.3);
     }
     .story-visual {
       width: 100%;
@@ -1180,8 +1211,10 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 22px;
+      align-items: stretch;
     }
     .project-panel {
+      height: 100%;
       background: var(--bg-band);
       border: 1px solid var(--hairline);
       border-radius: 16px;
@@ -1227,14 +1260,20 @@
       display: grid;
       grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
       gap: 28px;
-      align-items: start;
+      align-items: stretch;
     }
     .major-awards-stack {
+      height: 100%;
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
       gap: 14px;
     }
     .major-award-box {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
       background: var(--bg-white);
       border: 1px solid var(--hairline);
       border-left: 3px solid var(--h3-caramel);
@@ -1269,16 +1308,20 @@
       color: var(--ink-muted);
     }
     .honor-list-panel {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
       background: var(--bg-white);
       border: 1px solid var(--hairline);
       border-radius: 14px;
-      padding: 6px 20px;
+      padding: 8px 20px;
     }
     .honor-item {
       display: grid;
       grid-template-columns: 76px minmax(0, 1fr);
       gap: 14px;
-      padding: 13px 0;
+      padding: 12px 0;
       border-bottom: 1px solid var(--hairline);
       align-items: baseline;
     }
@@ -1298,19 +1341,33 @@
     /* Education & Energy x AI Skills Matrix */
     .edu-skills-grid {
       display: grid;
-      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-      gap: 36px;
-      align-items: start;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+      gap: 32px;
+      align-items: stretch;
     }
-    .edu-timeline {
+    .edu-skills-grid > div {
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      height: 100%;
+    }
+    .edu-timeline {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
       margin-top: 16px;
     }
     .edu-entry {
-      padding-left: 16px;
-      border-left: 2px solid rgba(14, 116, 144, 0.35);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: var(--bg-white);
+      border: 1px solid var(--hairline);
+      border-left: 3px solid var(--h2-teal);
+      border-radius: 14px;
+      padding: 15px 18px;
     }
     .edu-period {
       font-family: var(--font-mono);
@@ -1339,13 +1396,19 @@
     }
 
     .skills-matrix {
+      flex: 1;
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
       gap: 14px;
       margin-top: 16px;
     }
     .skill-domain {
-      background: var(--bg-band);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: var(--bg-white);
       border: 1px solid var(--hairline);
       border-radius: 14px;
       padding: 16px 18px;
@@ -1432,6 +1495,122 @@
       cursor: pointer;
     }
 
+    /* Apple-Frosted 1080p HTML5 Video Modal (<dialog>) */
+    dialog.video-modal {
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 20px;
+      padding: 0;
+      width: min(980px, 92vw);
+      max-width: 980px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: saturate(180%) blur(24px);
+      -webkit-backdrop-filter: saturate(180%) blur(24px);
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.36);
+      color: var(--ink);
+      overflow: hidden;
+    }
+    dialog.video-modal::backdrop {
+      background: rgba(15, 23, 42, 0.76);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .video-modal-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .video-modal-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      padding: 13px 18px;
+      border-bottom: 1px solid var(--hairline);
+      background: rgba(248, 250, 252, 0.88);
+    }
+    .video-modal-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+    .video-badge-1080 {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: var(--h2-teal);
+      color: #FFFFFF;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .video-modal-title {
+      font-family: var(--font-display);
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+    .video-modal-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .video-ep-switch {
+      display: inline-flex;
+      background: var(--bg-well);
+      padding: 2px;
+      border-radius: 999px;
+      gap: 2px;
+    }
+    .video-ep-switch[hidden] { display: none !important; }
+    .video-ep-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-body);
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 650;
+      padding: 3.5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .video-ep-btn.active {
+      background: var(--bg-white);
+      color: var(--h2-teal);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+    .video-modal-close {
+      border: 1px solid var(--hairline-strong);
+      background: var(--bg-white);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 4.5px 13px;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    .video-modal-close:hover {
+      background: var(--bg-band);
+    }
+    .video-player-stage {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0B0F17;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .video-player-stage video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      outline: none;
+    }
+
     /* Responsive Breakpoints */
     @media (max-width: 960px) {
       .hero-grid { grid-template-columns: 1fr; gap: 24px; }
@@ -1493,82 +1672,88 @@
     <section id="about" class="hero-band">
       <div class="container">
         <div class="hero-grid">
-          <div>
-            <div class="hero-affiliation">
-              <span data-i18n="en">Ph.D. Candidate (Year 3) · The Hong Kong Polytechnic University · DigiEnergy Lab</span>
-              <span data-i18n="zh">香港理工大学 · 建筑环境及能源工程学系 DigiEnergy Lab · 博士研究生（三年级）</span>
-            </div>
-
-            <h1 class="hero-name">
-              <span data-i18n="en">Yongan Zhang <span class="hero-name-alt">张永安</span></span>
-              <span data-i18n="zh">张永安 <span class="hero-name-alt">Yongan Zhang</span></span>
-            </h1>
-
-            <div class="hero-badges-wrap" aria-label="Key academic and engineering highlights">
-              <div class="hero-badges">
-                <span class="h-badge hb-teal"><span data-i18n="en">🎓 PolyU Ph.D.</span><span data-i18n="zh">🎓 香港理工博士生</span></span>
-                <span class="h-badge hb-amber"><span data-i18n="en">🏆 2026 Challenge Cup Grand Prize</span><span data-i18n="zh">🏆 2026 挑战杯全国特等奖</span></span>
-                <span class="h-badge hb-rose"><span data-i18n="en">🥇 CNPC AI First Prize</span><span data-i18n="zh">🥇 中国石油 AI 大赛一等奖</span></span>
-                <span class="h-badge hb-mint"><span data-i18n="en">📚 16 Published Papers</span><span data-i18n="zh">📚 16 篇国际期刊论文</span></span>
+          <div class="hero-intro-col">
+            <div class="hero-intro-top">
+              <div class="hero-affiliation">
+                <span data-i18n="en">Ph.D. Candidate (Year 3) · The Hong Kong Polytechnic University · DigiEnergy Lab</span>
+                <span data-i18n="zh">香港理工大学 · 建筑环境及能源工程学系 DigiEnergy Lab · 博士研究生（三年级）</span>
               </div>
-              <div class="hero-badges">
-                <span class="h-badge hb-indigo"><span data-i18n="en">📈 194+ Citations</span><span data-i18n="zh">📈 194+ 学术引用</span></span>
-                <span class="h-badge hb-violet"><span data-i18n="en">🤖 LLM Agents</span><span data-i18n="zh">🤖 大模型多智能体</span></span>
-                <span class="h-badge hb-cyan"><span data-i18n="en">🌍 Climate &amp; Energy AI</span><span data-i18n="zh">🌍 气候与能源 AI</span></span>
-                <span class="h-badge hb-orange"><span data-i18n="en">🔥 PyTorch &amp; CUDA</span><span data-i18n="zh">🔥 PyTorch 与 CUDA</span></span>
-                <span class="h-badge hb-slate"><span data-i18n="en">💻 Open-Source Builder</span><span data-i18n="zh">💻 开源工业软件研发</span></span>
+
+              <h1 class="hero-name">
+                <span data-i18n="en">Yongan Zhang <span class="hero-name-alt">张永安</span></span>
+                <span data-i18n="zh">张永安 <span class="hero-name-alt">Yongan Zhang</span></span>
+              </h1>
+
+              <div class="hero-badges-wrap" aria-label="Key academic and engineering highlights">
+                <div class="hero-badges">
+                  <span class="h-badge hb-teal"><span data-i18n="en">🎓 PolyU Ph.D.</span><span data-i18n="zh">🎓 香港理工博士生</span></span>
+                  <span class="h-badge hb-amber"><span data-i18n="en">🏆 2026 Challenge Cup Grand Prize</span><span data-i18n="zh">🏆 2026 挑战杯全国特等奖</span></span>
+                  <span class="h-badge hb-rose"><span data-i18n="en">🥇 CNPC AI First Prize</span><span data-i18n="zh">🥇 中国石油 AI 大赛一等奖</span></span>
+                  <span class="h-badge hb-mint"><span data-i18n="en">📚 Energy &amp; AI Journals</span><span data-i18n="zh">📚 国际能源与 AI 期刊</span></span>
+                </div>
+                <div class="hero-badges">
+                  <span class="h-badge hb-indigo"><span data-i18n="en">⚡ Multi-Agent Harness</span><span data-i18n="zh">⚡ 多智能体工程</span></span>
+                  <span class="h-badge hb-violet"><span data-i18n="en">🤖 LLM Agents</span><span data-i18n="zh">🤖 大模型多智能体</span></span>
+                  <span class="h-badge hb-cyan"><span data-i18n="en">🌍 Climate &amp; Energy AI</span><span data-i18n="zh">🌍 气候与能源 AI</span></span>
+                  <span class="h-badge hb-orange"><span data-i18n="en">🔥 PyTorch &amp; CUDA</span><span data-i18n="zh">🔥 PyTorch 与 CUDA</span></span>
+                  <span class="h-badge hb-slate"><span data-i18n="en">💻 Open-Source Builder</span><span data-i18n="zh">💻 开源工业软件研发</span></span>
+                </div>
               </div>
+
+              <p class="hero-positioning">
+                <span data-i18n="en">From <strong>LLM fine-tuning to multi-agent systems</strong>, I build <span class="md-amber">AI software and industrial platforms</span> that run in <span class="md-teal">real energy and physical infrastructure</span>.</span>
+                <span data-i18n="zh">从<strong>大模型微调迈向多智能体系统</strong>，深耕<span class="md-teal">能源交叉领域</span>，打造能落地的<span class="md-amber">工业级软件系统</span>。</span>
+              </p>
+
+              <p class="hero-bio">
+                <span data-i18n="en">I am a Ph.D. candidate at The Hong Kong Polytechnic University, advised by <strong>Prof. Jinyue Yan</strong> and <strong>Prof. Dongxiao Zhang</strong>, with training across <code>Petroleum Engineering</code>, <code>Computer Science</code>, and <code>Energy Systems</code>. Starting from domain LLM fine-tuning and advancing into autonomous agent and multi-agent engineering, I focus on turning AI into <span class="md-amber">working software systems and industrial applications</span> for <span class="md-teal">climate modeling</span>, <span class="md-teal">urban resilience</span>, <span class="md-teal">renewable energy</span>, and <span class="md-teal">subsurface engineering</span>. My work spans international energy and AI journals with multiple new manuscripts currently under review at flagship venues, and has earned the 2026 <strong>Challenge Cup Grand Prize</strong> and <strong>CNPC AI First Prize</strong>.</span>
+                <span data-i18n="zh">香港理工大学三年级博士研究生，师从<strong>严晋跃院士</strong>与<strong>张东晓院士</strong>，学术背景横跨<code>石油工程</code>、<code>计算机科学</code>与<code>能源系统</code>。研究从早期垂类大模型微调起步，逐步深入到大模型智能体与多智能体协同系统，长期聚焦<span class="md-teal">气象模拟</span>、<span class="md-teal">城市韧性</span>、<span class="md-teal">新能源系统</span>与<span class="md-teal">油气开发</span>等能源交叉领域的<span class="md-amber">工业级应用落地与软件系统研发</span>。相关成果已在多本国际学术期刊发表，多项智能体工程与能源系统新工作正处于顶刊与顶会审稿阶段，并获 2026 年<strong>挑战杯“揭榜挂帅”全国特等奖</strong>与<strong>中国石油人工智能大赛一等奖</strong>。</span>
+              </p>
             </div>
 
-            <p class="hero-positioning">
-              <span data-i18n="en">From <strong>LLM fine-tuning to multi-agent systems</strong>, I build <span class="md-amber">AI software and industrial platforms</span> that run in <span class="md-teal">real energy and physical infrastructure</span>.</span>
-              <span data-i18n="zh">从<strong>大模型微调迈向多智能体系统</strong>，深耕<span class="md-teal">能源交叉领域</span>，打造能落地的<span class="md-amber">工业级软件系统</span>。</span>
-            </p>
+            <div class="hero-intro-bottom">
+              <div class="hero-cta-row">
+                <a class="btn-primary" href="assets/Yongan_Zhang_CV_EN.pdf" download="Yongan_Zhang_CV_2026-12-08.pdf">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>Download CV (EN PDF)</span>
+                </a>
+                <a class="btn-secondary" href="assets/Yongan_Zhang_CV_ZH.pdf" download="张永安_简历_2026-12-08.pdf">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>下载中文简历 (PDF)</span>
+                </a>
+              </div>
 
-            <p class="hero-bio">
-              <span data-i18n="en">I am a Ph.D. candidate at The Hong Kong Polytechnic University, advised by <strong>Prof. Jinyue Yan</strong> and <strong>Prof. Dongxiao Zhang</strong>, with training across <code>Petroleum Engineering</code>, <code>Computer Science</code>, and <code>Energy Systems</code>. Starting from domain LLM fine-tuning and advancing into autonomous agent and multi-agent engineering, I focus on turning AI into <span class="md-amber">working software systems and industrial applications</span> for <span class="md-teal">climate modeling</span>, <span class="md-teal">urban resilience</span>, <span class="md-teal">renewable energy</span>, and <span class="md-teal">subsurface engineering</span>. My work spans international energy and AI journals with multiple new manuscripts currently under review at flagship venues, and has earned the 2026 <strong>Challenge Cup Grand Prize</strong> and <strong>CNPC AI First Prize</strong>.</span>
-              <span data-i18n="zh">香港理工大学三年级博士研究生，师从<strong>严晋跃院士</strong>与<strong>张东晓院士</strong>，学术背景横跨<code>石油工程</code>、<code>计算机科学</code>与<code>能源系统</code>。研究从早期垂类大模型微调起步，逐步深入到大模型智能体与多智能体协同系统，长期聚焦<span class="md-teal">气象模拟</span>、<span class="md-teal">城市韧性</span>、<span class="md-teal">新能源系统</span>与<span class="md-teal">油气开发</span>等能源交叉领域的<span class="md-amber">工业级应用落地与软件系统研发</span>。相关成果已在多本国际学术期刊发表，多项智能体工程与能源系统新工作正处于顶刊与顶会审稿阶段，并获 2026 年<strong>挑战杯“揭榜挂帅”全国特等奖</strong>与<strong>中国石油人工智能大赛一等奖</strong>。</span>
-            </p>
-
-            <div class="hero-cta-row">
-              <a class="btn-primary" href="assets/Yongan_Zhang_CV_EN.pdf" download="Yongan_Zhang_CV_2026-12-08.pdf">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                <span>Download CV (EN PDF)</span>
-              </a>
-              <a class="btn-secondary" href="assets/Yongan_Zhang_CV_ZH.pdf" download="张永安_简历_2026-12-08.pdf">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                <span>下载中文简历 (PDF)</span>
-              </a>
-            </div>
-
-            <div class="social-row" aria-label="Academic profiles and contact">
-              <a class="social-link" href="https://scholar.google.com/citations?user=U4n759IAAAAJ" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm0 14.2L5 13.38V17c0 2.76 3.13 5 7 5s7-2.24 7-5v-3.62L12 17.2z"/></svg>
-                <span>Google Scholar</span>
-              </a>
-              <a class="social-link" href="https://github.com/YonganZhang" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5z"/></svg>
-                <span>github.com/YonganZhang</span>
-              </a>
-              <a class="social-link" href="mailto:yongan.zhang@connect.polyu.hk">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                <span>yongan.zhang@connect.polyu.hk</span>
-              </a>
-              <a class="social-link" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                <span data-i18n="en">DigiEnergy Lab Profile</span>
-                <span data-i18n="zh">实验室个人主页</span>
-              </a>
+              <div class="social-row" aria-label="Academic profiles and contact">
+                <a class="social-link" href="https://scholar.google.com/citations?user=U4n759IAAAAJ" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm0 14.2L5 13.38V17c0 2.76 3.13 5 7 5s7-2.24 7-5v-3.62L12 17.2z"/></svg>
+                  <span>Google Scholar</span>
+                </a>
+                <a class="social-link" href="https://github.com/YonganZhang" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5z"/></svg>
+                  <span>github.com/YonganZhang</span>
+                </a>
+                <a class="social-link" href="mailto:yongan.zhang@connect.polyu.hk">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>yongan.zhang@connect.polyu.hk</span>
+                </a>
+                <a class="social-link" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                  <span data-i18n="en">DigiEnergy Lab Profile</span>
+                  <span data-i18n="zh">实验室个人主页</span>
+                </a>
+              </div>
             </div>
           </div>
 
           <div class="hero-portrait-col">
-            <div class="portrait-ring">
-              <img src="assets/avatar.jpg" width="132" height="132" alt="Portrait of Yongan Zhang (张永安)">
-            </div>
-            <div class="portrait-meta">
-              <span data-i18n="en"><strong>Hong Kong SAR</strong> · Dept. of BEEE, PolyU<br>Advisors: Prof. Jinyue Yan &amp; Prof. Dongxiao Zhang</span>
-              <span data-i18n="zh"><strong>中国香港</strong> · 香港理工大学 BEEE 学系<br>导师：严晋跃院士、张东晓院士</span>
+            <div class="portrait-top-group">
+              <div class="portrait-ring">
+                <img src="assets/avatar.jpg" width="132" height="132" alt="Portrait of Yongan Zhang (张永安)">
+              </div>
+              <div class="portrait-meta">
+                <span data-i18n="en"><strong>Hong Kong SAR</strong> · Dept. of BEEE, PolyU<br>Advisors: Prof. Jinyue Yan &amp; Prof. Dongxiao Zhang</span>
+                <span data-i18n="zh"><strong>中国香港</strong> · 香港理工大学 BEEE 学系<br>导师：严晋跃院士、张东晓院士</span>
+              </div>
             </div>
 
             <aside class="exec-scholar-card" aria-label="Executive Scholar Snapshot">
@@ -1594,8 +1779,8 @@
                   <span data-i18n="zh">🏆 核心荣誉</span>
                 </div>
                 <p class="exec-group-body">
-                  <span data-i18n="en"><strong>2026 Challenge Cup Grand Prize</strong> · <span class="md-amber">5th CNPC Kunlun AI First Prize</span> · <code>National Scholarship (Top 1%)</code></span>
-                  <span data-i18n="zh"><strong>2026 挑战杯全国特等奖</strong> · <span class="md-amber">第五届中石油昆仑 AI 一等奖</span> · <code>国家奖学金 (Top 1%)</code></span>
+                  <span data-i18n="en"><strong>2026 Challenge Cup Grand Prize</strong> · <span class="md-amber">5th CNPC Kunlun AI First Prize</span> · <code>National Scholarship</code></span>
+                  <span data-i18n="zh"><strong>2026 挑战杯全国特等奖</strong> · <span class="md-amber">第五届中石油昆仑 AI 一等奖</span> · <code>研究生国家奖学金</code></span>
                 </p>
               </div>
 
@@ -1605,31 +1790,34 @@
                   <span data-i18n="zh">📄 代表性成果</span>
                 </div>
                 <p class="exec-group-body">
-                  <span data-i18n="en"><strong>16 Published Journals</strong> (incl. <em>Petroleum Exploration and Development</em> <span class="exec-star-pill">⭐ Student 1st Author</span>, <em>Physics of Fluids</em>, <em>IEEE GRSL</em>) · <strong>7 Works Under Review</strong> (<span class="md-teal">Nature Portfolio &amp; CCF-A</span>)</span>
-                  <span data-i18n="zh"><strong>16 篇国际期刊</strong>（含 <em>《石油勘探与开发》</em> <span class="exec-star-pill">⭐ 学生一作</span>、<em>Physics of Fluids</em>、<em>IEEE GRSL</em>） · <strong>7 项在审代表作</strong>（<span class="md-teal">Nature 子刊与 CCF-A</span>）</span>
+                  <span data-i18n="en"><strong>International Energy &amp; AI Journals</strong> (<em>Petroleum Exploration and Development</em>, <em>Physics of Fluids</em>, <em>IEEE GRSL</em>, <em>ACS Omega</em>) · <strong>Active Flagship Works</strong> (<span class="md-teal">Nature Portfolio &amp; CCF-A</span>)</span>
+                  <span data-i18n="zh"><strong>国际能源与 AI 期刊论文</strong>（<em>《石油勘探与开发》</em>、<em>Physics of Fluids</em>、<em>IEEE GRSL</em>、<em>ACS Omega</em>） · <strong>多项在审代表作</strong>（<span class="md-teal">Nature 子刊与 CCF-A</span>）</span>
                 </p>
               </div>
             </aside>
           </div>
         </div>
 
-        <!-- Quiet Verified Scholarly Ledger -->
+        <!-- Core Research Pillars & Distinctions Ledger -->
         <div class="ledger-strip">
           <div class="ledger-item">
-            <span class="ledger-val mono-num">194 · h=8</span>
+            <span class="ledger-val">
+              <span data-i18n="en">Energy &amp; AI Journals</span>
+              <span data-i18n="zh">国际能源与 AI 期刊</span>
+            </span>
             <span class="ledger-label">
-              <span data-i18n="en">Google Scholar citations (i10-index 7, Apr. 2026)</span>
-              <span data-i18n="zh">Google Scholar 总引用（h-index 8，i10-index 7）</span>
+              <span data-i18n="en">Published in <em>Petroleum Expl. &amp; Dev.</em>, <em>Physics of Fluids</em>, <em>IEEE GRSL</em> &amp; <em>ACS Omega</em></span>
+              <span data-i18n="zh">发表于《石油勘探与开发》、<em>Physics of Fluids</em>、<em>IEEE GRSL</em> 等国际期刊</span>
             </span>
           </div>
           <div class="ledger-item">
             <span class="ledger-val">
-              <span data-i18n="en" class="mono-num">20+ Papers</span>
-              <span data-i18n="zh"><span class="mono-num">20+</span> 篇论文</span>
+              <span data-i18n="en">Active Flagship Works</span>
+              <span data-i18n="zh">前沿开源与在审代表作</span>
             </span>
             <span class="ledger-label">
-              <span data-i18n="en">Published in <em>Petroleum Expl. &amp; Dev.</em>, <em>Physics of Fluids</em>, <em>IEEE GRSL</em> &amp; 7 active works</span>
-              <span data-i18n="zh">发表于 <em>石油勘探与开发</em>、<em>Physics of Fluids</em> 等期刊及 7 项在审代表作</span>
+              <span data-i18n="en">Interactive open-science systems under review at Nature Portfolio &amp; CCF-A</span>
+              <span data-i18n="zh">面向 Nature 子刊与计算机顶刊顶会的交互式开源科研系统</span>
             </span>
           </div>
           <div class="ledger-item">
@@ -1644,11 +1832,11 @@
           </div>
           <div class="ledger-item">
             <span class="ledger-val">
-              <span data-i18n="en">1st Prize · Top 1%</span>
+              <span data-i18n="en">1st Prize · National Scholar</span>
               <span data-i18n="zh">中石油一等奖 · 国奖</span>
             </span>
             <span class="ledger-label">
-              <span data-i18n="en">5th CNPC Kunlun LLM Track (2026) &amp; National Scholarship (2023)</span>
+              <span data-i18n="en">5th CNPC Kunlun LLM Track (2026) &amp; National Scholarship</span>
               <span data-i18n="zh">中国石油第五届人工智能大赛一等奖 &amp; 研究生国家奖学金</span>
             </span>
           </div>
@@ -1665,8 +1853,8 @@
             <span data-i18n="zh">🧭 一条主线：构建能源与物理世界的工业级 AI 智能体生态</span>
           </h2>
           <span class="story-hint">
-            <span data-i18n="en">🔍 Click any visual to zoom</span>
-            <span data-i18n="zh">🔍 悬停切换层级 · 点击配图放大</span>
+            <span data-i18n="en">▶ Click video cards to play · 🔍 others to zoom</span>
+            <span data-i18n="zh">▶ 点击影片卡即刻播放 · 其余配图点击放大</span>
           </span>
         </div>
         <blockquote class="md-callout">
@@ -1729,13 +1917,13 @@
         <div class="story-panel" id="story-panel-1" role="tabpanel" aria-labelledby="story-tab-1" data-story-panel="1">
           <div class="visual-grid-4">
             <article class="visual-story-card">
-              <div class="story-visual" tabindex="0" role="button" aria-label="Zoom SphereClimate-10 global 10-minute downscaling map" data-zoom-src="assets/story/story_sphereclimate.jpg" data-zoom-caption="SphereClimate-10: Global 58,320-cell 10-minute downscaling arena and 477-station benchmark">
+              <div class="story-visual" tabindex="0" role="button" aria-label="Play SphereClimate-10 1080p walkthrough video" data-video-src="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" data-video-title-en="SphereClimate-10 · Global 10-Minute Spherical Downscaling (1080p)" data-video-title-zh="SphereClimate-10 · 全球 10 分钟球面生成式降尺度导读（1080p）">
                 <img src="assets/story/story_sphereclimate.jpg" alt="SphereClimate-10 global 10-minute downscaling error arena">
                 <div class="media-overlay-bar">
                   <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
                   <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互地图</span></span>
                 </div>
-                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1749,7 +1937,7 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
+                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
                   <a class="action-pill" href="https://yonganzhang.github.io/SphereClimate-10/#global-map" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 交互地图</span></a>
                   <a class="action-pill" href="#paper-sphereclimate" data-jump="#paper-sphereclimate"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
@@ -1757,13 +1945,13 @@
             </article>
 
             <article class="visual-story-card">
-              <div class="story-visual" tabindex="0" role="button" aria-label="Zoom KöppenShift 3D digital-twin climate globe" data-zoom-src="assets/story/story_koppenshift.jpg" data-zoom-caption="KöppenShift (GPS-Net): Annual 1 km global climate-zone trajectories and 3D digital-twin globe">
+              <div class="story-visual" tabindex="0" role="button" aria-label="Play KöppenShift 1080p walkthrough video" data-video-src="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" data-video-ep2="https://st.yongan.site/share-bj/koppenshift-ep2-results.mp4" data-video-title-en="KöppenShift (GPS-Net) · 1 km Global Climate-Zone Transitions (1080p)" data-video-title-zh="KöppenShift (GPS-Net) · 全球 1 km 气候带迁移导读（1080p）">
                 <img src="assets/story/story_koppenshift.jpg" alt="KöppenShift 3D digital-twin climate zone globe and North China Plain transition">
                 <div class="media-overlay-bar">
                   <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
                   <span class="glass-pill gp-globe"><span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 地球</span></span>
                 </div>
-                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1777,7 +1965,7 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
+                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift/globe.html" target="_blank" rel="noopener"><span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 地球</span></a>
                   <a class="action-pill" href="#paper-koppenshift" data-jump="#paper-koppenshift"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
@@ -1785,13 +1973,13 @@
             </article>
 
             <article class="visual-story-card">
-              <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom AnchorTS multimodal time-series architecture" data-zoom-src="assets/story/story_anchorts.jpg" data-zoom-caption="AnchorTS: Protected numeric sensor anchor with phase-aware gated text fusion">
+              <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Play AnchorTS 1080p walkthrough video" data-video-src="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" data-video-title-en="AnchorTS · Asymmetric Modality Decoupling Walkthrough (1080p)" data-video-title-zh="AnchorTS · 多模态时序非对称解耦导读（1080p）">
                 <img src="assets/story/story_anchorts.jpg" alt="AnchorTS asymmetric modality decoupling architecture">
                 <div class="media-overlay-bar">
                   <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
                   <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 项目主页</span></span>
                 </div>
-                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1805,7 +1993,8 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video &amp; Demo</span><span data-i18n="zh">🎬 项目主页与影片</span></a>
+                  <a class="action-pill pill-accent" href="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
+                  <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener"><span data-i18n="en">🌐 Showcase</span><span data-i18n="zh">🌐 项目主页</span></a>
                   <a class="action-pill" href="#paper-anchorts" data-jump="#paper-anchorts"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
@@ -1815,7 +2004,7 @@
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom Subsurface and Fluid Physics well-log reconstruction results" data-zoom-src="assets/story/story_subsurface.jpg" data-zoom-caption="Physics of Fluids (2025): Transformer-KAN 4,000 m well-log reconstruction and accuracy gains">
                 <img src="assets/story/story_subsurface.jpg" alt="Deep well-log reconstruction curves and R2 accuracy improvement">
                 <div class="media-overlay-bar">
-                  <span class="glass-pill"><span data-i18n="en">📚 16 Papers</span><span data-i18n="zh">📚 16 篇期刊</span></span>
+                  <span class="glass-pill"><span data-i18n="en">📚 Journal Articles</span><span data-i18n="zh">📚 国际期刊论文</span></span>
                 </div>
                 <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
               </div>
@@ -1846,13 +2035,13 @@
         <div class="story-panel" id="story-panel-2" role="tabpanel" aria-labelledby="story-tab-2" data-story-panel="2" hidden>
           <div class="visual-grid-3">
             <article class="visual-story-card">
-              <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom Global FPV three-level potential map" data-zoom-src="assets/story/story_fpv.jpg" data-zoom-caption="Global FPV: Three-level potential across nearly 200,000 global lakes and reservoirs">
+              <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Play Global FPV 1080p walkthrough video" data-video-src="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" data-video-ep2="https://st.yongan.site/share-bj/fpv-ep2-results.mp4" data-video-title-en="Global FPV · Three-Level Floating Solar Potential (1080p)" data-video-title-zh="Global FPV · 全球漂浮式光伏三级潜力评估导读（1080p）">
                 <img src="assets/story/story_fpv.jpg" alt="Global floating photovoltaics world map and L1-L3 TWh potential">
                 <div class="media-overlay-bar">
                   <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
                   <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互官网</span></span>
                 </div>
-                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1866,7 +2055,7 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
+                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
                   <a class="action-pill" href="https://yonganzhang.github.io/global-fpv-evidence-bounds/" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 交互官网</span></a>
                   <a class="action-pill" href="#paper-fpv" data-jump="#paper-fpv"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
@@ -1901,13 +2090,13 @@
             </article>
 
             <article class="visual-story-card">
-              <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom Hong Kong and Greater London twin-city energy security maps" data-zoom-src="assets/story/story_coastal.jpg" data-zoom-caption="Coastal Urban Energy Security: Hong Kong and Greater London coupled 3D morphology, grid, and road resilience">
+              <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Play Coastal Urban Energy Security 1080p walkthrough video" data-video-src="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" data-video-ep2="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep2.mp4" data-video-title-en="Coastal Energy Security · Hong Kong &amp; Greater London Resilience (1080p)" data-video-title-zh="沿海大都市能源安全 · 香港与大伦敦极端气候耦合韧性（1080p）">
                 <img src="assets/story/story_coastal.jpg" alt="Hong Kong and Greater London storm vulnerability and substation maps">
                 <div class="media-overlay-bar">
                   <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
                   <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 双城官网</span></span>
                 </div>
-                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1921,7 +2110,7 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
+                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
                   <a class="action-pill" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 双城官网</span></a>
                   <a class="action-pill" href="#paper-coastal" data-jump="#paper-coastal"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
@@ -1934,13 +2123,13 @@
         <div class="story-panel" id="story-panel-3" role="tabpanel" aria-labelledby="story-tab-3" data-story-panel="3" hidden>
           <div class="visual-grid-3">
             <article class="visual-story-card">
-              <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom ZDEFC zero-dialogue multi-agent coding architecture" data-zoom-src="assets/story/story_zdefc.jpg" data-zoom-caption="ZDEFC: Zero-Dialogue Environmental Fields for Concurrent Multi-Agent Software Engineering">
+              <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Play ZDEFC 1080p walkthrough video" data-video-src="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" data-video-ep2="https://st.yongan.site/share-bj/zdefc-ep2-en.mp4" data-video-title-en="ZDEFC · Zero-Dialogue Concurrent Multi-Agent Coding (1080p)" data-video-title-zh="ZDEFC · 零对话环境场并发多智能体软件工程导读（1080p）">
                 <img src="assets/story/story_zdefc.jpg" alt="ZDEFC zero-dialogue concurrent multi-agent software engineering diagram">
                 <div class="media-overlay-bar">
                   <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
                   <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 沙盒官网</span></span>
                 </div>
-                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1954,7 +2143,7 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
+                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
                   <a class="action-pill" href="https://yonganzhang.github.io/ZDEFC/" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 沙盒官网</span></a>
                   <a class="action-pill" href="#paper-zdefc" data-jump="#paper-zdefc"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
@@ -2034,21 +2223,21 @@
           </div>
           <div class="filter-bar" role="tablist" aria-label="Publication filter">
             <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="all">
-              <span data-i18n="en">All (23)</span>
-              <span data-i18n="zh">全部 (23)</span>
+              <span data-i18n="en">All Works</span>
+              <span data-i18n="zh">全部成果</span>
             </button>
             <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="published">
-              <span data-i18n="en">Published Journals (16)</span>
-              <span data-i18n="zh">已发表论文 (16)</span>
+              <span data-i18n="en">Published Journals</span>
+              <span data-i18n="zh">已发表期刊</span>
             </button>
             <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="working">
-              <span data-i18n="en">Working / Under Review (2026) (7)</span>
-              <span data-i18n="zh">在研与审稿 (2026) (7)</span>
+              <span data-i18n="en">Working &amp; Under Review</span>
+              <span data-i18n="zh">在研与审稿</span>
             </button>
           </div>
         </div>
 
-        <!-- Group A: 7 Active / Under Review 2026 Flagship Works -->
+        <!-- Group A: Active / Under Review 2026 Flagship Works -->
         <div class="pub-group" id="pub-group-working" data-group="working">
           <div class="pub-group-header">
             <h3>
@@ -2056,8 +2245,8 @@
               <span data-i18n="zh">2026 在研与审稿代表作（附交互官网 / 开源仓库 / 1080p 影片）</span>
             </h3>
             <span class="pub-group-note">
-              <span data-i18n="en">Click any figure thumbnail to inspect full resolution</span>
-              <span data-i18n="zh">点击左侧科研配图可放大查看高清原图</span>
+              <span data-i18n="en">▶ Click video thumbnails to play 1080p film · 🔍 others to zoom</span>
+              <span data-i18n="zh">▶ 点击影片缩略图即刻播放 1080p 导读 · 其余配图点击放大</span>
             </span>
           </div>
 
@@ -2101,9 +2290,9 @@
 
             <!-- 2. Global Floating Photovoltaics (Global FPV) -->
             <article class="flagship-row" id="paper-fpv">
-              <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for Global floating photovoltaics" data-zoom-src="assets/thumbs/fpv.jpg" data-zoom-caption="Three-level potential assessment of global floating photovoltaics">
+              <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for Global floating photovoltaics" data-video-src="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" data-video-ep2="https://st.yongan.site/share-bj/fpv-ep2-results.mp4" data-video-title-en="Global FPV · Three-Level Floating Solar Potential (1080p)" data-video-title-zh="Global FPV · 全球漂浮式光伏三级潜力评估导读（1080p）">
                 <img src="assets/thumbs/fpv.jpg" alt="Global floating photovoltaics three-level potential maps" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互官网</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互官网</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2132,10 +2321,10 @@
                     <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
                   </a>
                   <a class="action-pill" href="https://github.com/YonganZhang/global-fpv-evidence-bounds" target="_blank" rel="noopener">💻 GitHub</a>
-                  <a class="action-pill" href="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" target="_blank" rel="noopener">
+                  <a class="action-pill" href="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" data-play-ep="1">
                     <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
                   </a>
-                  <a class="action-pill" href="https://st.yongan.site/share-bj/fpv-ep2-results.mp4" target="_blank" rel="noopener">
+                  <a class="action-pill" href="https://st.yongan.site/share-bj/fpv-ep2-results.mp4" data-play-ep="2">
                     <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/global-fpv-three-level-potential/" target="_blank" rel="noopener">
@@ -2147,9 +2336,9 @@
 
             <!-- 3. KöppenShift (GPS-Net) -->
             <article class="flagship-row" id="paper-koppenshift">
-              <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for KöppenShift" data-zoom-src="assets/thumbs/koppenshift.jpg" data-zoom-caption="Shifting climate zones trap global land in decades-long transitions (KöppenShift / GPS-Net)">
+              <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for KöppenShift" data-video-src="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" data-video-ep2="https://st.yongan.site/share-bj/koppenshift-ep2-results.mp4" data-video-title-en="KöppenShift (GPS-Net) · 1 km Global Climate-Zone Transitions (1080p)" data-video-title-zh="KöppenShift (GPS-Net) · 全球 1 km 气候带迁移导读（1080p）">
                 <img src="assets/thumbs/koppenshift.jpg" alt="KöppenShift annual 1 km global climate-zone transition benchmark" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill gp-globe"><span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 地球</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill gp-globe"><span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 地球</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2180,10 +2369,10 @@
                   <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift/globe.html" target="_blank" rel="noopener">
                     <span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 数字地球</span>
                   </a>
-                  <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" target="_blank" rel="noopener">
+                  <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" data-play-ep="1">
                     <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
                   </a>
-                  <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift-ep2-results.mp4" target="_blank" rel="noopener">
+                  <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift-ep2-results.mp4" data-play-ep="2">
                     <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/koppenshift-2026/" target="_blank" rel="noopener">
@@ -2195,9 +2384,9 @@
 
             <!-- 4. SphereClimate-10 & GlobalMet-10 -->
             <article class="flagship-row" id="paper-sphereclimate">
-              <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for SphereClimate-10" data-zoom-src="assets/thumbs/sphereclimate.jpg" data-zoom-caption="SphereClimate-10 & GlobalMet-10: Global 10-minute meteorological benchmark">
+              <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for SphereClimate-10" data-video-src="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" data-video-title-en="SphereClimate-10 · Global 10-Minute Spherical Downscaling (1080p)" data-video-title-zh="SphereClimate-10 · 全球 10 分钟球面生成式降尺度导读（1080p）">
                 <img src="assets/thumbs/sphereclimate.jpg" alt="SphereClimate-10 interactive global 10-minute downscaling arena" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互地图</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互地图</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2226,7 +2415,7 @@
                     <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
                   </a>
                   <a class="action-pill" href="https://github.com/YonganZhang/SphereClimate-10" target="_blank" rel="noopener">💻 GitHub</a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" target="_blank" rel="noopener">
+                  <a class="action-pill" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" data-play-ep="1">
                     <span data-i18n="en">🎬 Video (1080p)</span><span data-i18n="zh">🎬 导读影片</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-sphereclimate10-global-10min/" target="_blank" rel="noopener">
@@ -2238,9 +2427,9 @@
 
             <!-- 5. Coastal Urban Energy Security -->
             <article class="flagship-row" id="paper-coastal">
-              <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for Coastal urban energy security" data-zoom-src="assets/thumbs/coastal.jpg" data-zoom-caption="Coupled 3D urban-energy-transport resilience framework across Hong Kong and Greater London">
+              <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for Coastal urban energy security" data-video-src="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" data-video-ep2="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep2.mp4" data-video-title-en="Coastal Energy Security · Hong Kong &amp; Greater London Resilience (1080p)" data-video-title-zh="沿海大都市能源安全 · 香港与大伦敦极端气候耦合韧性（1080p）">
                 <img src="assets/thumbs/coastal.jpg" alt="Coupled 3D urban morphology, grid, and transport resilience architecture" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 双城官网</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 双城官网</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2269,10 +2458,10 @@
                     <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
                   </a>
                   <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security" target="_blank" rel="noopener">💻 GitHub</a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" target="_blank" rel="noopener">
+                  <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" data-play-ep="1">
                     <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
                   </a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep2.mp4" target="_blank" rel="noopener">
+                  <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep2.mp4" data-play-ep="2">
                     <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-coastal-urban-energy-security/" target="_blank" rel="noopener">
@@ -2284,9 +2473,9 @@
 
             <!-- 6. ZDEFC (ACM TOSEM) -->
             <article class="flagship-row" id="paper-zdefc">
-              <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for ZDEFC" data-zoom-src="assets/thumbs/zdefc.jpg" data-zoom-caption="ZDEFC: Zero-Dialogue Environmental Fields for Concurrent Multi-Agent Software Engineering">
+              <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for ZDEFC" data-video-src="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" data-video-ep2="https://st.yongan.site/share-bj/zdefc-ep2-en.mp4" data-video-title-en="ZDEFC · Zero-Dialogue Concurrent Multi-Agent Coding (1080p)" data-video-title-zh="ZDEFC · 零对话环境场并发多智能体软件工程导读（1080p）">
                 <img src="assets/thumbs/zdefc.jpg" alt="ZDEFC stigmergic multi-agent code integration architecture" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 沙盒官网</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 沙盒官网</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2315,10 +2504,10 @@
                     <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
                   </a>
                   <a class="action-pill" href="https://github.com/YonganZhang/ZDEFC" target="_blank" rel="noopener">💻 GitHub</a>
-                  <a class="action-pill" href="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" target="_blank" rel="noopener">
+                  <a class="action-pill" href="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" data-play-ep="1">
                     <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
                   </a>
-                  <a class="action-pill" href="https://st.yongan.site/share-bj/zdefc-ep2-en.mp4" target="_blank" rel="noopener">
+                  <a class="action-pill" href="https://st.yongan.site/share-bj/zdefc-ep2-en.mp4" data-play-ep="2">
                     <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-zdefc-zero-dialogue-coding/" target="_blank" rel="noopener">
@@ -2330,9 +2519,9 @@
 
             <!-- 7. AnchorTS (IJCAI 2027) -->
             <article class="flagship-row" id="paper-anchorts">
-              <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for AnchorTS" data-zoom-src="assets/thumbs/anchorts.jpg" data-zoom-caption="AnchorTS: Asymmetric modality decoupling for multimodal time-series forecasting">
+              <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for AnchorTS" data-video-src="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" data-video-title-en="AnchorTS · Asymmetric Modality Decoupling Walkthrough (1080p)" data-video-title-zh="AnchorTS · 多模态时序非对称解耦导读（1080p）">
                 <img src="assets/thumbs/anchorts.jpg" alt="AnchorTS and AnchorFuse multimodal time-series architecture" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 项目主页</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 项目主页</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2357,8 +2546,11 @@
                   <span data-i18n="zh">提出轻量插件式融合模块 <code>AnchorFuse</code>，将<span class="md-teal">常态传感器自回归主轨</span>（<code>g = 0</code> 无损兜底）与罕见突发文本冲击解耦，结合<strong>相位感知门控与反事实对齐屏障</strong>，消除日常噪声文本对<span class="md-amber">常规预测精度的稀释</span>。</span>
                 </p>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener">
-                    <span data-i18n="en">🎬 Project Showcase &amp; 1080p Film</span><span data-i18n="zh">🎬 项目主页与 1080p 导读影片</span>
+                  <a class="action-pill pill-accent" href="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" data-play-ep="1">
+                    <span data-i18n="en">🎬 Watch 1080p Film</span><span data-i18n="zh">🎬 观看 1080p 导读影片</span>
+                  </a>
+                  <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener">
+                    <span data-i18n="en">✨ Project Showcase</span><span data-i18n="zh">✨ 项目主页</span>
                   </a>
                 </div>
               </div>
@@ -2366,7 +2558,7 @@
           </div>
         </div>
 
-        <!-- Group B: 16 Published Journal & Archival Papers (from Verified CV TeX) -->
+        <!-- Group B: Published Journal & Archival Papers (from Verified CV TeX) -->
         <div class="pub-group" id="pub-group-published" data-group="published">
           <div class="pub-group-header">
             <h3>
@@ -2374,8 +2566,8 @@
               <span data-i18n="zh">已发表学术期刊与预印本论文（2023–2025）</span>
             </h3>
             <span class="pub-group-note">
-              <span data-i18n="en">Citation counts per Google Scholar (Apr. 2026)</span>
-              <span data-i18n="zh">引用次数统计截至 2026 年 4 月 Google Scholar</span>
+              <span data-i18n="en">Peer-reviewed international journal &amp; archival articles</span>
+              <span data-i18n="zh">同行评审国际学术期刊与预印本论文</span>
             </span>
           </div>
 
@@ -2392,16 +2584,13 @@
               </div>
             </div>
 
-            <div class="journal-row journal-featured">
+            <div class="journal-row">
               <span class="journal-year">2025</span>
               <div class="journal-cite">
                 <span data-i18n="en">Chen, Z., <span class="author-self">Zhang, Y.</span>, Li, J., Hui, G., Sun, Y., et al. <span class="journal-title">Artificial intelligence large model for logging curve reconstruction.</span> <span class="journal-venue">Petroleum Exploration and Development</span>, 52(3), 842–854, 2025.</span>
                 <span data-i18n="zh">Chen, Z., <span class="author-self">Zhang, Y.</span>, Li, J., Hui, G., Sun, Y., 等. <span class="journal-title">测井曲线重构的人工智能大模型.</span> <span class="journal-venue">石油勘探与开发 (Petroleum Exploration and Development)</span>, 52(3), 842–854, 2025.</span>
               </div>
-              <div class="journal-badges">
-                <span class="role-badge role-star"><span data-i18n="en">⭐ Student 1st Author</span><span data-i18n="zh">⭐ 学生一作</span></span>
-                <span class="cit-badge"><span data-i18n="en">4 cit.</span><span data-i18n="zh">4 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
 
             <div class="journal-row">
@@ -2435,9 +2624,7 @@
                 <span class="journal-title">Adaboost algorithm combined with multiple random forest models (Adaboost-RF) for fluid prediction using well logging data.</span>
                 <span class="journal-venue">Physics of Fluids</span>, 36(1), 2024.
               </div>
-              <div class="journal-badges">
-                <span class="cit-badge"><span data-i18n="en">17 cit.</span><span data-i18n="zh">17 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
 
             <div class="journal-row">
@@ -2447,9 +2634,7 @@
                 <span class="journal-title">Deep residual shrinkage network for lithology identification toward CO<sub>2</sub> geological storage.</span>
                 <span class="journal-venue">Energy &amp; Fuels</span>, 38(3), 2200–2211, 2024.
               </div>
-              <div class="journal-badges">
-                <span class="cit-badge"><span data-i18n="en">8 cit.</span><span data-i18n="zh">8 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
 
             <div class="journal-row">
@@ -2459,9 +2644,7 @@
                 <span class="journal-title">Swin Transformer based fluid classification using Gramian angular field-converted well logging data.</span>
                 <span class="journal-venue">Physics of Fluids</span>, 36(1), 2024.
               </div>
-              <div class="journal-badges">
-                <span class="cit-badge"><span data-i18n="en">7 cit.</span><span data-i18n="zh">7 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
 
             <div class="journal-row">
@@ -2471,9 +2654,7 @@
                 <span class="journal-title">Gate recurrent unit network combined with Adaboost algorithm classifies fluid types from well logging parameters.</span>
                 <span class="journal-venue">Physics of Fluids</span>, 36(1), 2024.
               </div>
-              <div class="journal-badges">
-                <span class="cit-badge"><span data-i18n="en">5 cit.</span><span data-i18n="zh">5 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
 
             <div class="journal-row">
@@ -2483,9 +2664,7 @@
                 <span class="journal-title">Fluid classification through well logging conducted using XGBoost based on adaptive piecewise flatness-based fast transform feature.</span>
                 <span class="journal-venue">Physics of Fluids</span>, 36(1), 2024.
               </div>
-              <div class="journal-badges">
-                <span class="cit-badge"><span data-i18n="en">4 cit.</span><span data-i18n="zh">4 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
 
             <div class="journal-row">
@@ -2497,7 +2676,6 @@
               </div>
               <div class="journal-badges">
                 <span class="role-badge"><span data-i18n="en">First Author</span><span data-i18n="zh">第一作者</span></span>
-                <span class="cit-badge"><span data-i18n="en">11 cit.</span><span data-i18n="zh">11 引</span></span>
               </div>
             </div>
 
@@ -2508,9 +2686,7 @@
                 <span class="journal-title">Gated recurrent unit network based on quantile regression predicts reservoir parameters through well logging data.</span>
                 <span class="journal-venue">Frontiers in Earth Science</span>, 2023.
               </div>
-              <div class="journal-badges">
-                <span class="cit-badge"><span data-i18n="en">43 cit.</span><span data-i18n="zh">43 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
 
             <div class="journal-row">
@@ -2520,9 +2696,7 @@
                 <span class="journal-title">The bidirectional gated recurrent unit network based on the inception module (Inception-BiGRU) predicts the missing data by well logging data.</span>
                 <span class="journal-venue">ACS Omega</span>, 8(30), 27710–27724, 2023.
               </div>
-              <div class="journal-badges">
-                <span class="cit-badge"><span data-i18n="en">30 cit.</span><span data-i18n="zh">30 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
 
             <div class="journal-row">
@@ -2532,9 +2706,7 @@
                 <span class="journal-title">ResNet–BiLSTM–Attention predicts porosity through well logging parameters.</span>
                 <span class="journal-venue">ACS Omega</span>, 8(26), 24083–24092, 2023.
               </div>
-              <div class="journal-badges">
-                <span class="cit-badge"><span data-i18n="en">23 cit.</span><span data-i18n="zh">23 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
 
             <div class="journal-row">
@@ -2544,9 +2716,7 @@
                 <span class="journal-title">DRSN-GAF: Deep residual shrinkage network for lithology classification through well logging data transformed by Gramian angular field.</span>
                 <span class="journal-venue">IEEE Geoscience and Remote Sensing Letters</span>, 21, 1–5, 2023.
               </div>
-              <div class="journal-badges">
-                <span class="cit-badge"><span data-i18n="en">17 cit.</span><span data-i18n="zh">17 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
 
             <div class="journal-row">
@@ -2556,9 +2726,7 @@
                 <span class="journal-title">Echo state neural network based on an improved gray wolf algorithm predicts porosity through logging data.</span>
                 <span class="journal-venue">ACS Omega</span>, 8(23), 21182–21194, 2023.
               </div>
-              <div class="journal-badges">
-                <span class="cit-badge"><span data-i18n="en">10 cit.</span><span data-i18n="zh">10 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
 
             <div class="journal-row">
@@ -2568,20 +2736,18 @@
                 <span class="journal-title">A nuclear magnetic resonance proxy model for predicting movable fluid of rocks based on adaptive ensemble learning.</span>
                 <span class="journal-venue">Physics of Fluids</span>, 35(3), 2023.
               </div>
-              <div class="journal-badges">
-                <span class="cit-badge"><span data-i18n="en">5 cit.</span><span data-i18n="zh">5 引</span></span>
-              </div>
+              <div class="journal-badges"></div>
             </div>
           </div>
 
           <div class="scholar-more">
             <span>
-              <span data-i18n="en">20+ total indexed publications across fluid physics, geoscience, and energy AI.</span>
-              <span data-i18n="zh">累计在流体物理、地球科学与能源人工智能领域发表论文 20 余篇。</span>
+              <span data-i18n="en">Peer-reviewed articles across fluid physics, geoscience, and energy AI.</span>
+              <span data-i18n="zh">涵盖流体物理、地球科学与能源人工智能等交叉领域同行评审论文。</span>
             </span>
             <a href="https://scholar.google.com/citations?user=U4n759IAAAAJ" target="_blank" rel="noopener">
-              <span data-i18n="en">View complete citation profile on Google Scholar</span>
-              <span data-i18n="zh">前往 Google Scholar 查看完整论文与引用列表</span>
+              <span data-i18n="en">View complete profile on Google Scholar</span>
+              <span data-i18n="zh">前往 Google Scholar 查看完整学术档案</span>
             </a>
           </div>
         </div>
@@ -2922,6 +3088,35 @@
     </div>
   </footer>
 
+  <!-- Apple-Frosted 1080p HTML5 Video Modal -->
+  <dialog class="video-modal" id="video-modal" aria-label="1080p Research Film Player">
+    <div class="video-modal-card">
+      <div class="video-modal-head">
+        <div class="video-modal-title-wrap">
+          <span class="video-badge-1080">1080p HD</span>
+          <strong id="video-modal-title" class="video-modal-title"></strong>
+        </div>
+        <div class="video-modal-controls">
+          <div class="video-ep-switch" id="video-ep-switch" hidden>
+            <button type="button" class="video-ep-btn active" data-ep-idx="1">
+              <span data-i18n="en">Ep. 1 · Logic</span><span data-i18n="zh">上集 · 背景与方法</span>
+            </button>
+            <button type="button" class="video-ep-btn" data-ep-idx="2">
+              <span data-i18n="en">Ep. 2 · Results</span><span data-i18n="zh">下集 · 实验与发现</span>
+            </button>
+          </div>
+          <button type="button" class="video-modal-close" id="video-modal-close">
+            <span data-i18n="en">Close (Esc)</span>
+            <span data-i18n="zh">关闭 (Esc)</span>
+          </button>
+        </div>
+      </div>
+      <div class="video-player-stage">
+        <video id="video-modal-player" controls playsinline preload="auto"></video>
+      </div>
+    </div>
+  </dialog>
+
   <!-- Figure Zoom Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Figure preview">
     <div class="lightbox-card">
@@ -3063,7 +3258,118 @@
         });
       });
 
-      // Scientific Figure Lightbox
+      // 1080p HTML5 Video Modal (<dialog id="video-modal">)
+      var videoModal = document.getElementById('video-modal');
+      var videoPlayer = document.getElementById('video-modal-player');
+      var videoTitleEl = document.getElementById('video-modal-title');
+      var videoEpSwitch = document.getElementById('video-ep-switch');
+      var videoEpBtns = videoEpSwitch ? videoEpSwitch.querySelectorAll('[data-ep-idx]') : [];
+      var videoCloseBtn = document.getElementById('video-modal-close');
+      var activeVideoState = { ep1: '', ep2: '', titleEn: '', titleZh: '', currentEp: 1 };
+
+      function syncVideoTitle() {
+        var curLang = html.getAttribute('data-lang') === 'zh' ? 'zh' : 'en';
+        var baseTitle = curLang === 'zh'
+          ? (activeVideoState.titleZh || activeVideoState.titleEn)
+          : (activeVideoState.titleEn || activeVideoState.titleZh);
+        if (activeVideoState.ep2) {
+          var suffix = curLang === 'zh'
+            ? (activeVideoState.currentEp === 2 ? ' · 下集' : ' · 上集')
+            : (activeVideoState.currentEp === 2 ? ' · Ep. 2' : ' · Ep. 1');
+          videoTitleEl.textContent = baseTitle + suffix;
+        } else {
+          videoTitleEl.textContent = baseTitle;
+        }
+      }
+
+      function playActiveEpisode(epNum) {
+        activeVideoState.currentEp = epNum === 2 && activeVideoState.ep2 ? 2 : 1;
+        var targetUrl = activeVideoState.currentEp === 2 ? activeVideoState.ep2 : activeVideoState.ep1;
+        videoEpBtns.forEach(function (btn) {
+          btn.classList.toggle('active', parseInt(btn.getAttribute('data-ep-idx'), 10) === activeVideoState.currentEp);
+        });
+        syncVideoTitle();
+        if (videoPlayer.getAttribute('src') !== targetUrl) {
+          videoPlayer.src = targetUrl;
+        }
+        var playPromise = videoPlayer.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(function () {});
+        }
+      }
+
+      function openVideoModalFromFrame(frame, epNum) {
+        if (!frame || !videoModal || !videoPlayer) return;
+        var ep1 = frame.getAttribute('data-video-src');
+        if (!ep1) return;
+        activeVideoState.ep1 = ep1;
+        activeVideoState.ep2 = frame.getAttribute('data-video-ep2') || '';
+        activeVideoState.titleEn = frame.getAttribute('data-video-title-en') || '1080p Research Film';
+        activeVideoState.titleZh = frame.getAttribute('data-video-title-zh') || activeVideoState.titleEn;
+        if (videoEpSwitch) {
+          videoEpSwitch.hidden = !activeVideoState.ep2;
+        }
+        if (!videoModal.open) {
+          videoModal.showModal();
+        }
+        playActiveEpisode(epNum || 1);
+      }
+
+      function stopAndResetVideo() {
+        if (!videoPlayer) return;
+        videoPlayer.pause();
+        videoPlayer.removeAttribute('src');
+        videoPlayer.load();
+      }
+
+      function closeVideoModal() {
+        stopAndResetVideo();
+        if (videoModal && videoModal.open) {
+          videoModal.close();
+        }
+      }
+
+      if (videoModal) {
+        videoModal.addEventListener('close', stopAndResetVideo);
+        videoModal.addEventListener('click', function (e) {
+          if (e.target === videoModal) {
+            closeVideoModal();
+          }
+        });
+      }
+      if (videoCloseBtn) {
+        videoCloseBtn.addEventListener('click', closeVideoModal);
+      }
+      videoEpBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          playActiveEpisode(parseInt(btn.getAttribute('data-ep-idx'), 10));
+        });
+      });
+
+      document.querySelectorAll('[data-video-src]').forEach(function (frame) {
+        frame.addEventListener('click', function () {
+          openVideoModalFromFrame(frame, 1);
+        });
+        frame.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openVideoModalFromFrame(frame, 1);
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-play-ep]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          var card = link.closest('article');
+          var frame = card ? card.querySelector('[data-video-src]') : null;
+          if (!frame) return;
+          e.preventDefault();
+          var ep = parseInt(link.getAttribute('data-play-ep'), 10) || 1;
+          openVideoModalFromFrame(frame, ep);
+        });
+      });
+
+      // Scientific Figure Lightbox (only non-video cards)
       var lightbox = document.getElementById('lightbox');
       var lightboxImg = document.getElementById('lightbox-img');
       var lightboxCaption = document.getElementById('lightbox-caption');
