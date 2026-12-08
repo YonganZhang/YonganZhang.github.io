@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yongan Zhang (张永安) — Energy × AI Researcher | PolyU</title>
+  <title>Yongan Zhang (张永安) | Energy &amp; AI Researcher | PolyU</title>
   <meta name="description" content="Academic homepage and interactive CV of Yongan Zhang (张永安), Ph.D. Candidate at The Hong Kong Polytechnic University researching LLM multi-agent systems, foundation models, urban climate resilience, global renewable energy, and petroleum engineering.">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -59,8 +59,9 @@
       --ink-muted: #6E6E73;
       --h2-teal: #0E7490;
       --h2-teal-soft: #ECFEFF;
-      --h3-caramel: #A64B2A;
-      --h3-caramel-soft: #FDF3EE;
+      --h3-caramel: #B45309;
+      --h3-caramel-soft: #FEF3C7;
+      --strong-violet: #6D28D9;
       --mint-bg: #E6F4EA;
       --mint-fg: #137333;
       --blue: #0071E3;
@@ -100,7 +101,7 @@
     :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
     section[id], article[id], div[id] { scroll-margin-top: 72px; }
 
-    /* Semantic Typography Hierarchy */
+    /* Daylight Dracula-Inspired Semantic Typography Hierarchy */
     h1 {
       margin: 0;
       color: var(--ink);
@@ -111,10 +112,22 @@
     h2 {
       margin: 0;
       color: var(--h2-teal);
-      font-size: clamp(1.5rem, 2.2vw, 1.85rem);
-      font-weight: 700;
+      font-size: clamp(1.46rem, 2.15vw, 1.8rem);
+      font-weight: 750;
       letter-spacing: -0.022em;
       line-height: 1.25;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 5px;
+      height: 1.08em;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #0E7490 0%, #06B6D4 100%);
+      flex-shrink: 0;
     }
     h3 {
       margin: 0;
@@ -124,7 +137,14 @@
       letter-spacing: -0.01em;
       line-height: 1.38;
     }
-    p strong, li strong, .author-self {
+    p strong, li strong, .honor-text strong {
+      color: var(--strong-violet);
+      font-weight: 650;
+    }
+    .portrait-meta strong {
+      color: var(--ink);
+    }
+    .author-self {
       color: var(--h3-caramel);
       font-weight: 650;
     }
@@ -134,6 +154,7 @@
       font-weight: 600;
       background: var(--mint-bg);
       color: var(--mint-fg);
+      border: 1px solid rgba(19, 115, 51, 0.16);
       padding: 1px 8px;
       border-radius: 6px;
       display: inline;
@@ -141,10 +162,11 @@
     }
     .mint-tag {
       font-family: var(--font-sans);
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       font-weight: 600;
       background: var(--mint-bg);
       color: var(--mint-fg);
+      border: 1px solid rgba(19, 115, 51, 0.16);
       padding: 3px 9px;
       border-radius: 999px;
       display: inline-flex;
@@ -152,6 +174,30 @@
       line-height: 1.35;
       white-space: nowrap;
     }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin: 10px 0 14px;
+    }
+    .h-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 650;
+      line-height: 1.35;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+    .hb-teal { background: #ECFEFF; color: #0E7490; border-color: rgba(14, 116, 144, 0.22); }
+    .hb-amber { background: #FEF3C7; color: #B45309; border-color: rgba(180, 83, 9, 0.22); }
+    .hb-rose { background: #FFF1F2; color: #BE123C; border-color: rgba(190, 18, 60, 0.2); }
+    .hb-mint { background: #E6F4EA; color: #137333; border-color: rgba(19, 115, 51, 0.2); }
+    .hb-violet { background: #F3E8FF; color: #6D28D9; border-color: rgba(109, 40, 217, 0.2); }
     .mono-num {
       font-family: var(--font-mono);
       font-variant-numeric: tabular-nums;
@@ -207,14 +253,14 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 22px;
+      gap: 15px;
       list-style: none;
       margin: 0;
       padding: 0;
     }
     .nav-links a {
       color: var(--ink-body);
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       font-weight: 500;
       text-decoration: none;
       transition: color 0.15s ease;
@@ -1187,23 +1233,23 @@
   <header class="site-nav">
     <div class="nav-inner">
       <a href="#about" class="nav-brand">
-        <span data-i18n="en">Yongan Zhang <span class="nav-brand-sub">· Energy × AI</span></span>
-        <span data-i18n="zh">张永安 <span class="nav-brand-sub">· 能源 × AI</span></span>
+        <span data-i18n="en">Yongan Zhang <span class="nav-brand-sub">· Energy &amp; AI</span></span>
+        <span data-i18n="zh">张永安 <span class="nav-brand-sub">· 能源与 AI</span></span>
       </a>
       <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="#about"><span data-i18n="en">About</span><span data-i18n="zh">关于</span></a></li>
-          <li><a href="#story"><span data-i18n="en">Story</span><span data-i18n="zh">科研主线</span></a></li>
-          <li><a href="#publications"><span data-i18n="en">Publications</span><span data-i18n="zh">学术论文</span></a></li>
-          <li><a href="#projects"><span data-i18n="en">Projects</span><span data-i18n="zh">核心项目</span></a></li>
-          <li><a href="#honors"><span data-i18n="en">Honors</span><span data-i18n="zh">荣誉竞赛</span></a></li>
-          <li><a href="#education"><span data-i18n="en">Education</span><span data-i18n="zh">教育与技能</span></a></li>
+          <li><a href="#about"><span data-i18n="en">👤 About</span><span data-i18n="zh">👤 关于</span></a></li>
+          <li><a href="#story"><span data-i18n="en">🧭 Story</span><span data-i18n="zh">🧭 科研主线</span></a></li>
+          <li><a href="#publications"><span data-i18n="en">📚 Publications</span><span data-i18n="zh">📚 学术论文</span></a></li>
+          <li><a href="#projects"><span data-i18n="en">🚀 Projects</span><span data-i18n="zh">🚀 核心项目</span></a></li>
+          <li><a href="#honors"><span data-i18n="en">🏆 Honors</span><span data-i18n="zh">🏆 荣誉竞赛</span></a></li>
+          <li><a href="#education"><span data-i18n="en">🎓 Education</span><span data-i18n="zh">🎓 教育与技能</span></a></li>
         </ul>
       </nav>
       <div class="nav-actions">
         <a id="nav-cv-link" class="nav-cv-btn" href="assets/Yongan_Zhang_CV_EN.pdf" target="_blank" rel="noopener">
-          <span data-i18n="en">CV PDF</span>
-          <span data-i18n="zh">简历 PDF</span>
+          <span data-i18n="en">📄 CV PDF</span>
+          <span data-i18n="zh">📄 简历 PDF</span>
         </a>
         <div class="lang-switch" role="group" aria-label="Language switch">
           <button type="button" class="lang-btn active" data-set-lang="en">EN</button>
@@ -1228,6 +1274,14 @@
               <span data-i18n="en">Yongan Zhang <span class="hero-name-alt">张永安</span></span>
               <span data-i18n="zh">张永安 <span class="hero-name-alt">Yongan Zhang</span></span>
             </h1>
+
+            <div class="hero-badges" aria-label="Key academic and engineering highlights">
+              <span class="h-badge hb-teal"><span data-i18n="en">🎓 PolyU Ph.D.</span><span data-i18n="zh">🎓 香港理工博士生</span></span>
+              <span class="h-badge hb-amber"><span data-i18n="en">🏆 2026 Challenge Cup Grand Prize</span><span data-i18n="zh">🏆 2026 挑战杯全国特等奖</span></span>
+              <span class="h-badge hb-rose"><span data-i18n="en">🥇 CNPC AI First Prize</span><span data-i18n="zh">🥇 中国石油 AI 大赛一等奖</span></span>
+              <span class="h-badge hb-mint"><span data-i18n="en">📚 16 Published Papers</span><span data-i18n="zh">📚 16 篇国际期刊论文</span></span>
+              <span class="h-badge hb-violet"><span data-i18n="en">🤖 Agentic AI Builder</span><span data-i18n="zh">🤖 多智能体系统研发</span></span>
+            </div>
 
             <p class="hero-positioning">
               <span data-i18n="en">From <strong>LLM fine-tuning to multi-agent systems</strong>, I build AI software and industrial platforms that run in real energy and physical infrastructure.</span>
@@ -1338,12 +1392,12 @@
       <div class="container">
         <div class="story-title-row">
           <h2>
-            <span data-i18n="en">One Story: Building an Industrial Agentic AI Ecosystem</span>
-            <span data-i18n="zh">一条主线：构建能源与物理世界的工业级 AI 智能体生态</span>
+            <span data-i18n="en">🧭 One Story: Building an Industrial Agentic AI Ecosystem</span>
+            <span data-i18n="zh">🧭 一条主线：构建能源与物理世界的工业级 AI 智能体生态</span>
           </h2>
           <span class="story-hint">
-            <span data-i18n="en">Click image to zoom</span>
-            <span data-i18n="zh">悬停切换层级 · 点击配图放大</span>
+            <span data-i18n="en">🔍 Click image to zoom</span>
+            <span data-i18n="zh">🔍 悬停切换层级 · 点击配图放大</span>
           </span>
         </div>
         <p class="story-lead">
@@ -1355,7 +1409,7 @@
         <div class="story-stepper" role="tablist" aria-label="Three-layer research ecosystem">
           <button type="button" class="story-layer-tab active" role="tab" aria-selected="true" aria-controls="story-panel-1" id="story-tab-1" data-story-layer="1">
             <div class="layer-step-row">
-              <span class="layer-badge"><span data-i18n="en">Layer 1 · Foundation</span><span data-i18n="zh">第一层 · 物理底座</span></span>
+              <span class="layer-badge"><span data-i18n="en">🌍 Layer 1 · Foundation</span><span data-i18n="zh">🌍 第一层 · 物理底座</span></span>
               <span class="layer-count"><span data-i18n="en">4 Systems</span><span data-i18n="zh">4 项代表系统</span></span>
             </div>
             <div class="layer-title">
@@ -1370,7 +1424,7 @@
 
           <button type="button" class="story-layer-tab" role="tab" aria-selected="false" aria-controls="story-panel-2" id="story-tab-2" data-story-layer="2">
             <div class="layer-step-row">
-              <span class="layer-badge"><span data-i18n="en">Layer 2 · Decision Brain</span><span data-i18n="zh">第二层 · 决策大脑</span></span>
+              <span class="layer-badge"><span data-i18n="en">⚡ Layer 2 · Decision Brain</span><span data-i18n="zh">⚡ 第二层 · 决策大脑</span></span>
               <span class="layer-count"><span data-i18n="en">3 Systems</span><span data-i18n="zh">3 项代表系统</span></span>
             </div>
             <div class="layer-title">
@@ -1385,7 +1439,7 @@
 
           <button type="button" class="story-layer-tab" role="tab" aria-selected="false" aria-controls="story-panel-3" id="story-tab-3" data-story-layer="3">
             <div class="layer-step-row">
-              <span class="layer-badge"><span data-i18n="en">Layer 3 · Agentic Ecosystem</span><span data-i18n="zh">第三层 · 工业软件</span></span>
+              <span class="layer-badge"><span data-i18n="en">🤖 Layer 3 · Agentic Ecosystem</span><span data-i18n="zh">🤖 第三层 · 工业软件</span></span>
               <span class="layer-count"><span data-i18n="en">3 Systems</span><span data-i18n="zh">3 项代表系统</span></span>
             </div>
             <div class="layer-title">
@@ -1419,9 +1473,9 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" target="_blank" rel="noopener"><span data-i18n="en">Watch Video</span><span data-i18n="zh">观看影片</span></a>
-                  <a class="action-pill" href="https://yonganzhang.github.io/SphereClimate-10/#global-map" target="_blank" rel="noopener"><span data-i18n="en">Interactive Demo</span><span data-i18n="zh">交互地图</span></a>
-                  <a class="action-pill" href="#paper-sphereclimate" data-jump="#paper-sphereclimate"><span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span></a>
+                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
+                  <a class="action-pill" href="https://yonganzhang.github.io/SphereClimate-10/#global-map" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 交互地图</span></a>
+                  <a class="action-pill" href="#paper-sphereclimate" data-jump="#paper-sphereclimate"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
             </article>
@@ -1443,9 +1497,9 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" target="_blank" rel="noopener"><span data-i18n="en">Watch Video</span><span data-i18n="zh">观看影片</span></a>
-                  <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift/globe.html" target="_blank" rel="noopener"><span data-i18n="en">3D Globe</span><span data-i18n="zh">3D 地球</span></a>
-                  <a class="action-pill" href="#paper-koppenshift" data-jump="#paper-koppenshift"><span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span></a>
+                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
+                  <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift/globe.html" target="_blank" rel="noopener"><span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 地球</span></a>
+                  <a class="action-pill" href="#paper-koppenshift" data-jump="#paper-koppenshift"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
             </article>
@@ -1467,8 +1521,8 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener"><span data-i18n="en">Watch Video &amp; Demo</span><span data-i18n="zh">项目主页与影片</span></a>
-                  <a class="action-pill" href="#paper-anchorts" data-jump="#paper-anchorts"><span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span></a>
+                  <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video &amp; Demo</span><span data-i18n="zh">🎬 项目主页与影片</span></a>
+                  <a class="action-pill" href="#paper-anchorts" data-jump="#paper-anchorts"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
             </article>
@@ -1493,8 +1547,8 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="#pub-group-published" data-jump="#pub-group-published" data-jump-filter="published"><span data-i18n="en">Jump to Journal Papers</span><span data-i18n="zh">查看已发表期刊</span></a>
-                  <a class="action-pill" href="https://scholar.google.com/citations?user=U4n759IAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+                  <a class="action-pill pill-accent" href="#pub-group-published" data-jump="#pub-group-published" data-jump-filter="published"><span data-i18n="en">⤵ Jump to Journal Papers</span><span data-i18n="zh">⤵ 查看已发表期刊</span></a>
+                  <a class="action-pill" href="https://scholar.google.com/citations?user=U4n759IAAAAJ" target="_blank" rel="noopener">🎓 Google Scholar</a>
                 </div>
               </div>
             </article>
@@ -1521,9 +1575,9 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" target="_blank" rel="noopener"><span data-i18n="en">Watch Video</span><span data-i18n="zh">观看影片</span></a>
-                  <a class="action-pill" href="https://yonganzhang.github.io/global-fpv-evidence-bounds/" target="_blank" rel="noopener"><span data-i18n="en">Interactive Demo</span><span data-i18n="zh">交互官网</span></a>
-                  <a class="action-pill" href="#paper-fpv" data-jump="#paper-fpv"><span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span></a>
+                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
+                  <a class="action-pill" href="https://yonganzhang.github.io/global-fpv-evidence-bounds/" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 交互官网</span></a>
+                  <a class="action-pill" href="#paper-fpv" data-jump="#paper-fpv"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
             </article>
@@ -1545,9 +1599,9 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-gciri-global-urban-resilience/" target="_blank" rel="noopener"><span data-i18n="en">Showcase</span><span data-i18n="zh">成果主页</span></a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/global-city-resilience-paper2" target="_blank" rel="noopener">GitHub</a>
-                  <a class="action-pill" href="#paper-gciri" data-jump="#paper-gciri"><span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span></a>
+                  <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-gciri-global-urban-resilience/" target="_blank" rel="noopener"><span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果主页</span></a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/global-city-resilience-paper2" target="_blank" rel="noopener">💻 GitHub</a>
+                  <a class="action-pill" href="#paper-gciri" data-jump="#paper-gciri"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
             </article>
@@ -1569,9 +1623,9 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" target="_blank" rel="noopener"><span data-i18n="en">Watch Video</span><span data-i18n="zh">观看影片</span></a>
-                  <a class="action-pill" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener"><span data-i18n="en">Interactive Demo</span><span data-i18n="zh">双城官网</span></a>
-                  <a class="action-pill" href="#paper-coastal" data-jump="#paper-coastal"><span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span></a>
+                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
+                  <a class="action-pill" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 双城官网</span></a>
+                  <a class="action-pill" href="#paper-coastal" data-jump="#paper-coastal"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
             </article>
@@ -1598,9 +1652,9 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" target="_blank" rel="noopener"><span data-i18n="en">Watch Video</span><span data-i18n="zh">观看影片</span></a>
-                  <a class="action-pill" href="https://yonganzhang.github.io/ZDEFC/" target="_blank" rel="noopener"><span data-i18n="en">Interactive Demo</span><span data-i18n="zh">沙盒官网</span></a>
-                  <a class="action-pill" href="#paper-zdefc" data-jump="#paper-zdefc"><span data-i18n="en">Jump to Paper</span><span data-i18n="zh">定位论文</span></a>
+                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" target="_blank" rel="noopener"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
+                  <a class="action-pill" href="https://yonganzhang.github.io/ZDEFC/" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 沙盒官网</span></a>
+                  <a class="action-pill" href="#paper-zdefc" data-jump="#paper-zdefc"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
             </article>
@@ -1622,7 +1676,7 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="#project-zeus" data-jump="#project-zeus"><span data-i18n="en">Jump to Platform</span><span data-i18n="zh">查看平台模块</span></a>
+                  <a class="action-pill pill-accent" href="#project-zeus" data-jump="#project-zeus"><span data-i18n="en">⤵ Jump to Platform</span><span data-i18n="zh">⤵ 查看平台模块</span></a>
                 </div>
               </div>
             </article>
@@ -1647,7 +1701,7 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="#honors" data-jump="#honors"><span data-i18n="en">Jump to Honors</span><span data-i18n="zh">查看竞赛奖项</span></a>
+                  <a class="action-pill pill-accent" href="#honors" data-jump="#honors"><span data-i18n="en">⤵ Jump to Honors</span><span data-i18n="zh">⤵ 查看竞赛奖项</span></a>
                 </div>
               </div>
             </article>
@@ -1662,8 +1716,8 @@
         <div class="section-head">
           <div>
             <h2>
-              <span data-i18n="en">Publications &amp; Open-Science Systems</span>
-              <span data-i18n="zh">学术论文与开源科研系统</span>
+              <span data-i18n="en">📚 Publications &amp; Open-Science Systems</span>
+              <span data-i18n="zh">📚 学术论文与开源科研系统</span>
             </h2>
             <p class="section-sub">
               <span data-i18n="en">Filter between active 2026 open-science manuscripts (with interactive websites, code capsules, and 1080p walkthrough films) and peer-reviewed journal articles. <em>* denotes corresponding author.</em></span>
@@ -1729,9 +1783,9 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-gciri-global-urban-resilience/" target="_blank" rel="noopener">
-                    <span data-i18n="en">Showcase</span><span data-i18n="zh">成果主页</span>
+                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果主页</span>
                   </a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/global-city-resilience-paper2" target="_blank" rel="noopener">GitHub</a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/global-city-resilience-paper2" target="_blank" rel="noopener">💻 GitHub</a>
                 </div>
               </div>
             </article>
@@ -1765,17 +1819,17 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/global-fpv-evidence-bounds/" target="_blank" rel="noopener">
-                    <span data-i18n="en">Website</span><span data-i18n="zh">交互官网</span>
+                    <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
                   </a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/global-fpv-evidence-bounds" target="_blank" rel="noopener">GitHub</a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/global-fpv-evidence-bounds" target="_blank" rel="noopener">💻 GitHub</a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" target="_blank" rel="noopener">
-                    <span data-i18n="en">Video Ep.1</span><span data-i18n="zh">影片（上）</span>
+                    <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
                   </a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/fpv-ep2-results.mp4" target="_blank" rel="noopener">
-                    <span data-i18n="en">Video Ep.2</span><span data-i18n="zh">影片（下）</span>
+                    <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/global-fpv-three-level-potential/" target="_blank" rel="noopener">
-                    <span data-i18n="en">Showcase</span><span data-i18n="zh">成果页</span>
+                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果页</span>
                   </a>
                 </div>
               </div>
@@ -1810,19 +1864,19 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/koppenshift/" target="_blank" rel="noopener">
-                    <span data-i18n="en">Website</span><span data-i18n="zh">交互官网</span>
+                    <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
                   </a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift/globe.html" target="_blank" rel="noopener">
-                    <span data-i18n="en">3D Globe</span><span data-i18n="zh">3D 数字地球</span>
+                    <span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 数字地球</span>
                   </a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" target="_blank" rel="noopener">
-                    <span data-i18n="en">Video Ep.1</span><span data-i18n="zh">影片（上）</span>
+                    <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
                   </a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift-ep2-results.mp4" target="_blank" rel="noopener">
-                    <span data-i18n="en">Video Ep.2</span><span data-i18n="zh">影片（下）</span>
+                    <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/koppenshift-2026/" target="_blank" rel="noopener">
-                    <span data-i18n="en">Showcase</span><span data-i18n="zh">成果页</span>
+                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果页</span>
                   </a>
                 </div>
               </div>
@@ -1857,14 +1911,14 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/SphereClimate-10/#global-map" target="_blank" rel="noopener">
-                    <span data-i18n="en">Website</span><span data-i18n="zh">交互官网</span>
+                    <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
                   </a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/SphereClimate-10" target="_blank" rel="noopener">GitHub</a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/SphereClimate-10" target="_blank" rel="noopener">💻 GitHub</a>
                   <a class="action-pill" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" target="_blank" rel="noopener">
-                    <span data-i18n="en">Video (1080p)</span><span data-i18n="zh">导读影片</span>
+                    <span data-i18n="en">🎬 Video (1080p)</span><span data-i18n="zh">🎬 导读影片</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-sphereclimate10-global-10min/" target="_blank" rel="noopener">
-                    <span data-i18n="en">Showcase</span><span data-i18n="zh">成果页</span>
+                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果页</span>
                   </a>
                 </div>
               </div>
@@ -1899,17 +1953,17 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener">
-                    <span data-i18n="en">Website</span><span data-i18n="zh">交互官网</span>
+                    <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
                   </a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security" target="_blank" rel="noopener">GitHub</a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security" target="_blank" rel="noopener">💻 GitHub</a>
                   <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" target="_blank" rel="noopener">
-                    <span data-i18n="en">Video Ep.1</span><span data-i18n="zh">影片（上）</span>
+                    <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
                   </a>
                   <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep2.mp4" target="_blank" rel="noopener">
-                    <span data-i18n="en">Video Ep.2</span><span data-i18n="zh">影片（下）</span>
+                    <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-coastal-urban-energy-security/" target="_blank" rel="noopener">
-                    <span data-i18n="en">Showcase</span><span data-i18n="zh">成果页</span>
+                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果页</span>
                   </a>
                 </div>
               </div>
@@ -1944,17 +1998,17 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/ZDEFC/" target="_blank" rel="noopener">
-                    <span data-i18n="en">Website</span><span data-i18n="zh">交互官网</span>
+                    <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
                   </a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/ZDEFC" target="_blank" rel="noopener">GitHub</a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/ZDEFC" target="_blank" rel="noopener">💻 GitHub</a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" target="_blank" rel="noopener">
-                    <span data-i18n="en">Video Ep.1</span><span data-i18n="zh">影片（上）</span>
+                    <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
                   </a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/zdefc-ep2-en.mp4" target="_blank" rel="noopener">
-                    <span data-i18n="en">Video Ep.2</span><span data-i18n="zh">影片（下）</span>
+                    <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-zdefc-zero-dialogue-coding/" target="_blank" rel="noopener">
-                    <span data-i18n="en">Showcase</span><span data-i18n="zh">成果页</span>
+                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果页</span>
                   </a>
                 </div>
               </div>
@@ -1989,7 +2043,7 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener">
-                    <span data-i18n="en">Project Showcase &amp; 1080p Film</span><span data-i18n="zh">项目主页与 1080p 导读影片</span>
+                    <span data-i18n="en">🎬 Project Showcase &amp; 1080p Film</span><span data-i18n="zh">🎬 项目主页与 1080p 导读影片</span>
                   </a>
                 </div>
               </div>
@@ -2224,8 +2278,8 @@
         <div class="section-head">
           <div>
             <h2>
-              <span data-i18n="en">Core Projects &amp; Simulation Platforms</span>
-              <span data-i18n="zh">核心科研项目与仿真平台</span>
+              <span data-i18n="en">🚀 Core Projects &amp; Simulation Platforms</span>
+              <span data-i18n="zh">🚀 核心科研项目与仿真平台</span>
             </h2>
             <p class="section-sub">
               <span data-i18n="en">Integrated software systems and cross-metropolitan research initiatives connecting physics-grounded models with agentic decision workflows.</span>
@@ -2280,10 +2334,10 @@
             </div>
             <div class="pill-links">
               <a class="action-pill pill-accent" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener">
-                <span data-i18n="en">Twin-City Showcase</span><span data-i18n="zh">双城交互展示站</span>
+                <span data-i18n="en">🌐 Twin-City Showcase</span><span data-i18n="zh">🌐 双城交互展示站</span>
               </a>
               <a class="action-pill" href="https://github.com/YonganZhang/global-city-resilience-paper2" target="_blank" rel="noopener">
-                <span data-i18n="en">Global Cities Repo</span><span data-i18n="zh">全球城市开源库</span>
+                <span data-i18n="en">💻 Global Cities Repo</span><span data-i18n="zh">💻 全球城市开源库</span>
               </a>
             </div>
           </article>
@@ -2297,8 +2351,8 @@
         <div class="section-head">
           <div>
             <h2>
-              <span data-i18n="en">Honors, Competitions &amp; Scholarships</span>
-              <span data-i18n="zh">荣誉奖项与高水平学科竞赛</span>
+              <span data-i18n="en">🏆 Honors, Competitions &amp; Scholarships</span>
+              <span data-i18n="zh">🏆 荣誉奖项与高水平学科竞赛</span>
             </h2>
             <p class="section-sub">
               <span data-i18n="en">National innovation championships, industrial large-model competitions, Ministry of Education scholarships, and mathematical modeling distinctions.</span>
@@ -2421,15 +2475,15 @@
       </div>
     </section>
 
-    <!-- Band 6: Education & Energy x AI Skills Matrix -->
+    <!-- Band 6: Education & Energy and AI Skills Matrix -->
     <section id="education" class="band-surface">
       <div class="container">
         <div class="edu-skills-grid">
           <!-- Education Column -->
           <div>
             <h2>
-              <span data-i18n="en">Education</span>
-              <span data-i18n="zh">教育背景</span>
+              <span data-i18n="en">🎓 Education</span>
+              <span data-i18n="zh">🎓 教育背景</span>
             </h2>
             <div class="edu-timeline">
               <div class="edu-entry">
@@ -2485,11 +2539,11 @@
             </div>
           </div>
 
-          <!-- Energy x AI Skills Matrix Column -->
+          <!-- Energy & AI Skills Matrix Column -->
           <div>
             <h2>
-              <span data-i18n="en">Energy × AI Capabilities Matrix</span>
-              <span data-i18n="zh">Energy × AI 技术与研究矩阵</span>
+              <span data-i18n="en">⚡ Energy &amp; AI Capabilities Matrix</span>
+              <span data-i18n="zh">⚡ 能源与 AI 技术与研究矩阵</span>
             </h2>
             <div class="skills-matrix">
               <div class="skill-domain">
@@ -2547,7 +2601,7 @@
         <a href="assets/Yongan_Zhang_CV_EN.pdf" target="_blank" rel="noopener">CV (EN PDF)</a>
         <a href="assets/Yongan_Zhang_CV_ZH.pdf" target="_blank" rel="noopener">中文简历 (PDF)</a>
         <a href="https://scholar.google.com/citations?user=U4n759IAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-        <a href="https://github.com/YonganZhang" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/YonganZhang" target="_blank" rel="noopener">💻 GitHub</a>
       </div>
     </div>
   </footer>
@@ -2577,8 +2631,8 @@
         html.setAttribute('data-lang', normalized);
         html.setAttribute('lang', normalized === 'zh' ? 'zh-CN' : 'en');
         document.title = normalized === 'zh'
-          ? '张永安 (Yongan Zhang) — 能源 × AI 个人学术主页 | 香港理工大学'
-          : 'Yongan Zhang (张永安) — Energy × AI Researcher | PolyU';
+          ? '张永安 (Yongan Zhang) | 能源与 AI 个人学术主页 | 香港理工大学'
+          : 'Yongan Zhang (张永安) | Energy & AI Researcher | PolyU';
         if (navCvLink) {
           navCvLink.setAttribute('href', normalized === 'zh'
             ? 'assets/Yongan_Zhang_CV_ZH.pdf'
