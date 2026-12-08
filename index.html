@@ -1633,9 +1633,107 @@
       .journal-row { grid-template-columns: 1fr; gap: 6px; }
       .journal-badges { justify-content: flex-start; }
     }
+    .duotone-ico {
+      width: 1.06em;
+      height: 1.06em;
+      display: inline-block;
+      vertical-align: -0.18em;
+      margin-right: 0.34em;
+      flex-shrink: 0;
+    }
+    h2 .duotone-ico {
+      width: 0.96em;
+      height: 0.96em;
+      vertical-align: -0.14em;
+      margin-right: 0.36em;
+    }
+    .glass-pill .duotone-ico,
+    .zoom-chip .duotone-ico {
+      width: 1.02em;
+      height: 1.02em;
+      vertical-align: -0.16em;
+      margin-right: 0.28em;
+    }
   </style>
 </head>
 <body>
+  <!-- Solar Bold-Duotone Inline Icon Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="ico-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="7.5" r="4" fill="currentColor"/>
+      <path d="M4.5 18.8c0-3.1 3.36-5.3 7.5-5.3s7.5 2.2 7.5 5.3c0 1.21-.98 2.2-2.2 2.2H6.7c-1.22 0-2.2-.99-2.2-2.2Z" fill="currentColor" opacity="0.24"/>
+      <path d="M12 13.5c-4.14 0-7.5 2.2-7.5 5.3 0 1.21.98 2.2 2.2 2.2h10.6c1.22 0 2.2-.99 2.2-2.2 0-3.1-3.36-5.3-7.5-5.3Zm0 1.6c3.27 0 5.9 1.62 5.9 3.7 0 .33-.27.6-.6.6H6.7a.6.6 0 0 1-.6-.6c0-2.08 2.63-3.7 5.9-3.7Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-compass" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5" fill="currentColor" opacity="0.24"/>
+      <path d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm0 1.7a7.8 7.8 0 1 1 0 15.6 7.8 7.8 0 0 1 0-15.6Z" fill="currentColor"/>
+      <path d="m15.7 8.3-2.1 5.3-5.3 2.1 2.1-5.3 5.3-2.1Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-book" viewBox="0 0 24 24">
+      <path d="M3.5 5.4c0-1.1.9-1.9 2-1.8 2.2.2 4.6.9 6.5 2.2 1.9-1.3 4.3-2 6.5-2.2 1.1-.1 2 .7 2 1.8v11.9c0 1-.8 1.8-1.8 1.9-2.2.2-4.6.8-6.7 2-2.1-1.2-4.5-1.8-6.7-2-1-.1-1.8-.9-1.8-1.9V5.4Z" fill="currentColor" opacity="0.24"/>
+      <path d="M11.25 5.9c0-.4.34-.75.75-.75s.75.34.75.75v14.1a.75.75 0 0 1-1.5 0V5.9ZM6.5 8.2c0-.41.34-.75.75-.75h2.25a.75.75 0 0 1 0 1.5H7.25a.75.75 0 0 1-.75-.75Zm0 3.5c0-.41.34-.75.75-.75h2.25a.75.75 0 0 1 0 1.5H7.25a.75.75 0 0 1-.75-.75Zm8-3.5c0-.41.34-.75.75-.75h2.25a.75.75 0 0 1 0 1.5h-2.25a.75.75 0 0 1-.75-.75Zm0 3.5c0-.41.34-.75.75-.75h2.25a.75.75 0 0 1 0 1.5h-2.25a.75.75 0 0 1-.75-.75Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-rocket" viewBox="0 0 24 24">
+      <path d="M14.8 3.2c2.9-.3 5.7-.3 6 .1.4.3.4 3.1.1 6-.5 4.3-3.1 8-6.7 10.1l-4.6-4.6c2.1-3.6 5.8-6.2 10.1-6.7Z" fill="currentColor" opacity="0.24"/>
+      <path d="M14.3 3.4c3-.5 5.8-.5 6.2-.1.4.4.4 3.2-.1 6.2-.6 3.5-2.6 6.7-5.6 8.6l-1.9 2.4c-.3.4-.9.4-1.3.1l-1.6-1.6-2.8-2.8-1.6-1.6c-.3-.4-.3-1 .1-1.3l2.4-1.9c1.9-3 5.1-5 8.6-5.6ZM16.5 9a1.5 1.5 0 1 0-2.1-2.1 1.5 1.5 0 0 0 2.1 2.1ZM4.3 19.7c.9-1.9 2.2-2.7 3.2-2.5.3 1-.5 2.3-2.5 3.2-.5.2-.9-.2-.7-.7Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-trophy" viewBox="0 0 24 24">
+      <path d="M6.5 4h11v4.8a5.5 5.5 0 0 1-11 0V4Z" fill="currentColor" opacity="0.24"/>
+      <path d="M5 4.75C5 3.78 5.78 3 6.75 3h10.5C18.22 3 19 3.78 19 4.75V5h1.25c1.1 0 2 .9 2 2v1.2a3.8 3.8 0 0 1-3.44 3.78 6.53 6.53 0 0 1-5.81 4.18V19h3.25a.9.9 0 0 1 0 1.8h-8.5a.9.9 0 0 1 0-1.8H11v-2.84a6.53 6.53 0 0 1-5.81-4.18A3.8 3.8 0 0 1 1.75 8.2V7c0-1.1.9-2 2-2H5v-.25Zm0 1.85H3.75a.4.4 0 0 0-.4.4v1.2a2.2 2.2 0 0 0 1.65 2.13V6.6Zm14 3.73a2.2 2.2 0 0 0 1.65-2.13V7a.4.4 0 0 0-.4-.4H19v3.73Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-cap" viewBox="0 0 24 24">
+      <path d="M6.2 12.1v4.3c0 1.8 2.6 3.3 5.8 3.3s5.8-1.5 5.8-3.3v-4.3L12 15.1l-5.8-3Z" fill="currentColor" opacity="0.24"/>
+      <path d="M11.35 4.17a1.5 1.5 0 0 1 1.3 0l8.6 4.17a.85.85 0 0 1 0 1.52l-8.6 4.17a1.5 1.5 0 0 1-1.3 0L2.75 9.86a.85.85 0 0 1 0-1.52l8.6-4.17ZM20.5 11a.75.75 0 0 1 .75.75v4.5a.75.75 0 0 1-1.5 0v-4.5A.75.75 0 0 1 20.5 11Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-bolt" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5" fill="currentColor" opacity="0.24"/>
+      <path d="M13.2 3.2c.4-.5 1.2-.2 1.1.5l-.8 6h4.2c.6 0 .9.7.5 1.2l-7.4 9.9c-.4.5-1.2.2-1.1-.5l.8-6H6.3c-.6 0-.9-.7-.5-1.2l7.4-9.9Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5" fill="currentColor" opacity="0.24"/>
+      <path d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm-4.9 3.6c.8.6 1.9 1.1 1.9 2.1 0 1.1-1.3 1.4-1.3 2.5 0 .9.9 1.6 1.9 1.6 1.3 0 1.6 1.1 1.6 2.1 0 1-.8 1.9-.6 3.1a7.9 7.9 0 0 1-6.5-7.7c0-1.4.4-2.7 1.1-3.8.6 0 1.3 0 1.9.1Zm8.2 11.4c-.7-.8-.5-2.1.4-2.8.8-.6 1.1-1.7.7-2.7-.4-.9-1.5-1.2-2.2-.8-.8.4-1.6-.1-1.6-1 0-.9.9-1.4 1.8-1.4.9 0 1.5-.9 1.5-1.8 0-.6-.4-1.3-.9-1.8a7.9 7.9 0 0 1 4.8 7.3c0 2.1-.8 4-2.1 5.4-.8-.1-1.8-.2-2.4-.4Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-bot" viewBox="0 0 24 24">
+      <rect x="4" y="7" width="16" height="12.5" rx="4.2" fill="currentColor" opacity="0.24"/>
+      <path d="M12 2.5a.9.9 0 0 1 .9.9V6h3.1A4.5 4.5 0 0 1 20.5 10.5v4.5A4.5 4.5 0 0 1 16 19.5H8A4.5 4.5 0 0 1 3.5 15v-4.5A4.5 4.5 0 0 1 8 6h3.1V3.4a.9.9 0 0 1 .9-.9Zm-2.7 9.3a1.35 1.35 0 1 0 0 2.7 1.35 1.35 0 0 0 0-2.7Zm5.4 0a1.35 1.35 0 1 0 0 2.7 1.35 1.35 0 0 0 0-2.7Zm-4.9 4.5a.75.75 0 0 0 0 1.5h4.4a.75.75 0 0 0 0-1.5H9.8Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-medal" viewBox="0 0 24 24">
+      <circle cx="12" cy="14.5" r="6.2" fill="currentColor" opacity="0.24"/>
+      <path d="M7.5 2.8h3.3l1.2 4.4L13.2 2.8h3.3l-2.4 5.4a6.7 6.7 0 0 1 4.6 6.3 6.7 6.7 0 1 1-13.4 0 6.7 6.7 0 0 1 4.6-6.3L7.5 2.8Zm4.5 8.5-.9 1.9-2.1.3 1.5 1.5-.3 2.1 1.8-1 1.8 1-.3-2.1 1.5-1.5-2.1-.3-.9-1.9Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-flame" viewBox="0 0 24 24">
+      <path d="M12.5 2.6c.4 3.4 5.8 5.2 5.8 10.8a6.3 6.3 0 1 1-12.6 0c0-3.2 2-5.7 3.6-7.2-.2 1.8.8 3 1.9 3.1-1-2.5.1-5.1 1.3-6.7Z" fill="currentColor" opacity="0.24"/>
+      <path d="M12.3 11.1c.6 1.7 2.5 2.6 2.5 5a2.8 2.8 0 0 1-5.6 0c0-1.9 1.4-3.7 3.1-5Zm.2-8.5c.4 3.4 5.8 5.2 5.8 10.8a6.3 6.3 0 1 1-12.6 0c0-3.2 2-5.7 3.6-7.2-.2 1.8.8 3 1.9 3.1-1-2.5.1-5.1 1.3-6.7Zm0 3.1c-.4.9-.5 2 .3 3.3.6.9-.1 2.2-1.2 2.2-.9 0-1.7-.5-2.1-1.3-.9 1.1-1.7 2.3-1.7 3.8a4.4 4.4 0 0 0 8.8 0c0-3.7-2.9-5.6-4.1-8Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-code" viewBox="0 0 24 24">
+      <rect x="3" y="4.5" width="18" height="12.5" rx="2.4" fill="currentColor" opacity="0.24"/>
+      <path d="M5.4 4.5h13.2A2.4 2.4 0 0 1 21 6.9v8.5h1a.8.8 0 0 1 0 1.6h-2v.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V17H2a.8.8 0 0 1 0-1.6h1V6.9a2.4 2.4 0 0 1 2.4-2.4Zm4.2 4.2a.75.75 0 0 0-1.06 0l-2 2a.75.75 0 0 0 0 1.06l2 2a.75.75 0 1 0 1.06-1.06L8.13 11.2l1.47-1.47a.75.75 0 0 0 0-1.06Zm4.8 0a.75.75 0 0 1 1.06 0l2 2a.75.75 0 0 1 0 1.06l-2 2a.75.75 0 1 1-1.06-1.06l1.47-1.47-1.47-1.47a.75.75 0 0 1 0-1.06Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-film" viewBox="0 0 24 24">
+      <rect x="2.5" y="4.5" width="19" height="15" rx="3" fill="currentColor" opacity="0.24"/>
+      <path d="M5.5 4.5h13a3 3 0 0 1 3 3V9h-19V7.5a3 3 0 0 1 3-3Zm4.9 7.6a.9.9 0 0 1 1.35-.78l4.1 2.4a.9.9 0 0 1 0 1.56l-4.1 2.4a.9.9 0 0 1-1.35-.78v-4.8Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-web" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.2" fill="currentColor" opacity="0.24"/>
+      <path d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm6.7 6h-3.1c-.4-1.5-1-2.8-1.7-3.8a8 8 0 0 1 4.8 3.8ZM12 4.3c.9 1.1 1.6 2.5 2 4.2h-4c.4-1.7 1.1-3.1 2-4.2ZM4.1 14a8 8 0 0 1 0-4h3.2c-.1.7-.2 1.3-.2 2s.1 1.3.2 2H4.1Zm1.2 1.5h3.1c.4 1.5 1 2.8 1.7 3.8a8 8 0 0 1-4.8-3.8Zm3.1-7H5.3a8 8 0 0 1 4.8-3.8c-.7 1-1.3 2.3-1.7 3.8ZM12 19.7c-.9-1.1-1.6-2.5-2-4.2h4c-.4 1.7-1.1 3.1-2 4.2Zm2.3-5.7H9.7c-.1-.6-.2-1.3-.2-2s.1-1.4.2-2h4.6c.1.6.2 1.3.2 2s-.1 1.4-.2 2Zm-.4 5.3c.7-1 1.3-2.3 1.7-3.8h3.1a8 8 0 0 1-4.8 3.8Zm2.8-5.3c.1-.7.2-1.3.2-2s-.1-1.3-.2-2h3.2a8 8 0 0 1 0 4h-3.2Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-spark" viewBox="0 0 24 24">
+      <path d="M18.2 3.2c.3-.8 1.3-.8 1.6 0l.6 1.7 1.7.6c.8.3.8 1.3 0 1.6l-1.7.6-.6 1.7c-.3.8-1.3.8-1.6 0l-.6-1.7-1.7-.6c-.8-.3-.8-1.3 0-1.6l1.7-.6.6-1.7Z" fill="currentColor" opacity="0.24"/>
+      <path d="M10.4 3.8c.4-1.1 1.9-1.1 2.3 0l1.4 3.9 3.9 1.4c1.1.4 1.1 1.9 0 2.3l-3.9 1.4-1.4 3.9c-.4 1.1-1.9 1.1-2.3 0L9 12.8l-3.9-1.4c-1.1-.4-1.1-1.9 0-2.3L9 7.7l1.4-3.9Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-zoom" viewBox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.8" fill="currentColor" opacity="0.24"/>
+      <path d="M10.8 3.2a7.6 7.6 0 1 0 4.68 13.59l3.66 3.66a1.1 1.1 0 0 0 1.56-1.56l-3.66-3.66A7.6 7.6 0 0 0 10.8 3.2Zm0 1.8a5.8 5.8 0 1 1 0 11.6 5.8 5.8 0 0 1 0-11.6Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-doc" viewBox="0 0 24 24">
+      <path d="M6.5 3h7.2l4.8 4.8V19a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" fill="currentColor" opacity="0.24"/>
+      <path d="M13.5 3v4a1.5 1.5 0 0 0 1.5 1.5h4L13.5 3ZM8 12.2c0-.41.34-.75.75-.75h6.5a.75.75 0 0 1 0 1.5h-6.5A.75.75 0 0 1 8 12.2Zm0 3.6c0-.41.34-.75.75-.75h4.5a.75.75 0 0 1 0 1.5h-4.5A.75.75 0 0 1 8 15.8Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="ico-play" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5" fill="currentColor" opacity="0.24"/>
+      <path d="M9.6 8.35a1.1 1.1 0 0 1 1.65-.95l6.2 3.65a1.1 1.1 0 0 1 0 1.9l-6.2 3.65a1.1 1.1 0 0 1-1.65-.95V8.35Z" fill="currentColor"/>
+    </symbol>
+  </svg>
 
   <!-- Sticky Frosted Navigation Bar -->
   <header class="site-nav">
@@ -1646,18 +1744,18 @@
       </a>
       <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="#about"><span data-i18n="en">👤 About</span><span data-i18n="zh">👤 关于</span></a></li>
-          <li><a href="#story"><span data-i18n="en">🧭 Story</span><span data-i18n="zh">🧭 科研主线</span></a></li>
-          <li><a href="#publications"><span data-i18n="en">📚 Publications</span><span data-i18n="zh">📚 学术论文</span></a></li>
-          <li><a href="#projects"><span data-i18n="en">🚀 Projects</span><span data-i18n="zh">🚀 核心项目</span></a></li>
-          <li><a href="#honors"><span data-i18n="en">🏆 Honors</span><span data-i18n="zh">🏆 荣誉竞赛</span></a></li>
-          <li><a href="#education"><span data-i18n="en">🎓 Education</span><span data-i18n="zh">🎓 教育与技能</span></a></li>
+          <li><a href="#about"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-user"/></svg>About</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-user"/></svg>关于</span></a></li>
+          <li><a href="#story"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-compass"/></svg>Story</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-compass"/></svg>科研主线</span></a></li>
+          <li><a href="#publications"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-book"/></svg>Publications</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-book"/></svg>学术论文</span></a></li>
+          <li><a href="#projects"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-rocket"/></svg>Projects</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-rocket"/></svg>核心项目</span></a></li>
+          <li><a href="#honors"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-trophy"/></svg>Honors</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-trophy"/></svg>荣誉竞赛</span></a></li>
+          <li><a href="#education"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-cap"/></svg>Education</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-cap"/></svg>教育与技能</span></a></li>
         </ul>
       </nav>
       <div class="nav-actions">
         <a id="nav-cv-link" class="nav-cv-btn" href="assets/Yongan_Zhang_CV_EN.pdf" target="_blank" rel="noopener">
-          <span data-i18n="en">📄 CV PDF</span>
-          <span data-i18n="zh">📄 简历 PDF</span>
+          <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-doc"/></svg>CV PDF</span>
+          <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-doc"/></svg>简历 PDF</span>
         </a>
         <div class="lang-switch" role="group" aria-label="Language switch">
           <button type="button" class="lang-btn active" data-set-lang="en">EN</button>
@@ -1686,17 +1784,17 @@
 
               <div class="hero-badges-wrap" aria-label="Key academic and engineering highlights">
                 <div class="hero-badges">
-                  <span class="h-badge hb-teal"><span data-i18n="en">🎓 PolyU Ph.D.</span><span data-i18n="zh">🎓 香港理工博士生</span></span>
-                  <span class="h-badge hb-amber"><span data-i18n="en">🏆 2026 Challenge Cup Grand Prize</span><span data-i18n="zh">🏆 2026 挑战杯全国特等奖</span></span>
-                  <span class="h-badge hb-rose"><span data-i18n="en">🥇 CNPC AI First Prize</span><span data-i18n="zh">🥇 中国石油 AI 大赛一等奖</span></span>
-                  <span class="h-badge hb-mint"><span data-i18n="en">📚 Energy &amp; AI Journals</span><span data-i18n="zh">📚 国际能源与 AI 期刊</span></span>
+                  <span class="h-badge hb-teal"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-cap"/></svg>PolyU Ph.D.</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-cap"/></svg>香港理工博士生</span></span>
+                  <span class="h-badge hb-amber"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-trophy"/></svg>2026 Challenge Cup Grand Prize</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-trophy"/></svg>2026 挑战杯全国特等奖</span></span>
+                  <span class="h-badge hb-rose"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-medal"/></svg>CNPC AI First Prize</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-medal"/></svg>中国石油 AI 大赛一等奖</span></span>
+                  <span class="h-badge hb-mint"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-book"/></svg>Energy &amp; AI Journals</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-book"/></svg>国际能源与 AI 期刊</span></span>
                 </div>
                 <div class="hero-badges">
-                  <span class="h-badge hb-indigo"><span data-i18n="en">⚡ Multi-Agent Harness</span><span data-i18n="zh">⚡ 多智能体工程</span></span>
-                  <span class="h-badge hb-violet"><span data-i18n="en">🤖 LLM Agents</span><span data-i18n="zh">🤖 大模型多智能体</span></span>
-                  <span class="h-badge hb-cyan"><span data-i18n="en">🌍 Climate &amp; Energy AI</span><span data-i18n="zh">🌍 气候与能源 AI</span></span>
-                  <span class="h-badge hb-orange"><span data-i18n="en">🔥 PyTorch &amp; CUDA</span><span data-i18n="zh">🔥 PyTorch 与 CUDA</span></span>
-                  <span class="h-badge hb-slate"><span data-i18n="en">💻 Open-Source Builder</span><span data-i18n="zh">💻 开源工业软件研发</span></span>
+                  <span class="h-badge hb-indigo"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bolt"/></svg>Multi-Agent Harness</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bolt"/></svg>多智能体工程</span></span>
+                  <span class="h-badge hb-violet"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bot"/></svg>LLM Agents</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bot"/></svg>大模型多智能体</span></span>
+                  <span class="h-badge hb-cyan"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>Climate &amp; Energy AI</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>气候与能源 AI</span></span>
+                  <span class="h-badge hb-orange"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-flame"/></svg>PyTorch &amp; CUDA</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-flame"/></svg>PyTorch 与 CUDA</span></span>
+                  <span class="h-badge hb-slate"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-code"/></svg>Open-Source Builder</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-code"/></svg>开源工业软件研发</span></span>
                 </div>
               </div>
 
@@ -1764,8 +1862,8 @@
 
               <div class="exec-group">
                 <div class="exec-group-title">
-                  <span data-i18n="en">🎓 Education</span>
-                  <span data-i18n="zh">🎓 教育背景</span>
+                  <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-cap"/></svg>Education</span>
+                  <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-cap"/></svg>教育背景</span>
                 </div>
                 <p class="exec-group-body">
                   <span data-i18n="en"><strong>PolyU</strong> (Ph.D., Energy Systems) · <span class="md-teal">CUP East China</span> (M.Sc., Computer Science) · <span class="md-teal">CUP Beijing</span> (B.Eng., Petroleum Eng.)</span>
@@ -1775,8 +1873,8 @@
 
               <div class="exec-group">
                 <div class="exec-group-title">
-                  <span data-i18n="en">🏆 Top Honors</span>
-                  <span data-i18n="zh">🏆 核心荣誉</span>
+                  <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-trophy"/></svg>Top Honors</span>
+                  <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-trophy"/></svg>核心荣誉</span>
                 </div>
                 <p class="exec-group-body">
                   <span data-i18n="en"><strong>2026 Challenge Cup Grand Prize</strong> · <span class="md-amber">5th CNPC Kunlun AI First Prize</span> · <code>National Scholarship</code></span>
@@ -1786,8 +1884,8 @@
 
               <div class="exec-group">
                 <div class="exec-group-title">
-                  <span data-i18n="en">📄 Publication Highlights</span>
-                  <span data-i18n="zh">📄 代表性成果</span>
+                  <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-doc"/></svg>Publication Highlights</span>
+                  <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-doc"/></svg>代表性成果</span>
                 </div>
                 <p class="exec-group-body">
                   <span data-i18n="en"><strong>International Energy &amp; AI Journals</strong> (<em>Petroleum Exploration and Development</em>, <em>Physics of Fluids</em>, <em>IEEE GRSL</em>, <em>ACS Omega</em>) · <strong>Active Flagship Works</strong> (<span class="md-teal">Nature Portfolio &amp; CCF-A</span>)</span>
@@ -1849,12 +1947,12 @@
       <div class="container">
         <div class="story-title-row">
           <h2>
-            <span data-i18n="en">🧭 One Story: Building an Industrial Agentic AI Ecosystem</span>
-            <span data-i18n="zh">🧭 一条主线：构建能源与物理世界的工业级 AI 智能体生态</span>
+            <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-compass"/></svg>One Story: Building an Industrial Agentic AI Ecosystem</span>
+            <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-compass"/></svg>一条主线：构建能源与物理世界的工业级 AI 智能体生态</span>
           </h2>
           <span class="story-hint">
-            <span data-i18n="en">▶ Click video cards to play · 🔍 others to zoom</span>
-            <span data-i18n="zh">▶ 点击影片卡即刻播放 · 其余配图点击放大</span>
+            <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Click video cards to play · <svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>others to zoom</span>
+            <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>点击影片卡即刻播放 · 其余配图点击放大</span>
           </span>
         </div>
         <blockquote class="md-callout">
@@ -1869,7 +1967,7 @@
         <div class="story-stepper" role="tablist" aria-label="Three-layer research ecosystem">
           <button type="button" class="story-layer-tab active" role="tab" aria-selected="true" aria-controls="story-panel-1" id="story-tab-1" data-story-layer="1">
             <div class="layer-step-row">
-              <span class="layer-badge"><span data-i18n="en">🌍 Layer 1 · Foundation</span><span data-i18n="zh">🌍 第一层 · 物理底座</span></span>
+              <span class="layer-badge"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>Layer 1 · Foundation</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>第一层 · 物理底座</span></span>
               <span class="layer-count"><span data-i18n="en">4 Systems</span><span data-i18n="zh">4 项代表系统</span></span>
             </div>
             <div class="layer-title">
@@ -1884,7 +1982,7 @@
 
           <button type="button" class="story-layer-tab" role="tab" aria-selected="false" aria-controls="story-panel-2" id="story-tab-2" data-story-layer="2">
             <div class="layer-step-row">
-              <span class="layer-badge"><span data-i18n="en">⚡ Layer 2 · Decision Brain</span><span data-i18n="zh">⚡ 第二层 · 决策大脑</span></span>
+              <span class="layer-badge"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bolt"/></svg>Layer 2 · Decision Brain</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bolt"/></svg>第二层 · 决策大脑</span></span>
               <span class="layer-count"><span data-i18n="en">3 Systems</span><span data-i18n="zh">3 项代表系统</span></span>
             </div>
             <div class="layer-title">
@@ -1899,7 +1997,7 @@
 
           <button type="button" class="story-layer-tab" role="tab" aria-selected="false" aria-controls="story-panel-3" id="story-tab-3" data-story-layer="3">
             <div class="layer-step-row">
-              <span class="layer-badge"><span data-i18n="en">🤖 Layer 3 · Agentic Ecosystem</span><span data-i18n="zh">🤖 第三层 · 工业软件</span></span>
+              <span class="layer-badge"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bot"/></svg>Layer 3 · Agentic Ecosystem</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bot"/></svg>第三层 · 工业软件</span></span>
               <span class="layer-count"><span data-i18n="en">3 Systems</span><span data-i18n="zh">3 项代表系统</span></span>
             </div>
             <div class="layer-title">
@@ -1920,10 +2018,10 @@
               <div class="story-visual" tabindex="0" role="button" aria-label="Play SphereClimate-10 1080p walkthrough video" data-video-src="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" data-video-title-en="SphereClimate-10 · Global 10-Minute Spherical Downscaling (1080p)" data-video-title-zh="SphereClimate-10 · 全球 10 分钟球面生成式降尺度导读（1080p）">
                 <img src="assets/story/story_sphereclimate.jpg" alt="SphereClimate-10 global 10-minute downscaling error arena">
                 <div class="media-overlay-bar">
-                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
-                  <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互地图</span></span>
+                  <span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span>
+                  <span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>交互地图</span></span>
                 </div>
-                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play 1080p</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1937,8 +2035,8 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
-                  <a class="action-pill" href="https://yonganzhang.github.io/SphereClimate-10/#global-map" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 交互地图</span></a>
+                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" data-play-ep="1"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Watch Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>观看影片</span></a>
+                  <a class="action-pill" href="https://yonganzhang.github.io/SphereClimate-10/#global-map" target="_blank" rel="noopener"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Interactive Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>交互地图</span></a>
                   <a class="action-pill" href="#paper-sphereclimate" data-jump="#paper-sphereclimate"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
@@ -1948,10 +2046,10 @@
               <div class="story-visual" tabindex="0" role="button" aria-label="Play KöppenShift 1080p walkthrough video" data-video-src="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" data-video-ep2="https://st.yongan.site/share-bj/koppenshift-ep2-results.mp4" data-video-title-en="KöppenShift (GPS-Net) · 1 km Global Climate-Zone Transitions (1080p)" data-video-title-zh="KöppenShift (GPS-Net) · 全球 1 km 气候带迁移导读（1080p）">
                 <img src="assets/story/story_koppenshift.jpg" alt="KöppenShift 3D digital-twin climate zone globe and North China Plain transition">
                 <div class="media-overlay-bar">
-                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
-                  <span class="glass-pill gp-globe"><span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 地球</span></span>
+                  <span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span>
+                  <span class="glass-pill gp-globe"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>3D Globe</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>3D 地球</span></span>
                 </div>
-                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play 1080p</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1965,8 +2063,8 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
-                  <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift/globe.html" target="_blank" rel="noopener"><span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 地球</span></a>
+                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" data-play-ep="1"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Watch Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>观看影片</span></a>
+                  <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift/globe.html" target="_blank" rel="noopener"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>3D Globe</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>3D 地球</span></a>
                   <a class="action-pill" href="#paper-koppenshift" data-jump="#paper-koppenshift"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
@@ -1976,10 +2074,10 @@
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Play AnchorTS 1080p walkthrough video" data-video-src="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" data-video-title-en="AnchorTS · Asymmetric Modality Decoupling Walkthrough (1080p)" data-video-title-zh="AnchorTS · 多模态时序非对称解耦导读（1080p）">
                 <img src="assets/story/story_anchorts.jpg" alt="AnchorTS asymmetric modality decoupling architecture">
                 <div class="media-overlay-bar">
-                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
-                  <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 项目主页</span></span>
+                  <span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span>
+                  <span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>项目主页</span></span>
                 </div>
-                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play 1080p</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -1993,8 +2091,8 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
-                  <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener"><span data-i18n="en">🌐 Showcase</span><span data-i18n="zh">🌐 项目主页</span></a>
+                  <a class="action-pill pill-accent" href="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" data-play-ep="1"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Watch Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>观看影片</span></a>
+                  <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>项目主页</span></a>
                   <a class="action-pill" href="#paper-anchorts" data-jump="#paper-anchorts"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
@@ -2004,9 +2102,9 @@
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom Subsurface and Fluid Physics well-log reconstruction results" data-zoom-src="assets/story/story_subsurface.jpg" data-zoom-caption="Physics of Fluids (2025): Transformer-KAN 4,000 m well-log reconstruction and accuracy gains">
                 <img src="assets/story/story_subsurface.jpg" alt="Deep well-log reconstruction curves and R2 accuracy improvement">
                 <div class="media-overlay-bar">
-                  <span class="glass-pill"><span data-i18n="en">📚 Journal Articles</span><span data-i18n="zh">📚 国际期刊论文</span></span>
+                  <span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-book"/></svg>Journal Articles</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-book"/></svg>国际期刊论文</span></span>
                 </div>
-                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <span class="zoom-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>Zoom</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -2024,7 +2122,7 @@
                 </div>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="#pub-group-published" data-jump="#pub-group-published" data-jump-filter="published"><span data-i18n="en">⤵ Jump to Journal Papers</span><span data-i18n="zh">⤵ 查看已发表期刊</span></a>
-                  <a class="action-pill" href="https://scholar.google.com/citations?user=U4n759IAAAAJ" target="_blank" rel="noopener">🎓 Google Scholar</a>
+                  <a class="action-pill" href="https://scholar.google.com/citations?user=U4n759IAAAAJ" target="_blank" rel="noopener"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-cap"/></svg>Google Scholar</a>
                 </div>
               </div>
             </article>
@@ -2038,10 +2136,10 @@
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Play Global FPV 1080p walkthrough video" data-video-src="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" data-video-ep2="https://st.yongan.site/share-bj/fpv-ep2-results.mp4" data-video-title-en="Global FPV · Three-Level Floating Solar Potential (1080p)" data-video-title-zh="Global FPV · 全球漂浮式光伏三级潜力评估导读（1080p）">
                 <img src="assets/story/story_fpv.jpg" alt="Global floating photovoltaics world map and L1-L3 TWh potential">
                 <div class="media-overlay-bar">
-                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
-                  <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互官网</span></span>
+                  <span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span>
+                  <span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>交互官网</span></span>
                 </div>
-                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play 1080p</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -2055,8 +2153,8 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
-                  <a class="action-pill" href="https://yonganzhang.github.io/global-fpv-evidence-bounds/" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 交互官网</span></a>
+                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" data-play-ep="1"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Watch Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>观看影片</span></a>
+                  <a class="action-pill" href="https://yonganzhang.github.io/global-fpv-evidence-bounds/" target="_blank" rel="noopener"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Interactive Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>交互官网</span></a>
                   <a class="action-pill" href="#paper-fpv" data-jump="#paper-fpv"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
@@ -2066,9 +2164,9 @@
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Zoom GCIRI global urban resilience map" data-zoom-src="assets/story/story_gciri.jpg" data-zoom-caption="GCIRI: Global urban infrastructure resilience across all cities above 100,000 residents">
                 <img src="assets/story/story_gciri.jpg" alt="Global city resilience world map and country tier shares">
                 <div class="media-overlay-bar">
-                  <span class="glass-pill"><span data-i18n="en">🌐 Live Showcase</span><span data-i18n="zh">🌐 成果主页</span></span>
+                  <span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>成果主页</span></span>
                 </div>
-                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <span class="zoom-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>Zoom</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -2082,8 +2180,8 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-gciri-global-urban-resilience/" target="_blank" rel="noopener"><span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果主页</span></a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/global-city-resilience-paper2" target="_blank" rel="noopener">💻 GitHub</a>
+                  <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-gciri-global-urban-resilience/" target="_blank" rel="noopener"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>成果主页</span></a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/global-city-resilience-paper2" target="_blank" rel="noopener"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-code"/></svg>GitHub</a>
                   <a class="action-pill" href="#paper-gciri" data-jump="#paper-gciri"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
@@ -2093,10 +2191,10 @@
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Play Coastal Urban Energy Security 1080p walkthrough video" data-video-src="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" data-video-ep2="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep2.mp4" data-video-title-en="Coastal Energy Security · Hong Kong &amp; Greater London Resilience (1080p)" data-video-title-zh="沿海大都市能源安全 · 香港与大伦敦极端气候耦合韧性（1080p）">
                 <img src="assets/story/story_coastal.jpg" alt="Hong Kong and Greater London storm vulnerability and substation maps">
                 <div class="media-overlay-bar">
-                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
-                  <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 双城官网</span></span>
+                  <span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span>
+                  <span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>双城官网</span></span>
                 </div>
-                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play 1080p</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -2110,8 +2208,8 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
-                  <a class="action-pill" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 双城官网</span></a>
+                  <a class="action-pill pill-accent" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" data-play-ep="1"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Watch Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>观看影片</span></a>
+                  <a class="action-pill" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Interactive Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>双城官网</span></a>
                   <a class="action-pill" href="#paper-coastal" data-jump="#paper-coastal"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
@@ -2126,10 +2224,10 @@
               <div class="story-visual contain-mat" tabindex="0" role="button" aria-label="Play ZDEFC 1080p walkthrough video" data-video-src="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" data-video-ep2="https://st.yongan.site/share-bj/zdefc-ep2-en.mp4" data-video-title-en="ZDEFC · Zero-Dialogue Concurrent Multi-Agent Coding (1080p)" data-video-title-zh="ZDEFC · 零对话环境场并发多智能体软件工程导读（1080p）">
                 <img src="assets/story/story_zdefc.jpg" alt="ZDEFC zero-dialogue concurrent multi-agent software engineering diagram">
                 <div class="media-overlay-bar">
-                  <span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span>
-                  <span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 沙盒官网</span></span>
+                  <span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span>
+                  <span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>沙盒官网</span></span>
                 </div>
-                <span class="zoom-chip play-chip"><span data-i18n="en">▶ Play 1080p</span><span data-i18n="zh">▶ 点击播放</span></span>
+                <span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play 1080p</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>点击播放</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -2143,8 +2241,8 @@
                   </p>
                 </div>
                 <div class="pill-links">
-                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" data-play-ep="1"><span data-i18n="en">🎬 Watch Video</span><span data-i18n="zh">🎬 观看影片</span></a>
-                  <a class="action-pill" href="https://yonganzhang.github.io/ZDEFC/" target="_blank" rel="noopener"><span data-i18n="en">🌐 Interactive Demo</span><span data-i18n="zh">🌐 沙盒官网</span></a>
+                  <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" data-play-ep="1"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Watch Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>观看影片</span></a>
+                  <a class="action-pill" href="https://yonganzhang.github.io/ZDEFC/" target="_blank" rel="noopener"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Interactive Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>沙盒官网</span></a>
                   <a class="action-pill" href="#paper-zdefc" data-jump="#paper-zdefc"><span data-i18n="en">⤵ Jump to Paper</span><span data-i18n="zh">⤵ 定位论文</span></a>
                 </div>
               </div>
@@ -2154,9 +2252,9 @@
               <div class="story-visual" tabindex="0" role="button" aria-label="Zoom ZEUS urban energy and disaster simulation platform" data-zoom-src="assets/story/story_zeus.jpg" data-zoom-caption="ZEUS Platform: Full-stack urban energy, traffic, and extreme-weather simulation engine">
                 <img src="assets/story/story_zeus.jpg" alt="ZEUS full-stack urban energy and disaster simulation engine">
                 <div class="media-overlay-bar">
-                  <span class="glass-pill"><span data-i18n="en">⚡ Full-Stack Simulator</span><span data-i18n="zh">⚡ 全栈仿真平台</span></span>
+                  <span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bolt"/></svg>Full-Stack Simulator</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bolt"/></svg>全栈仿真平台</span></span>
                 </div>
-                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <span class="zoom-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>Zoom</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -2179,9 +2277,9 @@
               <div class="story-visual" tabindex="0" role="button" aria-label="Zoom 2026 national and industrial AI arena championships" data-zoom-src="assets/story/story_arena.jpg" data-zoom-caption="2026 Industrial Validation: Challenge Cup National Grand Prize & 5th CNPC Kunlun LLM First Prize">
                 <img src="assets/story/story_arena.jpg" alt="2026 Challenge Cup Grand Prize and CNPC Kunlun Large Model AI First Prize">
                 <div class="media-overlay-bar">
-                  <span class="glass-pill gp-award"><span data-i18n="en">🏆 2 National Prizes</span><span data-i18n="zh">🏆 双项国家级大奖</span></span>
+                  <span class="glass-pill gp-award"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-trophy"/></svg>2 National Prizes</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-trophy"/></svg>双项国家级大奖</span></span>
                 </div>
-                <span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <span class="zoom-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>Zoom</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>放大</span></span>
               </div>
               <div class="visual-card-body">
                 <div>
@@ -2213,8 +2311,8 @@
         <div class="section-head">
           <div>
             <h2>
-              <span data-i18n="en">📚 Publications &amp; Open-Science Systems</span>
-              <span data-i18n="zh">📚 学术论文与开源科研系统</span>
+              <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-book"/></svg>Publications &amp; Open-Science Systems</span>
+              <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-book"/></svg>学术论文与开源科研系统</span>
             </h2>
             <p class="section-sub">
               <span data-i18n="en">Filter between active 2026 open-science manuscripts (with interactive websites, code capsules, and 1080p walkthrough films) and peer-reviewed journal articles. <em>* denotes corresponding author.</em></span>
@@ -2245,8 +2343,8 @@
               <span data-i18n="zh">2026 在研与审稿代表作（附交互官网 / 开源仓库 / 1080p 影片）</span>
             </h3>
             <span class="pub-group-note">
-              <span data-i18n="en">▶ Click video thumbnails to play 1080p film · 🔍 others to zoom</span>
-              <span data-i18n="zh">▶ 点击影片缩略图即刻播放 1080p 导读 · 其余配图点击放大</span>
+              <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Click video thumbnails to play 1080p film · <svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>others to zoom</span>
+              <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>点击影片缩略图即刻播放 1080p 导读 · 其余配图点击放大</span>
             </span>
           </div>
 
@@ -2255,7 +2353,7 @@
             <article class="flagship-row" id="paper-gciri">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Zoom figure for Global urban infrastructure resilience" data-zoom-src="assets/thumbs/gciri.jpg" data-zoom-caption="Global urban infrastructure resilience deficits and capacity bottlenecks">
                 <img src="assets/thumbs/gciri.jpg" alt="Global urban infrastructure resilience framework and global city resilience map" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill"><span data-i18n="en">🌐 Live Showcase</span><span data-i18n="zh">🌐 成果主页</span></span></div><span class="zoom-chip"><span data-i18n="en">🔍 Zoom</span><span data-i18n="zh">🔍 放大</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>成果主页</span></span></div><span class="zoom-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>Zoom</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-zoom"/></svg>放大</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2281,9 +2379,9 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-gciri-global-urban-resilience/" target="_blank" rel="noopener">
-                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果主页</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>成果主页</span>
                   </a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/global-city-resilience-paper2" target="_blank" rel="noopener">💻 GitHub</a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/global-city-resilience-paper2" target="_blank" rel="noopener"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-code"/></svg>GitHub</a>
                 </div>
               </div>
             </article>
@@ -2292,7 +2390,7 @@
             <article class="flagship-row" id="paper-fpv">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for Global floating photovoltaics" data-video-src="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" data-video-ep2="https://st.yongan.site/share-bj/fpv-ep2-results.mp4" data-video-title-en="Global FPV · Three-Level Floating Solar Potential (1080p)" data-video-title-zh="Global FPV · 全球漂浮式光伏三级潜力评估导读（1080p）">
                 <img src="assets/thumbs/fpv.jpg" alt="Global floating photovoltaics three-level potential maps" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互官网</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span><span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>交互官网</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2318,17 +2416,17 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/global-fpv-evidence-bounds/" target="_blank" rel="noopener">
-                    <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Website</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>交互官网</span>
                   </a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/global-fpv-evidence-bounds" target="_blank" rel="noopener">💻 GitHub</a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/global-fpv-evidence-bounds" target="_blank" rel="noopener"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-code"/></svg>GitHub</a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/fpv-ep1-background.mp4" data-play-ep="1">
-                    <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Video Ep.1</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>影片（上）</span>
                   </a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/fpv-ep2-results.mp4" data-play-ep="2">
-                    <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Video Ep.2</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/global-fpv-three-level-potential/" target="_blank" rel="noopener">
-                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果页</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>成果页</span>
                   </a>
                 </div>
               </div>
@@ -2338,7 +2436,7 @@
             <article class="flagship-row" id="paper-koppenshift">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for KöppenShift" data-video-src="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" data-video-ep2="https://st.yongan.site/share-bj/koppenshift-ep2-results.mp4" data-video-title-en="KöppenShift (GPS-Net) · 1 km Global Climate-Zone Transitions (1080p)" data-video-title-zh="KöppenShift (GPS-Net) · 全球 1 km 气候带迁移导读（1080p）">
                 <img src="assets/thumbs/koppenshift.jpg" alt="KöppenShift annual 1 km global climate-zone transition benchmark" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill gp-globe"><span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 地球</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span><span class="glass-pill gp-globe"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>3D Globe</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>3D 地球</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2364,19 +2462,19 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://st.yongan.site/share-bj/koppenshift/" target="_blank" rel="noopener">
-                    <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Website</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>交互官网</span>
                   </a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift/globe.html" target="_blank" rel="noopener">
-                    <span data-i18n="en">🌍 3D Globe</span><span data-i18n="zh">🌍 3D 数字地球</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>3D Globe</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-globe"/></svg>3D 数字地球</span>
                   </a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift-ep1-background.mp4" data-play-ep="1">
-                    <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Video Ep.1</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>影片（上）</span>
                   </a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/koppenshift-ep2-results.mp4" data-play-ep="2">
-                    <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Video Ep.2</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/koppenshift-2026/" target="_blank" rel="noopener">
-                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果页</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>成果页</span>
                   </a>
                 </div>
               </div>
@@ -2386,7 +2484,7 @@
             <article class="flagship-row" id="paper-sphereclimate">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for SphereClimate-10" data-video-src="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" data-video-title-en="SphereClimate-10 · Global 10-Minute Spherical Downscaling (1080p)" data-video-title-zh="SphereClimate-10 · 全球 10 分钟球面生成式降尺度导读（1080p）">
                 <img src="assets/thumbs/sphereclimate.jpg" alt="SphereClimate-10 interactive global 10-minute downscaling arena" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 交互地图</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span><span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>交互地图</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2412,14 +2510,14 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/SphereClimate-10/#global-map" target="_blank" rel="noopener">
-                    <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Website</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>交互官网</span>
                   </a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/SphereClimate-10" target="_blank" rel="noopener">💻 GitHub</a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/SphereClimate-10" target="_blank" rel="noopener"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-code"/></svg>GitHub</a>
                   <a class="action-pill" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" data-play-ep="1">
-                    <span data-i18n="en">🎬 Video (1080p)</span><span data-i18n="zh">🎬 导读影片</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Video (1080p)</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>导读影片</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-sphereclimate10-global-10min/" target="_blank" rel="noopener">
-                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果页</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>成果页</span>
                   </a>
                 </div>
               </div>
@@ -2429,7 +2527,7 @@
             <article class="flagship-row" id="paper-coastal">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for Coastal urban energy security" data-video-src="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" data-video-ep2="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep2.mp4" data-video-title-en="Coastal Energy Security · Hong Kong &amp; Greater London Resilience (1080p)" data-video-title-zh="沿海大都市能源安全 · 香港与大伦敦极端气候耦合韧性（1080p）">
                 <img src="assets/thumbs/coastal.jpg" alt="Coupled 3D urban morphology, grid, and transport resilience architecture" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 双城官网</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span><span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>双城官网</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2455,17 +2553,17 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener">
-                    <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Website</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>交互官网</span>
                   </a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security" target="_blank" rel="noopener">💻 GitHub</a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security" target="_blank" rel="noopener"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-code"/></svg>GitHub</a>
                   <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" data-play-ep="1">
-                    <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Video Ep.1</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>影片（上）</span>
                   </a>
                   <a class="action-pill" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep2.mp4" data-play-ep="2">
-                    <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Video Ep.2</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-coastal-urban-energy-security/" target="_blank" rel="noopener">
-                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果页</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>成果页</span>
                   </a>
                 </div>
               </div>
@@ -2475,7 +2573,7 @@
             <article class="flagship-row" id="paper-zdefc">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for ZDEFC" data-video-src="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" data-video-ep2="https://st.yongan.site/share-bj/zdefc-ep2-en.mp4" data-video-title-en="ZDEFC · Zero-Dialogue Concurrent Multi-Agent Coding (1080p)" data-video-title-zh="ZDEFC · 零对话环境场并发多智能体软件工程导读（1080p）">
                 <img src="assets/thumbs/zdefc.jpg" alt="ZDEFC stigmergic multi-agent code integration architecture" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 沙盒官网</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span><span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>沙盒官网</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2501,17 +2599,17 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://yonganzhang.github.io/ZDEFC/" target="_blank" rel="noopener">
-                    <span data-i18n="en">🌐 Website</span><span data-i18n="zh">🌐 交互官网</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Website</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>交互官网</span>
                   </a>
-                  <a class="action-pill" href="https://github.com/YonganZhang/ZDEFC" target="_blank" rel="noopener">💻 GitHub</a>
+                  <a class="action-pill" href="https://github.com/YonganZhang/ZDEFC" target="_blank" rel="noopener"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-code"/></svg>GitHub</a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/zdefc-ep1-en.mp4" data-play-ep="1">
-                    <span data-i18n="en">🎬 Video Ep.1</span><span data-i18n="zh">🎬 影片（上）</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Video Ep.1</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>影片（上）</span>
                   </a>
                   <a class="action-pill" href="https://st.yongan.site/share-bj/zdefc-ep2-en.mp4" data-play-ep="2">
-                    <span data-i18n="en">🎬 Video Ep.2</span><span data-i18n="zh">🎬 影片（下）</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Video Ep.2</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>影片（下）</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/2026-zdefc-zero-dialogue-coding/" target="_blank" rel="noopener">
-                    <span data-i18n="en">✨ Showcase</span><span data-i18n="zh">✨ 成果页</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>成果页</span>
                   </a>
                 </div>
               </div>
@@ -2521,7 +2619,7 @@
             <article class="flagship-row" id="paper-anchorts">
               <div class="thumb-frame" tabindex="0" role="button" aria-label="Play 1080p video for AnchorTS" data-video-src="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" data-video-title-en="AnchorTS · Asymmetric Modality Decoupling Walkthrough (1080p)" data-video-title-zh="AnchorTS · 多模态时序非对称解耦导读（1080p）">
                 <img src="assets/thumbs/anchorts.jpg" alt="AnchorTS and AnchorFuse multimodal time-series architecture" loading="lazy">
-                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en">▶ 1080p Video</span><span data-i18n="zh">▶ 1080p 影片</span></span><span class="glass-pill"><span data-i18n="en">🌐 Live Demo</span><span data-i18n="zh">🌐 项目主页</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en">▶ Play</span><span data-i18n="zh">▶ 播放</span></span>
+                <div class="media-overlay-bar"><span class="glass-pill gp-video"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p Video</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>1080p 影片</span></span><span class="glass-pill"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Live Demo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>项目主页</span></span></div><span class="zoom-chip play-chip"><span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>Play</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-play"/></svg>播放</span></span>
               </div>
               <div>
                 <div class="flagship-meta-top">
@@ -2547,10 +2645,10 @@
                 </p>
                 <div class="pill-links">
                   <a class="action-pill pill-accent" href="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" data-play-ep="1">
-                    <span data-i18n="en">🎬 Watch 1080p Film</span><span data-i18n="zh">🎬 观看 1080p 导读影片</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>Watch 1080p Film</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-film"/></svg>观看 1080p 导读影片</span>
                   </a>
                   <a class="action-pill" href="https://chokurei.github.io/eies-lab-site/team/zhang-yongan/publications/anchorts/" target="_blank" rel="noopener">
-                    <span data-i18n="en">✨ Project Showcase</span><span data-i18n="zh">✨ 项目主页</span>
+                    <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>Project Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-spark"/></svg>项目主页</span>
                   </a>
                 </div>
               </div>
@@ -2760,8 +2858,8 @@
         <div class="section-head">
           <div>
             <h2>
-              <span data-i18n="en">🚀 Core Projects &amp; Simulation Platforms</span>
-              <span data-i18n="zh">🚀 核心科研项目与仿真平台</span>
+              <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-rocket"/></svg>Core Projects &amp; Simulation Platforms</span>
+              <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-rocket"/></svg>核心科研项目与仿真平台</span>
             </h2>
             <p class="section-sub">
               <span data-i18n="en">Integrated software systems and cross-metropolitan research initiatives connecting physics-grounded models with agentic decision workflows.</span>
@@ -2816,10 +2914,10 @@
             </div>
             <div class="pill-links">
               <a class="action-pill pill-accent" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener">
-                <span data-i18n="en">🌐 Twin-City Showcase</span><span data-i18n="zh">🌐 双城交互展示站</span>
+                <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>Twin-City Showcase</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-web"/></svg>双城交互展示站</span>
               </a>
               <a class="action-pill" href="https://github.com/YonganZhang/global-city-resilience-paper2" target="_blank" rel="noopener">
-                <span data-i18n="en">💻 Global Cities Repo</span><span data-i18n="zh">💻 全球城市开源库</span>
+                <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-code"/></svg>Global Cities Repo</span><span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-code"/></svg>全球城市开源库</span>
               </a>
             </div>
           </article>
@@ -2833,8 +2931,8 @@
         <div class="section-head">
           <div>
             <h2>
-              <span data-i18n="en">🏆 Honors, Competitions &amp; Scholarships</span>
-              <span data-i18n="zh">🏆 荣誉奖项与高水平学科竞赛</span>
+              <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-trophy"/></svg>Honors, Competitions &amp; Scholarships</span>
+              <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-trophy"/></svg>荣誉奖项与高水平学科竞赛</span>
             </h2>
             <p class="section-sub">
               <span data-i18n="en">National innovation championships, industrial large-model competitions, Ministry of Education scholarships, and mathematical modeling distinctions.</span>
@@ -2964,8 +3062,8 @@
           <!-- Education Column -->
           <div>
             <h2>
-              <span data-i18n="en">🎓 Education</span>
-              <span data-i18n="zh">🎓 教育背景</span>
+              <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-cap"/></svg>Education</span>
+              <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-cap"/></svg>教育背景</span>
             </h2>
             <div class="edu-timeline">
               <div class="edu-entry">
@@ -3024,8 +3122,8 @@
           <!-- Energy & AI Skills Matrix Column -->
           <div>
             <h2>
-              <span data-i18n="en">⚡ Energy &amp; AI Capabilities Matrix</span>
-              <span data-i18n="zh">⚡ 能源与 AI 技术与研究矩阵</span>
+              <span data-i18n="en"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bolt"/></svg>Energy &amp; AI Capabilities Matrix</span>
+              <span data-i18n="zh"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-bolt"/></svg>能源与 AI 技术与研究矩阵</span>
             </h2>
             <div class="skills-matrix">
               <div class="skill-domain">
@@ -3083,7 +3181,7 @@
         <a href="assets/Yongan_Zhang_CV_EN.pdf" target="_blank" rel="noopener">CV (EN PDF)</a>
         <a href="assets/Yongan_Zhang_CV_ZH.pdf" target="_blank" rel="noopener">中文简历 (PDF)</a>
         <a href="https://scholar.google.com/citations?user=U4n759IAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-        <a href="https://github.com/YonganZhang" target="_blank" rel="noopener">💻 GitHub</a>
+        <a href="https://github.com/YonganZhang" target="_blank" rel="noopener"><svg class="duotone-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-code"/></svg>GitHub</a>
       </div>
     </div>
   </footer>
